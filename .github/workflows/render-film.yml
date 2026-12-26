@@ -1,0 +1,54 @@
+name: Render film 2.5D
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'film/**'
+      - '.github/workflows/render-film.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  render-film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install ffmpeg, Chrome deps, python deps
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libnss3 libdbus-1-3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 fonts-noto-color-emoji fonts-noto
+          python3 -m pip install -q numpy pillow opencv-python-headless || python3 -m pip install -q --break-system-packages numpy pillow opencv-python-headless
+          google-chrome --version || chromium-browser --version || chromium --version
+      - name: Ambil mesin animasi 2.5D dan rakit proyek film
+        run: |
+          git clone --depth 1 https://github.com/fxrnands/kisalora-animation.git /tmp/kisalora
+          SKILL=/tmp/kisalora/plugins/animation-2-5d/skills/animation-2-5d
+          python3 "$SKILL/scripts/start.py" "$PWD/proyek-film" --judul "Kuota Habis Diam-Diam"
+          cp film/web/story.js film/web/world.js proyek-film/web/
+          cp film/cast.js film/subs.txt film/script.txt film/thumb.json film/audio.py proyek-film/
+          cat film/audio-b64/audio.m4a.b64.part* | base64 -d > proyek-film/audio.m4a
+          cd proyek-film
+          python3 tools/subs.py
+          node tools/build.mjs
+      - name: Render film penuh 1080x1920
+        run: |
+          cd proyek-film
+          node tools/render.mjs --jendela 4
+          ls -lh output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: film-output
+          path: proyek-film/output/*.mp4
+      - name: Publish mp4 ke Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="film-${{ github.run_number }}"
+          gh release create "$tag" proyek-film/output/*.mp4 --title "Film 2.5D $tag" --notes "Render film 2.5D GitHub Actions run ${{ github.run_number }}"
