@@ -1,1 +1,18 @@
-{"dependencies":{"@remotion/cli":"4.0.551","react":"19.3.1","react-dom":"19.3.1","remotion":"4.0.551"},"name":"tahukah-kamu-render","private":true,"scripts":{"render":"remotion render src/index.ts"},"version":"1.0.0"}
+{
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551",
+    "@react-three/fiber": "9.8.2",
+    "@remotion/three": "4.0.551",
+    "@types/three": "0.188.0",
+    "three": "0.188.0"
+  },
+  "name": "tahukah-kamu-render",
+  "private": true,
+  "scripts": {
+    "render": "remotion render src/index.ts"
+  },
+  "version": "1.0.0"
+}
