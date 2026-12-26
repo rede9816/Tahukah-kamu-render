@@ -1,0 +1,77 @@
+name: Render video
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: Composition id
+        required: true
+        default: StyleBaru
+      props:
+        description: Props JSON file in repo
+        required: true
+        default: props/test-kuota.json
+      output:
+        description: Output file name
+        required: true
+        default: test-kuota.mp4
+  push:
+    branches: [main]
+    paths:
+      - 'props/**'
+      - 'assets-b64/**'
+      - 'src/**'
+      - '.github/workflows/render.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install system deps for Remotion Chrome
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libnss3 libdbus-1-3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 fonts-noto-color-emoji fonts-noto
+      - name: Install npm deps
+        run: npm install --no-audit --no-fund
+      - name: Decode audio assets
+        run: |
+          find assets-b64 -name '*.b64' | while read f; do
+            out="public/${f#assets-b64/}"; out="${out%.b64}"
+            mkdir -p "$(dirname "$out")"
+            base64 -d "$f" > "$out"
+          done
+          find assets-b64 -name '*.b64.part001' | while read f; do
+            base="${f%.part001}"
+            out="public/${base#assets-b64/}"; out="${out%.b64}"
+            mkdir -p "$(dirname "$out")"
+            cat "$base".part* | base64 -d > "$out"
+          done
+          find public -type f
+      - name: Render
+        env:
+          COMP: ${{ inputs.composition || 'StyleBaru' }}
+          PROPS: ${{ inputs.props || 'props/test-kuota.json' }}
+          OUTPUT: ${{ inputs.output || 'test-kuota.mp4' }}
+        run: |
+          mkdir -p out
+          npx remotion render src/index.ts "$COMP" "out/$OUTPUT" --props="$PROPS" --codec=h264 --pixel-format=yuv420p --concurrency=4
+          ls -lh out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: render-output
+          path: out/*.mp4
+      - name: Publish mp4 to a Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OUTPUT: ${{ inputs.output || 'test-kuota.mp4' }}
+        run: |
+          tag="render-${{ github.run_number }}"
+          gh release create "$tag" "out/$OUTPUT" --title "Render $tag" --notes "Hasil render GitHub Actions run ${{ github.run_number }}"
