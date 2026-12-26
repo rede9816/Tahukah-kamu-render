@@ -13,7 +13,7 @@ const styleBaruDefault: StyleBaruProps = {
 // StyleBaru + props/test-kuota.json. Bila props berisi
 // {"composition":"Animasi3D"}, render dialihkan ke Scene3D 1920x1080
 // 60 detik. Tanpa flag itu, perilaku StyleBaru seperti semula.
-type RenderProps = StyleBaruProps & {composition?: string};
+type RenderProps = StyleBaruProps & {composition?: string; frames?: number};
 
 const RenderSwitch: React.FC<RenderProps> = (props) =>
   props.composition === 'Animasi3D' ? <Scene3D /> : <StyleBaru {...props} />;
@@ -30,7 +30,7 @@ export const Root: React.FC = () => (
       defaultProps={styleBaruDefault as RenderProps}
       calculateMetadata={({props}) =>
         props.composition === 'Animasi3D'
-          ? {durationInFrames: 1800, width: 1920, height: 1080}
+          ? {durationInFrames: props.frames ?? 1800, width: 1920, height: 1080}
           : {durationInFrames: Math.ceil((props.subs[props.subs.length - 1][1] + 1.6) * 30)}
       }
     />
