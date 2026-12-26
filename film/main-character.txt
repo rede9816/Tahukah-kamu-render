@@ -1,0 +1,9 @@
+const KAMU = { cloth: '#2fb5a8', pant: '#6a5fb0', skin: '#d8a078', hat: 'none', h1: 'rambut', hb: 'rambutB', rb: 'D', bx: 'mGaris', mid: 'kolor', shoe: '#2b2140' };
+
+HOOK.hp = (p, x, y, s, o) => withT(p, x, y, -6 * s, 1, 1, () => {
+  const S = o.hpS || 'on', body = rrect(x - 60, y - 168, x + 60, y + 38, 18), scr = rrect(x - 50, y - 154, x + 50, y + 24, 11);
+  p.gradFill(body, '#3a3a52', '#1b1b2b', DEF_LIGHT); p.poly(body, null, 10);
+  if (o.back) { p.ell(x + 22, y - 138, 13, 13, '#14141f', 5); return; }
+  p.poly(scr, S === 'off' ? '#0c0d16' : S === 'dim' ? '#6a8bb0' : '#cfe9ff', 0);
+  if (S !== 'off') { p.clip(scr, () => { p.poly(rrect(x - 40, y - 124, x + 40, y - 40, 8), '#ffb347', 0); p.ell(x - 8, y - 96, 14, 14, '#fff3c4', 0); p.poly(rrect(x - 40, y - 30, x + 6, y - 8, 5), '#ff6a8a', 0); p.poly(rrect(x - 38, y - 150, x - 8, y - 140, 3), '#e2303a', 0); }); }
+});
