@@ -366,21 +366,23 @@ const HumanChef: React.FC<{t: number}> = ({t}) => {
   return (
     <group position={[2.2, bob, -0.12]} scale={[1.08, 1.08, 1.08]} rotation={[0, Math.sin(t * 0.65) * 0.1, 0]}>
       {/* legs + shoes */}
-      <Caps p={[-0.2, 0.48, 0]} rad={0.15} len={0.55} c="#37474f" rough={0.85} />
-      <Caps p={[0.2, 0.48, 0]} rad={0.15} len={0.55} c="#37474f" rough={0.85} />
-      <Box p={[-0.2, 0.07, 0.1]} s={[0.24, 0.13, 0.42]} c="#263238" rough={0.6} />
-      <Box p={[0.2, 0.07, 0.1]} s={[0.24, 0.13, 0.42]} c="#263238" rough={0.6} />
+      <Caps p={[-0.2, 0.48, 0]} rad={0.15} len={0.55} c="#6a5fb0" rough={0.82} />
+      <Caps p={[0.2, 0.48, 0]} rad={0.15} len={0.55} c="#6a5fb0" rough={0.82} />
+      <Box p={[-0.2, 0.07, 0.1]} s={[0.24, 0.13, 0.42]} c="#2b2140" rough={0.55} />
+      <Box p={[0.2, 0.07, 0.1]} s={[0.24, 0.13, 0.42]} c="#2b2140" rough={0.55} />
       {/* torso: chef whites + apron */}
-      <Caps p={[0, 1.28, 0]} rad={0.44} len={0.55} c="#ffffff" rough={0.75} />
-      <Box p={[0, 1.12, 0.38]} s={[0.62, 0.95, 0.12]} c="#c62828" rough={0.8} />
-      <Box p={[0, 1.52, 0.42]} s={[0.5, 0.1, 0.05]} c="#c62828" rough={0.8} />
+      <Caps p={[0, 1.28, 0]} rad={0.44} len={0.55} c="#2fb5a8" rough={0.72} />
+      <Box p={[0, 1.02, 0.4]} s={[0.66, 0.16, 0.1]} c="#25a194" rough={0.72} />
+      <Box p={[0, 1.34, 0.43]} s={[0.58, 0.09, 0.05]} c="#bff3ec" rough={0.7} />
+      <Box p={[0.2, 1.16, 0.44]} s={[0.2, 0.18, 0.04]} c="#25a194" rough={0.72} />
+      <Tor p={[0, 1.66, 0.3]} rad={0.2} tube={0.045} c="#25a194" rough={0.72} r={[0.9, 0, 0]} />
       {[-0.14, 0.14].map((dx) =>
         [1.62, 1.42].map((y) => <Sph key={dx + '-' + y} p={[dx, y, 0.44]} rad={0.035} c="#263238" />),
       )}
       {/* head */}
       <group position={[0, 2.12, 0]} scale={[1.13, 1.13, 1.13]} rotation={[0.12 + Math.sin(t * 2.2) * 0.05, Math.sin(t * 0.9 + 2) * 0.2, 0]}>
-        <Sph p={[0, 0, 0]} rad={0.4} c="#d99a5b" rough={0.58} s={[0.98, 1, 0.96]} />
-        <Sph p={[0, -0.04, 0.38]} rad={0.09} c="#b97836" rough={0.65} s={[0.8, 1.1, 0.8]} />
+        <Sph p={[0, 0, 0]} rad={0.4} c="#d8a078" rough={0.58} s={[0.98, 1, 0.96]} />
+        <Sph p={[0, -0.04, 0.38]} rad={0.09} c="#c98d63" rough={0.65} s={[0.8, 1.1, 0.8]} />
         <Sph p={[-0.15, 0.1, 0.34]} rad={0.082} c="#ffffff" rough={0.22} s={[0.88, 1.12, 0.55]} />
         <Sph p={[0.15, 0.1, 0.34]} rad={0.082} c="#ffffff" rough={0.22} s={[0.88, 1.12, 0.55]} />
         <Sph p={[-0.15, 0.1, 0.4]} rad={0.045} c="#2b1a12" rough={0.18} s={[1, 1.15, 0.55]} />
@@ -393,20 +395,21 @@ const HumanChef: React.FC<{t: number}> = ({t}) => {
         <Tor p={[0, -0.17, 0.34]} rad={0.15} tube={0.045} c="#3e2723" r={[0.35, 0, Math.PI]} arc={Math.PI} />
         <Sph p={[-0.26, -0.08, 0.3]} rad={0.08} c="#e08a5a" opacity={0.85} s={[1, 0.7, 0.5]} />
         <Sph p={[0.26, -0.08, 0.3]} rad={0.08} c="#e08a5a" opacity={0.85} s={[1, 0.7, 0.5]} />
-        <Sph p={[-0.4, 0, 0]} rad={0.09} c="#c68642" />
-        <Sph p={[0.4, 0, 0]} rad={0.09} c="#c68642" />
-        {/* chef hat */}
-        <Cyl p={[0, 0.42, 0]} rt={0.33} rb={0.35} h={0.26} c="#ffffff" rough={0.75} />
-        <Sph p={[0, 0.68, 0]} rad={0.35} c="#ffffff" rough={0.85} s={[1.12, 0.78, 1.12]} />
-        <Sph p={[-0.23, 0.62, 0.08]} rad={0.21} c="#ffffff" rough={0.85} />
-        <Sph p={[0.23, 0.62, 0.08]} rad={0.21} c="#ffffff" rough={0.85} />
+        <Sph p={[-0.4, 0, 0]} rad={0.09} c="#d8a078" />
+        <Sph p={[0.4, 0, 0]} rad={0.09} c="#d8a078" />
+        {/* rambut tokoh utama (tanpa topi) */}
+        <Sph p={[0, 0.14, -0.07]} rad={0.42} c="#2b2140" rough={0.62} s={[1.0, 0.92, 1.0]} theta={[0, Math.PI * 0.52]} />
+        <Sph p={[0, 0.3, 0.16]} rad={0.3} c="#2b2140" rough={0.62} s={[1.15, 0.55, 0.9]} />
+        <Sph p={[-0.3, 0.22, 0.05]} rad={0.2} c="#2b2140" rough={0.62} s={[0.8, 1.05, 0.9]} />
+        <Sph p={[0.3, 0.22, 0.05]} rad={0.2} c="#2b2140" rough={0.62} s={[0.8, 1.05, 0.9]} />
+        <Sph p={[0.12, 0.42, 0.2]} rad={0.16} c="#3a2d55" rough={0.58} s={[1.25, 0.55, 0.8]} />
       </group>
       {/* right arm chopping */}
       <group position={[0.5, 1.56, 0.08]} rotation={[0, lerp(-0.8, -0.2, celebrate), lerp(-0.5 + chop * 0.13, 2.5, celebrate)]}>
-        <Caps p={[0.26, 0, 0]} rad={0.13} len={0.34} c="#ffffff" rough={0.8} r={[0, 0, Math.PI / 2]} />
+        <Caps p={[0.26, 0, 0]} rad={0.13} len={0.34} c="#2fb5a8" rough={0.72} r={[0, 0, Math.PI / 2]} />
         <group position={[0.55, 0, 0]} rotation={[0, 0, lerp(-0.45 + chop * 0.42, 0.1, celebrate)]}>
-          <Caps p={[0.22, 0, 0]} rad={0.105} len={0.3} c="#c68642" rough={0.65} r={[0, 0, Math.PI / 2]} />
-          <Sph p={[0.48, 0, 0]} rad={0.11} c="#c68642" />
+          <Caps p={[0.22, 0, 0]} rad={0.105} len={0.3} c="#d8a078" rough={0.65} r={[0, 0, Math.PI / 2]} />
+          <Sph p={[0.48, 0, 0]} rad={0.11} c="#d8a078" />
           {/* knife */}
           <Box p={[0.58, 0.02, 0]} s={[0.2, 0.055, 0.055]} c="#5d3a1a" />
           <Box p={[0.86, 0.05, 0]} s={[0.42, 0.13, 0.025]} c="#cfd8dc" metal={0.9} rough={0.2} r={[0, 0, -0.12]} />
@@ -414,10 +417,10 @@ const HumanChef: React.FC<{t: number}> = ({t}) => {
       </group>
       {/* left arm tossing / holding */}
       <group position={[-0.5, 1.56, 0.08]} rotation={[0, lerp(0.75, 0.2, celebrate), lerp(0.55 + toss * 0.3, -2.5, celebrate)]}>
-        <Caps p={[-0.26, 0, 0]} rad={0.13} len={0.34} c="#ffffff" rough={0.8} r={[0, 0, Math.PI / 2]} />
+        <Caps p={[-0.26, 0, 0]} rad={0.13} len={0.34} c="#2fb5a8" rough={0.72} r={[0, 0, Math.PI / 2]} />
         <group position={[-0.55, 0, 0]} rotation={[0, 0, lerp(0.4 + toss * 0.35, -0.1, celebrate)]}>
-          <Caps p={[-0.22, 0, 0]} rad={0.105} len={0.3} c="#c68642" rough={0.65} r={[0, 0, Math.PI / 2]} />
-          <Sph p={[-0.48, 0, 0]} rad={0.11} c="#c68642" />
+          <Caps p={[-0.22, 0, 0]} rad={0.105} len={0.3} c="#d8a078" rough={0.65} r={[0, 0, Math.PI / 2]} />
+          <Sph p={[-0.48, 0, 0]} rad={0.11} c="#d8a078" />
         </group>
       </group>
       {/* chopping board + veg in front */}
@@ -452,7 +455,7 @@ const SUBS: {from: number; to: number; text: string}[] = [
   {from: 6.4, to: 11.6, text: 'Di kiri, robot koki: cepat, presisi, tidak pernah lelah, tidak pernah mengeluh.'},
   {from: 11.8, to: 17.0, text: 'Sensor matanya membaca panas wajan, adukannya tidak pernah meleset.'},
   {from: 17.2, to: 22.4, text: 'Setiap bumbu ditimbang presisi. Baginya, rasa adalah angka.'},
-  {from: 22.6, to: 27.8, text: 'Di kanan, koki manusia. Tangannya hafal rasa puluhan tahun.'},
+  {from: 22.6, to: 27.8, text: 'Di kanan, tokoh utama kita. Tangannya hafal rasa puluhan tahun.'},
   {from: 28.0, to: 33.2, text: 'Ia mencium aroma, mendengar desis, lalu tahu kapan harus berhenti.'},
   {from: 33.4, to: 38.6, text: 'Wajan menyala, bumbu melompat. Dua gaya, satu tujuan.'},
   {from: 38.8, to: 44.0, text: 'Mesin unggul kecepatan. Manusia unggul kenangan rasa.'},
