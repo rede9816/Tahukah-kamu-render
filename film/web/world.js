@@ -1,5 +1,5 @@
 
-// world.js episode "Live Location Lupa Mati, Kamu Dilacak" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Aplikasi Senter Minta Izin Kamera?" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -145,18 +145,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#dcecd0', '#a8c898', 'TAMAN\nKOTA', '#2e5c2e', '#e8ffd8', '#5c9e5c', 49); // taman kota sore
-  ruang(A, 60, '#e4e0d8', '#b8b0a0', 'STASIUN\nKERETA', '#4a3a2e', '#ffd8a8', '#8a7a68', 50); // stasiun kereta
-  ruang(A, 120, '#1e3a2e', '#3a5c4a', 'PETA\nLANGSUNG', '#0e241a', '#7ee2a8', '#2e7a5c', 51); // ruang peta raksasa
-  ruang(A, 180, '#f2e0cc', '#d8b890', 'KAFE\nSORE', '#6a3a1e', '#ffe0c2', '#b87850', 52); // kafe pinggir jalan
-  ruang(A, 240, '#d8e4f0', '#a8bccc', 'JEMBATAN\nKOTA', '#1e4a6a', '#a8e0ff', '#4a7a9e', 53); // jembatan penyeberangan
-  ruang(A, 300, '#e0f0e8', '#a8c8bc', 'ATUR\nLOKASI', '#1e5c4a', '#d8fff0', '#3a9e7a', 54); // ruang pengaturan lokasi
-  ruang(A, 360, '#f6ecd8', '#d8c0a0', 'LOKASI\nMATI', '#6a4a1e', '#ffe8c2', '#a87a4a', 55); // taman sore aman
-  prop(A, 'pin', 'prop0', 'KAMU DI SINI', '#e2473f');
-  prop(A, 'mata', 'prop1', 'DILACAK', '#ffd23a');
-  prop(A, 'hp', 'prop2', 'LIVE 24 JAM', '#2fb5a8');
-  prop(A, 'perisai', 'prop3', 'MATIKAN', '#37b67a');
-  prop(A, 'pin', 'prop4', 'SUDAH MATI', '#37b67a');
-  prop(A, 'perisai', 'prop5', 'PRIVASI', '#37b67a');
+  ruang(A, 0, '#e8ecf2', '#c0c8d4', 'KANTOR\nDIGITAL', '#1e3a5c', '#a8d8ff', '#5a7a9e', 56); // ruang kantor
+  ruang(A, 60, '#3a3a42', '#6a6a72', 'STUDIO\nFOTO', '#1d1d24', '#ffd8ff', '#8a8a92', 57); // studio foto
+  ruang(A, 120, '#2e2a4a', '#5a5480', 'IZIN\nAPLIKASI', '#181430', '#c8b8ff', '#6a5a9e', 58); // ruang izin aplikasi
+  ruang(A, 180, '#24242e', '#4a4a58', 'LORONG\nGELAP', '#101016', '#ffd23a', '#5a5a68', 59); // lorong gelap
+  ruang(A, 240, '#dcf0e8', '#a8c8bc', 'TOKO\nAPLIKASI', '#1e5c4a', '#d8fff0', '#3a9e7a', 60); // toko aplikasi
+  ruang(A, 300, '#e8e4f8', '#b8b0d8', 'CABUT\nIZIN', '#3a2a6a', '#e0d8ff', '#6a5a9e', 61); // ruang cabut izin
+  ruang(A, 360, '#f8f0d8', '#d8ccb0', 'IZIN\nAMAN', '#7a5c12', '#fff0c8', '#c8a04a', 62); // teras terang aman
+  prop(A, 'mata', 'prop0', 'KAMERA ON', '#e2473f');
+  prop(A, 'hp', 'prop1', 'IZIN?', '#6a5a9e');
+  prop(A, 'kunci', 'prop2', 'DATA KAMU', '#ffd23a');
+  prop(A, 'perisai', 'prop3', 'CABUT', '#37b67a');
+  prop(A, 'perisai', 'prop4', 'DICABUT', '#37b67a');
+  prop(A, 'kunci', 'prop5', 'PRIVASI', '#37b67a');
   return A.selesai();
 }
