@@ -1,5 +1,5 @@
 
-// world.js episode "HP Lemot? Hapus Cache Dulu" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Kuota Habis Dimakan Aplikasi Latar" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -145,18 +145,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#e8dcc8', '#c8b898', 'BENGKEL\nHP', '#5c4412', '#ffd23a', '#a88450', 28); // bengkel HP
-  ruang(A, 60, '#4a3a5c', '#7a6a8a', 'GUDANG\nAPLIKASI', '#241430', '#d8b8ff', '#7a5a9e', 29); // gudang aplikasi
-  ruang(A, 120, '#1e2e4a', '#3a4a6a', 'MEMORI\nPENUH', '#0e1830', '#7ee2ff', '#4a6a9e', 30); // ruang memori
-  ruang(A, 180, '#f8e8c8', '#d8b888', 'PASAR\nPAGI', '#7a4a12', '#ffe8b8', '#c88a4a', 31); // pasar pagi
-  ruang(A, 240, '#dce8dc', '#b8c8b8', 'MEJA\nKERJA', '#2e4a2e', '#d8ffd8', '#6a9e6a', 32); // meja kerja rumah
-  ruang(A, 300, '#e2f2e8', '#a8c8b8', 'RESTART\nHP', '#1e5c3a', '#d8ffe8', '#4a9e6a', 33); // ruang restart HP
-  ruang(A, 360, '#f8ecd0', '#d8c098', 'HP\nKENCANG', '#7a4a12', '#ffe8b8', '#c88a4a', 34); // teras pagi cerah
-  prop(A, 'kotak', 'prop0', 'CACHE 2GB', '#7a5a9e');
-  prop(A, 'tong', 'prop1', 'BERSIHKAN', '#37b67a');
-  prop(A, 'jam', 'prop2', 'LEMOT', '#e2473f');
-  prop(A, 'hp', 'prop3', 'KENCANG!', '#2fb5a8');
-  prop(A, 'jam', 'prop4', 'JADI CEPAT', '#37b67a');
-  prop(A, 'hp', 'prop5', 'LEGA!', '#2fb5a8');
+  ruang(A, 0, '#2e3450', '#6a7088', 'HALTE\nMALAM', '#141830', '#a8d8ff', '#4a5070', 35); // halte bus malam
+  ruang(A, 60, '#3a1e3a', '#6a4a6a', 'STREAMING\nHD', '#1e0e24', '#ff8ad8', '#8a4a8a', 36); // ruang streaming
+  ruang(A, 120, '#1e3a4a', '#3a5a6a', 'DATA\nCENTER', '#0e2430', '#7ee2ff', '#2e7a9e', 37); // menara data
+  ruang(A, 180, '#4a3a2e', '#8a7a68', 'KOS\nMALAM', '#2a1e14', '#ffd8a8', '#9e7a50', 38); // kamar kos malam
+  ruang(A, 240, '#f2e4c8', '#d8c098', 'PULSA\nKUOTA', '#7a3412', '#ffe8b8', '#c87a3a', 39); // warung pulsa
+  ruang(A, 300, '#e0ecf8', '#a8bcd0', 'ATUR\nDATA', '#1e4a6a', '#c8e8ff', '#4a7a9e', 40); // ruang pengaturan data
+  ruang(A, 360, '#e8f2dc', '#b8c8a8', 'KUOTA\nHEMAT', '#2e5c2e', '#e8ffd8', '#6a9e5c', 41); // teras hemat kuota
+  prop(A, 'menara', 'prop0', 'DATA', '#37b6e0');
+  prop(A, 'kotak', 'prop1', '100 MB', '#e2473f');
+  prop(A, 'hp', 'prop2', 'AUTO-UNDUH', '#8a4a8a');
+  prop(A, 'kunci', 'prop3', 'BATASI', '#37b67a');
+  prop(A, 'kunci', 'prop4', 'WIFI SAJA', '#37b67a');
+  prop(A, 'kotak', 'prop5', 'HEMAT', '#37b67a');
   return A.selesai();
 }
