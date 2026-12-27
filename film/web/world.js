@@ -1,5 +1,5 @@
 
-// world.js episode "Password WiFi Bocor, Tetangga Ikut Pakai" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "PIN Tanggal Lahir Gampang Ditebak" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -145,14 +145,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f6d9a0', '#c8a878', 'TERAS\nRUMAH', '#5c4412', '#ffe8b8', '#a88450', 10); // teras rumah sore
-  ruang(A, 60, '#d8e8d0', '#b8c8a8', 'KOS\nPUTRA', '#2e4a1e', '#d8ffc2', '#6a9e4a', 11); // kamar kos sempit
-  ruang(A, 120, '#22304a', '#2c3a55', 'ROUTER\nONLINE', '#0e1a2e', '#7ee2ff', '#3a5a8a', 12); // ruang router
-  ruang(A, 180, '#2a2e4a', '#6a7088', 'KAMPUNG\nMALAM', '#141830', '#ffd8a8', '#4a5070', 13); // jalan kampung malam
-  ruang(A, 240, '#f2e0d0', '#d8b898', 'RUANG\nKELUARGA', '#6a3a1e', '#ffe0c2', '#b87850', 14); // ruang keluarga
-  prop(A, 'menara', 'prop0', 'WIFI', '#37b6e0');
-  prop(A, 'kunci', 'prop1', 'PASSWORD', '#ffd23a');
-  prop(A, 'mata', 'prop2', 'DIINTIP', '#e2473f');
-  prop(A, 'hp', 'prop3', 'STREAMING', '#2fb5a8');
+  ruang(A, 0, '#f8f0d8', '#d8ccb0', 'MINIMARKET\n24 JAM', '#7a1e1e', '#ffffff', '#e2473f', 21); // minimarket malam
+  ruang(A, 60, '#d0e4f0', '#a8c0d0', 'ATM\nBERSAMA', '#123a5c', '#7ee2ff', '#4a7a9e', 22); // bilik ATM
+  ruang(A, 120, '#3a3a42', '#6a6a72', 'BRANKAS\nRAHASIA', '#1d1d24', '#ffd23a', '#8a8a92', 23); // ruang brankas
+  ruang(A, 180, '#e0ecd8', '#b8c8a8', 'HALTE\nBUS', '#2e5c2e', '#ffffff', '#5c9e5c', 24); // halte bus pagi
+  ruang(A, 240, '#e8ecf2', '#c0c8d4', 'KANTOR\nBANK', '#1e3a5c', '#ffd23a', '#5a7a9e', 25); // kantor bank
+  ruang(A, 300, '#dce8f2', '#a8bccc', 'GANTI\nPIN', '#123a5c', '#c8e8ff', '#4a7a9e', 26); // ruang ganti PIN
+  ruang(A, 360, '#e8f2dc', '#b8c8a8', 'RUMAH\nAMAN', '#2e5c2e', '#e8ffd8', '#6a9e5c', 27); // teras rumah aman
+  prop(A, 'brankas', 'prop0', 'PIN?', '#8a8a92');
+  prop(A, 'kunci', 'prop1', '1234', '#e2473f');
+  prop(A, 'kalender', 'prop2', 'TGL LAHIR', '#ffd23a');
+  prop(A, 'perisai', 'prop3', 'PIN ACAK', '#37b67a');
+  prop(A, 'kunci', 'prop4', 'PIN BARU', '#37b67a');
+  prop(A, 'perisai', 'prop5', 'REKENING AMAN', '#37b67a');
   return A.selesai();
 }
