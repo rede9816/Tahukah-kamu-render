@@ -2,11 +2,7 @@ name: Render film 2.5D
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'film/**'
-      - '.github/workflows/render-film.yml'
+  
 
 permissions:
   contents: write
