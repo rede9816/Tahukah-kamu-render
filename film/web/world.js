@@ -1,5 +1,5 @@
 
-// world.js episode "Harga Telur Naik Rp5 Ribu, Warung Rugi Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Nabung Emas Rp100 Ribu Sebulan, Setahun Jadi Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,19 +151,19 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f6ecd8', '#d8c098', 'WARUNG\nMAKAN', '#5c4412', '#ffd23a', '#c99668', 21); // warung makan pagi
-  ruang(A, 60, '#e8f2dc', '#b8c8a8', 'DAPUR\nWARUNG', '#2e5c2e', '#ffffff', '#6a9e5c', 22); // dapur warung sibuk
-  ruang(A, 120, '#fff3d6', '#dcc8a8', 'PASAR\nTELUR', '#7a5c12', '#ffffff', '#c8a04a', 23); // pasar telur subuh
-  ruang(A, 180, '#dcefe2', '#b8c8a8', 'KASIR\nWARUNG', '#123a2a', '#7ee2a8', '#4a9e6a', 24); // meja kasir warung
-  ruang(A, 240, '#f2e8d8', '#c8b898', 'MENU\nBARU', '#6a4a1e', '#ffe8b8', '#a87a4a', 25); // ruang menu baru
-  ruang(A, 300, '#e2f2e8', '#a8c8b8', 'PETERNAK\nTELUR', '#1e5c4a', '#ffffff', '#3a9e7a', 26); // kandang peternak
-  ruang(A, 360, '#1e4a34', '#3a5c4a', 'WARUNG\nRAMAI', '#0e241a', '#ffd23a', '#2e7a5c', 27); // warung ramai malam
-  prop(A, 'kotak', 'prop0', 'TELUR 10 KG', '#c99668');
-  prop(A, 'kalender', 'prop1', 'SEBULAN', '#e2473f');
-  prop(A, 'amplop', 'prop2', 'RUGI 1,5 JT', '#e2a83a');
-  prop(A, 'gelembung', 'prop3', 'NAIK SERIBU', '#ffffff');
-  prop(A, 'hp', 'prop4', 'HARGA BARU', '#2e7a5c');
-  prop(A, 'brankas', 'prop5', 'UNTUNG AMAN', '#37b67a');
+  ruang(A, 0, '#1e4a34', '#3a5c4a', 'TOKO\nEMAS', '#0e241a', '#ffd23a', '#c8a04a', 28); // toko emas hijau
+  ruang(A, 60, '#f6ecd8', '#d8c098', 'TABUNGAN\nEMAS', '#5c4412', '#ffd23a', '#c99668', 29); // ruang tabungan emas
+  ruang(A, 120, '#dcefe2', '#b8c8a8', 'HARGA\nEMAS', '#123a2a', '#7ee2a8', '#4a9e6a', 30); // grafik harga emas
+  ruang(A, 180, '#e8f2dc', '#b8c8a8', 'PLATFORM\nRESMI', '#2e5c2e', '#ffffff', '#6a9e5c', 31); // meja platform resmi
+  ruang(A, 240, '#fff3d6', '#dcc8a8', 'BRANKAS\nEMAS', '#7a5c12', '#ffffff', '#c8a04a', 32); // brankas emas mini
+  ruang(A, 300, '#e2f2e8', '#a8c8b8', 'KONSULTASI\nKEUANGAN', '#1e5c4a', '#ffffff', '#3a9e7a', 33); // ruang konsultasi keuangan
+  ruang(A, 360, '#f8f0d8', '#d8ccb0', 'MASA\nDEPAN', '#7a5c12', '#ffd23a', '#c8a04a', 34); // teras masa depan
+  prop(A, 'brankas', 'prop0', 'EMAS 1,2 JT', '#c8a04a');
+  prop(A, 'kalender', 'prop1', '12 BULAN', '#37b67a');
+  prop(A, 'hp', 'prop2', 'BELI EMAS', '#2e7a5c');
+  prop(A, 'kunci', 'prop3', 'SIMPAN BUKTI', '#ffd23a');
+  prop(A, 'gelembung', 'prop4', 'RUTIN YA!', '#ffffff');
+  prop(A, 'amplop', 'prop5', '100 RIBU', '#e2a83a');
   prop(A, 'koin', 'prop6', 'MaLiclips', '#ffd23a'); // identitas MaLiclips, tampil di outro
   return A.selesai();
 }
