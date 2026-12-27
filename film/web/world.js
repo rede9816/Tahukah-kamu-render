@@ -1,5 +1,5 @@
 
-// world.js episode "Link Undangan Nikahan Bisa Kuras Rekening" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Password WiFi Bocor, Tetangga Ikut Pakai" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -145,14 +145,14 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f2d8b8', '#c8a878', 'WARUNG\nKOPI', '#5c3412', '#ffe8c2', '#a87850', 5); // warung kopi sore
-  ruang(A, 60, '#1e3a2e', '#3a5c4a', 'CHAT\nMASUK', '#0e241a', '#7ee2a8', '#2e7a5c', 6); // ruang chat raksasa
-  ruang(A, 120, '#d8e8f2', '#b8c8d8', 'BANK MINI\nAMAN', '#123a5c', '#ffffff', '#4a7a9e', 7); // bank mini
-  ruang(A, 180, '#f8e0e8', '#e0c0cc', 'UNDANGAN\nNIKAH', '#7a2a4a', '#ffd8e8', '#c86a8a', 8); // teras undangan
-  ruang(A, 240, '#e8e0c8', '#c8b898', 'POS\nKAMLING', '#4a3a1e', '#ffd23a', '#8a7a4a', 9); // pos keamanan kampung
-  prop(A, 'amplop', 'prop0', 'UNDANGAN.APK', '#e2473f');
-  prop(A, 'kunci', 'prop1', 'OTP', '#ffd23a');
-  prop(A, 'gelembung', 'prop2', 'KLIK AKU!', '#ffffff');
-  prop(A, 'brankas', 'prop3', 'SALDO', '#4a7a9e');
+  ruang(A, 0, '#f6d9a0', '#c8a878', 'TERAS\nRUMAH', '#5c4412', '#ffe8b8', '#a88450', 10); // teras rumah sore
+  ruang(A, 60, '#d8e8d0', '#b8c8a8', 'KOS\nPUTRA', '#2e4a1e', '#d8ffc2', '#6a9e4a', 11); // kamar kos sempit
+  ruang(A, 120, '#22304a', '#2c3a55', 'ROUTER\nONLINE', '#0e1a2e', '#7ee2ff', '#3a5a8a', 12); // ruang router
+  ruang(A, 180, '#2a2e4a', '#6a7088', 'KAMPUNG\nMALAM', '#141830', '#ffd8a8', '#4a5070', 13); // jalan kampung malam
+  ruang(A, 240, '#f2e0d0', '#d8b898', 'RUANG\nKELUARGA', '#6a3a1e', '#ffe0c2', '#b87850', 14); // ruang keluarga
+  prop(A, 'menara', 'prop0', 'WIFI', '#37b6e0');
+  prop(A, 'kunci', 'prop1', 'PASSWORD', '#ffd23a');
+  prop(A, 'mata', 'prop2', 'DIINTIP', '#e2473f');
+  prop(A, 'hp', 'prop3', 'STREAMING', '#2fb5a8');
   return A.selesai();
 }
