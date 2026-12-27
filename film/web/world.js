@@ -1,5 +1,5 @@
 
-// world.js episode "Cek HP Disadap: Kode *#21# Itu Mitos, Ini Bahayanya" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Password Sama di Banyak Akun? Satu Bocor Semua Jebol" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -135,12 +135,6 @@ function prop(A, kind, name, label, color) {
     for (let r = 0; r < 3; r++) for (let i = 0; i < 5; i++)
       add(sp(0.045, 10), S('', (r * 5 + i) % 4 ? '#c8ccd4' : '#e2473f', 0.5), -0.32 + i * 0.16, 1.08 - r * 0.24, 0.05, g);
     add(pl(0.9, 0.28), papan(label, 640, 190, '#7a1e1e', '#ffffff', 88), 0, 0.34, 0.1, g);
-  } else if (kind === 'koin') {
-    add(cy(0.52, 0.52, 0.12, 36), S('', '#ffd23a', 0.3, { em: '#e8a81c', ei: 0.45 }), 0, 1.08, 0, g, [Math.PI / 2, 0, 0]);
-    add(tor(0.52, 0.05), S('', '#e8a81c', 0.35), 0, 1.08, 0.05, g);
-    add(tor(0.38, 0.028), S('', '#fff0b8', 0.35), 0, 1.08, 0.07, g);
-    add(pl(0.62, 0.34), papan('Rp', 384, 220, '#ffd23a', '#7a4a08', 150), 0, 1.08, 0.08, g);
-    add(pl(0.94, 0.28), papan(label, 640, 190, '#123a2a', '#ffd23a', 96), 0, 0.34, 0.1, g);
   } else { // kotak bertumpuk
     add(bx(0.85, 0.62, 0.62, 1.2, 0.03), C, 0, 0.32, 0, g, [0, 0.15, 0]);
     add(bx(0.66, 0.5, 0.5, 1.2, 0.03), S('', '#c98f55', 0.8), 0.08, 0.88, 0, g, [0, -0.2, 0]);
@@ -151,18 +145,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2e3450', '#d8c8b0', 'KONTER\nPULSA', '#1d1430', '#ffd23a', '#7a4a9e', 0); // konter pulsa malam
-  ruang(A, 60, '#1e2e4a', '#b8c8d0', 'DIAL\nPAD', '#1d1430', '#ffd23a', '#4a7a9e', 1); // ruang dial pad raksasa
-  ruang(A, 120, '#f2d8b8', '#c8a878', 'WARUNG\nKOPI', '#1d1430', '#ffd23a', '#a87850', 2); // warung kopi sore
-  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'SMS\nMASUK', '#1d1430', '#ffd23a', '#5a6a9e', 3); // ruang SMS masuk
-  ruang(A, 240, '#d8e8f2', '#c8b898', 'BANK\nMINI', '#1d1430', '#ffd23a', '#8a7a4a', 4); // bank mini
-  ruang(A, 300, '#2e3a5c', '#a8c898', 'RUMAH\nAMAN', '#1d1430', '#ffd23a', '#5c9e5c', 5); // teras rumah malam
-  ruang(A, 360, '#e8e0c8', '#d8b890', 'POS\nKAMLING', '#1d1430', '#ffd23a', '#b87850', 6); // pos kamling
-  prop(A, 'hp', 'prop0', '*#21#', '#e2473f');
-  prop(A, 'kunci', 'prop1', 'OTP', '#ffd23a');
-  prop(A, 'gelembung', 'prop2', 'DARI OPERATOR?', '#ffffff');
-  prop(A, 'mata', 'prop3', 'DIALIHKAN', '#e2473f');
-  prop(A, 'perisai', 'prop4', '##002#', '#37b67a');
-  prop(A, 'brankas', 'prop5', 'REKENING', '#4a7a9e');
+  ruang(A, 0, '#3a3a42', '#6a6a72', 'BRANKAS\nRAHASIA', '#1d1d24', '#ffd23a', '#8a8a92', 7); // ruang brankas
+  ruang(A, 60, '#e8ecf2', '#c0c8d4', 'KANTOR\nBANK', '#1e3a5c', '#ffd23a', '#5a7a9e', 8); // kantor bank
+  ruang(A, 120, '#d0e4f0', '#a8c0d0', 'ATM\nBERSAMA', '#123a5c', '#7ee2ff', '#4a7a9e', 9); // bilik ATM
+  ruang(A, 180, '#d8e8d0', '#b8c8a8', 'KOS\nPUTRA', '#2e4a1e', '#d8ffc2', '#6a9e4a', 10); // kamar kos sempit
+  ruang(A, 240, '#4a1e2e', '#8a5a6a', 'DATA\nBOCOR', '#2a0e1a', '#ff8ab0', '#9e3a5c', 11); // ruang data bocor
+  ruang(A, 300, '#dcefe2', '#a8c8b8', 'VERIFIKASI\n2 LANGKAH', '#1e5c3a', '#d8ffe8', '#4a9e6a', 12); // ruang verifikasi
+  ruang(A, 360, '#e8f2dc', '#b8c8a8', 'AKUN\nAMAN', '#2e5c2e', '#e8ffd8', '#6a9e5c', 13); // teras rumah aman
+  prop(A, 'kunci', 'prop0', 'PASSWORD SAMA', '#e2473f');
+  prop(A, 'brankas', 'prop1', 'E-WALLET', '#4a7a9e');
+  prop(A, 'kalender', 'prop2', 'TAHUN LAHIR', '#ffd23a');
+  prop(A, 'jam', 'prop3', 'BERTAHUN-TAHUN', '#e2473f');
+  prop(A, 'perisai', 'prop4', '2 LANGKAH', '#37b67a');
+  prop(A, 'kunci', 'prop5', 'AKUN AMAN', '#37b67a');
   return A.selesai();
 }
