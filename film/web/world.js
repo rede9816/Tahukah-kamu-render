@@ -1,5 +1,5 @@
 
-// world.js episode "Sewa Kos Naik Rp100 Ribu, Setahun Rp1,2 Juta" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Beli Beras 5 Kg vs 25 Kg, Hemat Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,19 +151,19 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#dcefe2', '#b8c8a8', 'KOS\nPUTRA', '#123a2a', '#ffd23a', '#4a9e6a', 0); // lorong kos hijau
-  ruang(A, 60, '#f6ecd8', '#d8c098', 'KAMAR\nKOS', '#5c4412', '#ffe8b8', '#c99668', 1); // kamar kos sempit
-  ruang(A, 120, '#e8f2dc', '#b8c8a8', 'IBU KOS\nRAMAH', '#2e5c2e', '#ffffff', '#6a9e5c', 2); // ruang ibu kos
-  ruang(A, 180, '#f2e0b8', '#c8a878', 'TERAS\nKOS', '#6a4a1e', '#ffd23a', '#a87a4a', 3); // teras kos sore
-  ruang(A, 240, '#d8ecd8', '#a8c898', 'KOS\nSEBELAH', '#1e5c3a', '#d8ffe8', '#4a9e6a', 4); // kos sebelah murah
-  ruang(A, 300, '#fff3d6', '#dcc8a8', 'NEGO\nSEWA', '#7a5c12', '#ffffff', '#c8a04a', 5); // meja nego sewa
-  ruang(A, 360, '#e2f2e8', '#a8c8b8', 'KAMAR\nBARU', '#1e5c4a', '#7ee2a8', '#3a9e7a', 6); // kamar baru lega
-  prop(A, 'kalender', 'prop0', '12 BULAN', '#37b67a');
-  prop(A, 'brankas', 'prop1', 'DANA DARURAT', '#2e7a5c');
-  prop(A, 'amplop', 'prop2', 'TAGIHAN KOS', '#e2a83a');
-  prop(A, 'kunci', 'prop3', 'KAMAR KOS', '#ffd23a');
-  prop(A, 'gelembung', 'prop4', 'NEGO DULU!', '#ffffff');
-  prop(A, 'kotak', 'prop5', 'PINDAH KOS', '#c99668');
+  ruang(A, 0, '#f6ecd8', '#d8c098', 'TOKO\nBERAS', '#5c4412', '#ffd23a', '#c99668', 7); // toko beras pagi
+  ruang(A, 60, '#e8f2dc', '#b8c8a8', 'GUDANG\nBERAS', '#2e5c2e', '#ffffff', '#6a9e5c', 8); // gudang karung beras
+  ruang(A, 120, '#fff3d6', '#dcc8a8', 'PASAR\nSEMBAKO', '#7a5c12', '#ffffff', '#c8a04a', 9); // pasar sembako
+  ruang(A, 180, '#dcefe2', '#b8c8a8', 'DAPUR\nKOS', '#123a2a', '#7ee2a8', '#4a9e6a', 10); // dapur kos hijau
+  ruang(A, 240, '#f2e8d8', '#c8b898', 'SIMPAN\nKERING', '#6a4a1e', '#ffe8b8', '#a87a4a', 11); // ruang simpan kering
+  ruang(A, 300, '#e2f2e8', '#a8c8b8', 'PATUNGAN\nBERAS', '#1e5c4a', '#ffffff', '#3a9e7a', 12); // teras patungan teman
+  ruang(A, 360, '#f8f0d8', '#d8ccb0', 'NASI\nPULEN', '#7a5c12', '#ffd23a', '#c8a04a', 13); // meja makan lega
+  prop(A, 'kotak', 'prop0', 'BERAS 25 KG', '#c99668');
+  prop(A, 'tong', 'prop1', 'WADAH KERING', '#37b67a');
+  prop(A, 'kalender', 'prop2', 'SEBULAN', '#e2a83a');
+  prop(A, 'amplop', 'prop3', 'HEMAT 50RB', '#ffd23a');
+  prop(A, 'gelembung', 'prop4', 'BAGI DUA!', '#ffffff');
+  prop(A, 'brankas', 'prop5', 'DOMPET AMAN', '#2e7a5c');
   prop(A, 'koin', 'prop6', 'MaLiclips', '#ffd23a'); // identitas MaLiclips, tampil di outro
   return A.selesai();
 }
