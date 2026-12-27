@@ -1,5 +1,5 @@
 
-// world.js episode "Aplikasi Senter Minta Izin Kamera?" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Main Game Sambil Dicas, HP Bisa Meledak" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -145,18 +145,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#e8ecf2', '#c0c8d4', 'KANTOR\nDIGITAL', '#1e3a5c', '#a8d8ff', '#5a7a9e', 56); // ruang kantor
-  ruang(A, 60, '#3a3a42', '#6a6a72', 'STUDIO\nFOTO', '#1d1d24', '#ffd8ff', '#8a8a92', 57); // studio foto
-  ruang(A, 120, '#2e2a4a', '#5a5480', 'IZIN\nAPLIKASI', '#181430', '#c8b8ff', '#6a5a9e', 58); // ruang izin aplikasi
-  ruang(A, 180, '#24242e', '#4a4a58', 'LORONG\nGELAP', '#101016', '#ffd23a', '#5a5a68', 59); // lorong gelap
-  ruang(A, 240, '#dcf0e8', '#a8c8bc', 'TOKO\nAPLIKASI', '#1e5c4a', '#d8fff0', '#3a9e7a', 60); // toko aplikasi
-  ruang(A, 300, '#e8e4f8', '#b8b0d8', 'CABUT\nIZIN', '#3a2a6a', '#e0d8ff', '#6a5a9e', 61); // ruang cabut izin
-  ruang(A, 360, '#f8f0d8', '#d8ccb0', 'IZIN\nAMAN', '#7a5c12', '#fff0c8', '#c8a04a', 62); // teras terang aman
-  prop(A, 'mata', 'prop0', 'KAMERA ON', '#e2473f');
-  prop(A, 'hp', 'prop1', 'IZIN?', '#6a5a9e');
-  prop(A, 'kunci', 'prop2', 'DATA KAMU', '#ffd23a');
-  prop(A, 'perisai', 'prop3', 'CABUT', '#37b67a');
-  prop(A, 'perisai', 'prop4', 'DICABUT', '#37b67a');
-  prop(A, 'kunci', 'prop5', 'PRIVASI', '#37b67a');
+  ruang(A, 0, '#241430', '#4a2e6a', 'ARENA\nGAME', '#12081e', '#ff8ad8', '#7a3a9e', 63); // arena game neon
+  ruang(A, 60, '#4a2418', '#8a5a44', 'SUHU\nNAIK', '#2a1208', '#ffab7a', '#9e4a2a', 64); // ruang baterai panas
+  ruang(A, 120, '#3a3630', '#6a645c', 'SERVIS\nMALAM', '#1e1c18', '#ffd23a', '#8a7a5c', 65); // bengkel servis malam
+  ruang(A, 180, '#2a2e4a', '#5a6080', 'KAMAR\nGAMING', '#141830', '#8ad8ff', '#4a5a9e', 66); // kamar gaming
+  ruang(A, 240, '#e4f0d8', '#b4c8a0', 'TAMAN\nPAGI', '#3a5c2e', '#e8ffd8', '#6a9e5c', 67); // taman pagi
+  ruang(A, 300, '#e2ecf8', '#a8bcd8', 'ISTIRAHAT\nDULU', '#1e4a7a', '#c8e8ff', '#4a7aae', 68); // ruang istirahat HP
+  ruang(A, 360, '#e8f2dc', '#b8c8a8', 'HP\nSEHAT', '#2e5c2e', '#e8ffd8', '#6a9e5c', 69); // teras pagi segar
+  prop(A, 'api', 'prop0', 'PANAS!', '#ff7a2a');
+  prop(A, 'baterai', 'prop1', 'KEMBUNG', '#e2473f');
+  prop(A, 'kabel', 'prop2', 'DICAS', '#ffd23a');
+  prop(A, 'jam', 'prop3', '20 MENIT', '#37b67a');
+  prop(A, 'baterai', 'prop4', 'SEHAT', '#37b67a');
+  prop(A, 'perisai', 'prop5', 'HP AWET', '#37b67a');
   return A.selesai();
 }
