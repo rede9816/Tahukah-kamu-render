@@ -78,5 +78,5 @@ jobs:
             -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 \
             -c:a copy -t 30 -movflags +faststart output/foto-dihapus-belum-tentu-hilang.mp4
           ls -lh output
-          tag="film-${{ github.run_number }}"
+          tag="film-paralel-${{ github.run_number }}"
           gh release create "$tag" output/*.mp4 --title "Film 2.5D $tag" --notes "Render film 2.5D paralel GitHub Actions run ${{ github.run_number }}"
