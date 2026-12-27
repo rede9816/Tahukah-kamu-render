@@ -1,5 +1,5 @@
 
-// world.js episode "Gaji Harian Rp100 Ribu, Sebulan Kalah UMR?" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Baterai Cepat Habis? Cek 3 Penyebabnya" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -135,12 +135,6 @@ function prop(A, kind, name, label, color) {
     for (let r = 0; r < 3; r++) for (let i = 0; i < 5; i++)
       add(sp(0.045, 10), S('', (r * 5 + i) % 4 ? '#c8ccd4' : '#e2473f', 0.5), -0.32 + i * 0.16, 1.08 - r * 0.24, 0.05, g);
     add(pl(0.9, 0.28), papan(label, 640, 190, '#7a1e1e', '#ffffff', 88), 0, 0.34, 0.1, g);
-  } else if (kind === 'koin') {
-    add(cy(0.52, 0.52, 0.12, 36), S('', '#ffd23a', 0.3, { em: '#e8a81c', ei: 0.45 }), 0, 1.08, 0, g, [Math.PI / 2, 0, 0]);
-    add(tor(0.52, 0.05), S('', '#e8a81c', 0.35), 0, 1.08, 0.05, g);
-    add(tor(0.38, 0.028), S('', '#fff0b8', 0.35), 0, 1.08, 0.07, g);
-    add(pl(0.62, 0.34), papan('Rp', 384, 220, '#ffd23a', '#7a4a08', 150), 0, 1.08, 0.08, g);
-    add(pl(0.94, 0.28), papan(label, 640, 190, '#123a2a', '#ffd23a', 96), 0, 0.34, 0.1, g);
   } else { // kotak bertumpuk
     add(bx(0.85, 0.62, 0.62, 1.2, 0.03), C, 0, 0.32, 0, g, [0, 0.15, 0]);
     add(bx(0.66, 0.5, 0.5, 1.2, 0.03), S('', '#c98f55', 0.8), 0.08, 0.88, 0, g, [0, -0.2, 0]);
@@ -151,19 +145,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f2e0b8', '#c8a878', 'PROYEK\nPAGI', '#6a4a1e', '#ffd23a', '#a87a4a', 42); // lokasi proyek pagi
-  ruang(A, 60, '#e8f2dc', '#b8c8a8', 'GAJI\nHARIAN', '#2e5c2e', '#ffffff', '#6a9e5c', 43); // loket gaji harian
-  ruang(A, 120, '#dcefe2', '#b8c8a8', 'ISTIRAHAT\nDULU', '#123a2a', '#7ee2a8', '#4a9e6a', 44); // kamar kos istirahat
-  ruang(A, 180, '#e2f2e8', '#a8c8b8', 'KANTOR\nKOTA', '#1e5c4a', '#ffffff', '#3a9e7a', 45); // kantor kota besar
-  ruang(A, 240, '#f6ecd8', '#d8c098', 'WARUNG\nKOPI', '#5c4412', '#ffe8b8', '#c99668', 46); // warung kopi pekerja
-  ruang(A, 300, '#fff3d6', '#dcc8a8', 'KONTRAK\nKERJA', '#7a5c12', '#ffffff', '#c8a04a', 47); // meja kontrak kerja
-  ruang(A, 360, '#d8ecd8', '#a8c898', 'DANA\nDARURAT', '#1e5c3a', '#d8ffe8', '#4a9e6a', 48); // teras dana darurat
-  prop(A, 'amplop', 'prop0', '100 RIBU', '#e2a83a');
-  prop(A, 'kalender', 'prop1', '25 HARI', '#37b67a');
-  prop(A, 'perisai', 'prop2', 'BPJS?', '#e2473f');
-  prop(A, 'hp', 'prop3', 'GAJI CAIR', '#2e7a5c');
-  prop(A, 'gelembung', 'prop4', 'KONTRAK DULU!', '#ffffff');
-  prop(A, 'brankas', 'prop5', 'CADANGAN', '#2e7a5c');
-  prop(A, 'koin', 'prop6', 'MaLiclips', '#ffd23a'); // identitas MaLiclips, tampil di outro
+  ruang(A, 0, '#f6d9a0', '#c8a878', 'SIANG\nTERIK', '#5c4412', '#ffe8b8', '#a88450', 14); // teras siang terik
+  ruang(A, 60, '#e8dcc8', '#c8b898', 'BENGKEL\nHP', '#5c4412', '#ffd23a', '#a88450', 15); // bengkel HP
+  ruang(A, 120, '#3a1e3a', '#6a4a6a', 'APLIKASI\nLATAR', '#1e0e24', '#ff8ad8', '#8a4a8a', 16); // ruang streaming
+  ruang(A, 180, '#2a2e4a', '#6a7088', 'SINYAL\nLEMAH', '#141830', '#ffd8a8', '#4a5070', 17); // jalan kampung malam
+  ruang(A, 240, '#1e3a4a', '#3a5a6a', 'CARI\nJARINGAN', '#0e2430', '#7ee2ff', '#2e7a9e', 18); // menara data
+  ruang(A, 300, '#e0ecf8', '#a8bcd0', 'ATUR\nBATERAI', '#1e4a6a', '#c8e8ff', '#4a7a9e', 19); // ruang pengaturan
+  ruang(A, 360, '#e4f0d8', '#b4c8a0', 'BATERAI\nAWET', '#3a5c2e', '#e8ffd8', '#6a9e5c', 20); // taman pagi
+  prop(A, 'baterai', 'prop0', 'TINGGAL 10%', '#e2473f');
+  prop(A, 'hp', 'prop1', 'TERANG BANGET', '#ffd23a');
+  prop(A, 'kotak', 'prop2', 'APLIKASI LATAR', '#8a4a8a');
+  prop(A, 'menara', 'prop3', 'SINYAL LEMAH', '#37b6e0');
+  prop(A, 'kunci', 'prop4', 'BATASI', '#37b67a');
+  prop(A, 'baterai', 'prop5', 'AWET!', '#37b67a');
   return A.selesai();
 }
