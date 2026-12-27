@@ -1,5 +1,5 @@
 
-// world.js episode "Charger Murah Bisa Bakar HP Mahalmu" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Link Undangan Nikahan Bisa Kuras Rekening" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -145,14 +145,14 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#3a2e5c', '#d8c8b0', 'KONTER\nAKSESORIS', '#1d1430', '#ffd23a', '#7a4a9e', 0); // konter aksesoris malam
-  ruang(A, 60, '#cfe0e8', '#b8c8d0', 'SERVIS HP\nCEPAT', '#123a5c', '#7ee2ff', '#4a7a9e', 1); // meja servis HP
-  ruang(A, 120, '#4a1e1e', '#8a5a4a', 'ZONA\nBATERAI', '#2a0e0e', '#ff8a5a', '#9e3a2a', 2); // ruang baterai raksasa
-  ruang(A, 180, '#f6e3c2', '#d9c8a8', 'ELEKTRONIK\nGARANSI', '#5c3a12', '#ffd23a', '#c99668', 3); // toko elektronik
-  ruang(A, 240, '#2e3a5c', '#9aa8b8', 'RUMAH\nAMAN', '#141e30', '#a8d8ff', '#5a6a9e', 4); // teras rumah malam
-  prop(A, 'baterai', 'prop0', 'PANAS!', '#e2473f');
-  prop(A, 'kabel', 'prop1', 'LONGGAR', '#ffd23a');
-  prop(A, 'api', 'prop2', 'BAHAYA', '#ff7a2a');
-  prop(A, 'kotak', 'prop3', 'CHARGER 15RB', '#7a4a9e');
+  ruang(A, 0, '#f2d8b8', '#c8a878', 'WARUNG\nKOPI', '#5c3412', '#ffe8c2', '#a87850', 5); // warung kopi sore
+  ruang(A, 60, '#1e3a2e', '#3a5c4a', 'CHAT\nMASUK', '#0e241a', '#7ee2a8', '#2e7a5c', 6); // ruang chat raksasa
+  ruang(A, 120, '#d8e8f2', '#b8c8d8', 'BANK MINI\nAMAN', '#123a5c', '#ffffff', '#4a7a9e', 7); // bank mini
+  ruang(A, 180, '#f8e0e8', '#e0c0cc', 'UNDANGAN\nNIKAH', '#7a2a4a', '#ffd8e8', '#c86a8a', 8); // teras undangan
+  ruang(A, 240, '#e8e0c8', '#c8b898', 'POS\nKAMLING', '#4a3a1e', '#ffd23a', '#8a7a4a', 9); // pos keamanan kampung
+  prop(A, 'amplop', 'prop0', 'UNDANGAN.APK', '#e2473f');
+  prop(A, 'kunci', 'prop1', 'OTP', '#ffd23a');
+  prop(A, 'gelembung', 'prop2', 'KLIK AKU!', '#ffffff');
+  prop(A, 'brankas', 'prop3', 'SALDO', '#4a7a9e');
   return A.selesai();
 }
