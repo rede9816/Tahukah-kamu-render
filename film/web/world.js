@@ -1,5 +1,5 @@
 
-// world.js episode "Nomor HP Bekasmu Dipakai Orang Lain" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Live Location Lupa Mati, Kamu Dilacak" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -145,18 +145,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f2e0d0', '#d8b898', 'KANTOR\nPOS', '#7a3412', '#ffffff', '#c87a3a', 42); // kantor pos
-  ruang(A, 60, '#e8f2d8', '#c0d0a8', 'LOKET\nPULSA', '#3a5c1e', '#e8ffd8', '#7a9e4a', 43); // loket pulsa
-  ruang(A, 120, '#d8e4ec', '#a8bcc8', 'TELEPON\nUMUM', '#1e4a6a', '#a8e0ff', '#4a7a9e', 44); // ruang telepon umum
-  ruang(A, 180, '#3a2a4a', '#6a5a7a', 'PASAR\nMALAM', '#1e1430', '#ffd8ff', '#8a5a9e', 45); // pasar malam
-  ruang(A, 240, '#f8ecd8', '#dcc8a8', 'GERAI\nOPERATOR', '#8a1e3a', '#ffffff', '#e24a7a', 46); // gerai operator
-  ruang(A, 300, '#f2e8f8', '#c8b8d8', 'GANTI\nNOMOR', '#4a2a6a', '#e8d8ff', '#8a6aae', 47); // ruang ganti nomor
-  ruang(A, 360, '#dcefe2', '#a8c8b8', 'AKUN\nAMAN', '#1e5c3a', '#d8ffe8', '#4a9e6a', 48); // teras akun aman
-  prop(A, 'hp', 'prop0', 'OTP MASUK', '#e2473f');
-  prop(A, 'amplop', 'prop1', 'NOMOR BARU', '#ffd23a');
-  prop(A, 'kunci', 'prop2', 'AKUNMU', '#37b67a');
-  prop(A, 'gelembung', 'prop3', 'SIAPA INI?', '#ffffff');
-  prop(A, 'perisai', 'prop4', 'VERIFIKASI', '#37b67a');
-  prop(A, 'kunci', 'prop5', 'NOMOR BARU', '#37b67a');
+  ruang(A, 0, '#dcecd0', '#a8c898', 'TAMAN\nKOTA', '#2e5c2e', '#e8ffd8', '#5c9e5c', 49); // taman kota sore
+  ruang(A, 60, '#e4e0d8', '#b8b0a0', 'STASIUN\nKERETA', '#4a3a2e', '#ffd8a8', '#8a7a68', 50); // stasiun kereta
+  ruang(A, 120, '#1e3a2e', '#3a5c4a', 'PETA\nLANGSUNG', '#0e241a', '#7ee2a8', '#2e7a5c', 51); // ruang peta raksasa
+  ruang(A, 180, '#f2e0cc', '#d8b890', 'KAFE\nSORE', '#6a3a1e', '#ffe0c2', '#b87850', 52); // kafe pinggir jalan
+  ruang(A, 240, '#d8e4f0', '#a8bccc', 'JEMBATAN\nKOTA', '#1e4a6a', '#a8e0ff', '#4a7a9e', 53); // jembatan penyeberangan
+  ruang(A, 300, '#e0f0e8', '#a8c8bc', 'ATUR\nLOKASI', '#1e5c4a', '#d8fff0', '#3a9e7a', 54); // ruang pengaturan lokasi
+  ruang(A, 360, '#f6ecd8', '#d8c0a0', 'LOKASI\nMATI', '#6a4a1e', '#ffe8c2', '#a87a4a', 55); // taman sore aman
+  prop(A, 'pin', 'prop0', 'KAMU DI SINI', '#e2473f');
+  prop(A, 'mata', 'prop1', 'DILACAK', '#ffd23a');
+  prop(A, 'hp', 'prop2', 'LIVE 24 JAM', '#2fb5a8');
+  prop(A, 'perisai', 'prop3', 'MATIKAN', '#37b67a');
+  prop(A, 'pin', 'prop4', 'SUDAH MATI', '#37b67a');
+  prop(A, 'perisai', 'prop5', 'PRIVASI', '#37b67a');
   return A.selesai();
 }
