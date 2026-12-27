@@ -1,5 +1,5 @@
 
-// world.js episode "PIN Tanggal Lahir Gampang Ditebak" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "HP Lemot? Hapus Cache Dulu" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -145,18 +145,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f8f0d8', '#d8ccb0', 'MINIMARKET\n24 JAM', '#7a1e1e', '#ffffff', '#e2473f', 21); // minimarket malam
-  ruang(A, 60, '#d0e4f0', '#a8c0d0', 'ATM\nBERSAMA', '#123a5c', '#7ee2ff', '#4a7a9e', 22); // bilik ATM
-  ruang(A, 120, '#3a3a42', '#6a6a72', 'BRANKAS\nRAHASIA', '#1d1d24', '#ffd23a', '#8a8a92', 23); // ruang brankas
-  ruang(A, 180, '#e0ecd8', '#b8c8a8', 'HALTE\nBUS', '#2e5c2e', '#ffffff', '#5c9e5c', 24); // halte bus pagi
-  ruang(A, 240, '#e8ecf2', '#c0c8d4', 'KANTOR\nBANK', '#1e3a5c', '#ffd23a', '#5a7a9e', 25); // kantor bank
-  ruang(A, 300, '#dce8f2', '#a8bccc', 'GANTI\nPIN', '#123a5c', '#c8e8ff', '#4a7a9e', 26); // ruang ganti PIN
-  ruang(A, 360, '#e8f2dc', '#b8c8a8', 'RUMAH\nAMAN', '#2e5c2e', '#e8ffd8', '#6a9e5c', 27); // teras rumah aman
-  prop(A, 'brankas', 'prop0', 'PIN?', '#8a8a92');
-  prop(A, 'kunci', 'prop1', '1234', '#e2473f');
-  prop(A, 'kalender', 'prop2', 'TGL LAHIR', '#ffd23a');
-  prop(A, 'perisai', 'prop3', 'PIN ACAK', '#37b67a');
-  prop(A, 'kunci', 'prop4', 'PIN BARU', '#37b67a');
-  prop(A, 'perisai', 'prop5', 'REKENING AMAN', '#37b67a');
+  ruang(A, 0, '#e8dcc8', '#c8b898', 'BENGKEL\nHP', '#5c4412', '#ffd23a', '#a88450', 28); // bengkel HP
+  ruang(A, 60, '#4a3a5c', '#7a6a8a', 'GUDANG\nAPLIKASI', '#241430', '#d8b8ff', '#7a5a9e', 29); // gudang aplikasi
+  ruang(A, 120, '#1e2e4a', '#3a4a6a', 'MEMORI\nPENUH', '#0e1830', '#7ee2ff', '#4a6a9e', 30); // ruang memori
+  ruang(A, 180, '#f8e8c8', '#d8b888', 'PASAR\nPAGI', '#7a4a12', '#ffe8b8', '#c88a4a', 31); // pasar pagi
+  ruang(A, 240, '#dce8dc', '#b8c8b8', 'MEJA\nKERJA', '#2e4a2e', '#d8ffd8', '#6a9e6a', 32); // meja kerja rumah
+  ruang(A, 300, '#e2f2e8', '#a8c8b8', 'RESTART\nHP', '#1e5c3a', '#d8ffe8', '#4a9e6a', 33); // ruang restart HP
+  ruang(A, 360, '#f8ecd0', '#d8c098', 'HP\nKENCANG', '#7a4a12', '#ffe8b8', '#c88a4a', 34); // teras pagi cerah
+  prop(A, 'kotak', 'prop0', 'CACHE 2GB', '#7a5a9e');
+  prop(A, 'tong', 'prop1', 'BERSIHKAN', '#37b67a');
+  prop(A, 'jam', 'prop2', 'LEMOT', '#e2473f');
+  prop(A, 'hp', 'prop3', 'KENCANG!', '#2fb5a8');
+  prop(A, 'jam', 'prop4', 'JADI CEPAT', '#37b67a');
+  prop(A, 'hp', 'prop5', 'LEGA!', '#2fb5a8');
   return A.selesai();
 }
