@@ -1,5 +1,5 @@
 
-// world.js episode "Kuota Habis Dimakan Aplikasi Latar" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Nomor HP Bekasmu Dipakai Orang Lain" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -145,18 +145,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2e3450', '#6a7088', 'HALTE\nMALAM', '#141830', '#a8d8ff', '#4a5070', 35); // halte bus malam
-  ruang(A, 60, '#3a1e3a', '#6a4a6a', 'STREAMING\nHD', '#1e0e24', '#ff8ad8', '#8a4a8a', 36); // ruang streaming
-  ruang(A, 120, '#1e3a4a', '#3a5a6a', 'DATA\nCENTER', '#0e2430', '#7ee2ff', '#2e7a9e', 37); // menara data
-  ruang(A, 180, '#4a3a2e', '#8a7a68', 'KOS\nMALAM', '#2a1e14', '#ffd8a8', '#9e7a50', 38); // kamar kos malam
-  ruang(A, 240, '#f2e4c8', '#d8c098', 'PULSA\nKUOTA', '#7a3412', '#ffe8b8', '#c87a3a', 39); // warung pulsa
-  ruang(A, 300, '#e0ecf8', '#a8bcd0', 'ATUR\nDATA', '#1e4a6a', '#c8e8ff', '#4a7a9e', 40); // ruang pengaturan data
-  ruang(A, 360, '#e8f2dc', '#b8c8a8', 'KUOTA\nHEMAT', '#2e5c2e', '#e8ffd8', '#6a9e5c', 41); // teras hemat kuota
-  prop(A, 'menara', 'prop0', 'DATA', '#37b6e0');
-  prop(A, 'kotak', 'prop1', '100 MB', '#e2473f');
-  prop(A, 'hp', 'prop2', 'AUTO-UNDUH', '#8a4a8a');
-  prop(A, 'kunci', 'prop3', 'BATASI', '#37b67a');
-  prop(A, 'kunci', 'prop4', 'WIFI SAJA', '#37b67a');
-  prop(A, 'kotak', 'prop5', 'HEMAT', '#37b67a');
+  ruang(A, 0, '#f2e0d0', '#d8b898', 'KANTOR\nPOS', '#7a3412', '#ffffff', '#c87a3a', 42); // kantor pos
+  ruang(A, 60, '#e8f2d8', '#c0d0a8', 'LOKET\nPULSA', '#3a5c1e', '#e8ffd8', '#7a9e4a', 43); // loket pulsa
+  ruang(A, 120, '#d8e4ec', '#a8bcc8', 'TELEPON\nUMUM', '#1e4a6a', '#a8e0ff', '#4a7a9e', 44); // ruang telepon umum
+  ruang(A, 180, '#3a2a4a', '#6a5a7a', 'PASAR\nMALAM', '#1e1430', '#ffd8ff', '#8a5a9e', 45); // pasar malam
+  ruang(A, 240, '#f8ecd8', '#dcc8a8', 'GERAI\nOPERATOR', '#8a1e3a', '#ffffff', '#e24a7a', 46); // gerai operator
+  ruang(A, 300, '#f2e8f8', '#c8b8d8', 'GANTI\nNOMOR', '#4a2a6a', '#e8d8ff', '#8a6aae', 47); // ruang ganti nomor
+  ruang(A, 360, '#dcefe2', '#a8c8b8', 'AKUN\nAMAN', '#1e5c3a', '#d8ffe8', '#4a9e6a', 48); // teras akun aman
+  prop(A, 'hp', 'prop0', 'OTP MASUK', '#e2473f');
+  prop(A, 'amplop', 'prop1', 'NOMOR BARU', '#ffd23a');
+  prop(A, 'kunci', 'prop2', 'AKUNMU', '#37b67a');
+  prop(A, 'gelembung', 'prop3', 'SIAPA INI?', '#ffffff');
+  prop(A, 'perisai', 'prop4', 'VERIFIKASI', '#37b67a');
+  prop(A, 'kunci', 'prop5', 'NOMOR BARU', '#37b67a');
   return A.selesai();
 }
