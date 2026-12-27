@@ -1,5 +1,5 @@
 
-// world.js episode "Nabung Emas Rp100 Ribu Sebulan, Setahun Jadi Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Cek HP Disadap: 3 Tanda Ini" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -135,12 +135,6 @@ function prop(A, kind, name, label, color) {
     for (let r = 0; r < 3; r++) for (let i = 0; i < 5; i++)
       add(sp(0.045, 10), S('', (r * 5 + i) % 4 ? '#c8ccd4' : '#e2473f', 0.5), -0.32 + i * 0.16, 1.08 - r * 0.24, 0.05, g);
     add(pl(0.9, 0.28), papan(label, 640, 190, '#7a1e1e', '#ffffff', 88), 0, 0.34, 0.1, g);
-  } else if (kind === 'koin') {
-    add(cy(0.52, 0.52, 0.12, 36), S('', '#ffd23a', 0.3, { em: '#e8a81c', ei: 0.45 }), 0, 1.08, 0, g, [Math.PI / 2, 0, 0]);
-    add(tor(0.52, 0.05), S('', '#e8a81c', 0.35), 0, 1.08, 0.05, g);
-    add(tor(0.38, 0.028), S('', '#fff0b8', 0.35), 0, 1.08, 0.07, g);
-    add(pl(0.62, 0.34), papan('Rp', 384, 220, '#ffd23a', '#7a4a08', 150), 0, 1.08, 0.08, g);
-    add(pl(0.94, 0.28), papan(label, 640, 190, '#123a2a', '#ffd23a', 96), 0, 0.34, 0.1, g);
   } else { // kotak bertumpuk
     add(bx(0.85, 0.62, 0.62, 1.2, 0.03), C, 0, 0.32, 0, g, [0, 0.15, 0]);
     add(bx(0.66, 0.5, 0.5, 1.2, 0.03), S('', '#c98f55', 0.8), 0.08, 0.88, 0, g, [0, -0.2, 0]);
@@ -151,19 +145,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#1e4a34', '#3a5c4a', 'TOKO\nEMAS', '#0e241a', '#ffd23a', '#c8a04a', 28); // toko emas hijau
-  ruang(A, 60, '#f6ecd8', '#d8c098', 'TABUNGAN\nEMAS', '#5c4412', '#ffd23a', '#c99668', 29); // ruang tabungan emas
-  ruang(A, 120, '#dcefe2', '#b8c8a8', 'HARGA\nEMAS', '#123a2a', '#7ee2a8', '#4a9e6a', 30); // grafik harga emas
-  ruang(A, 180, '#e8f2dc', '#b8c8a8', 'PLATFORM\nRESMI', '#2e5c2e', '#ffffff', '#6a9e5c', 31); // meja platform resmi
-  ruang(A, 240, '#fff3d6', '#dcc8a8', 'BRANKAS\nEMAS', '#7a5c12', '#ffffff', '#c8a04a', 32); // brankas emas mini
-  ruang(A, 300, '#e2f2e8', '#a8c8b8', 'KONSULTASI\nKEUANGAN', '#1e5c4a', '#ffffff', '#3a9e7a', 33); // ruang konsultasi keuangan
-  ruang(A, 360, '#f8f0d8', '#d8ccb0', 'MASA\nDEPAN', '#7a5c12', '#ffd23a', '#c8a04a', 34); // teras masa depan
-  prop(A, 'brankas', 'prop0', 'EMAS 1,2 JT', '#c8a04a');
-  prop(A, 'kalender', 'prop1', '12 BULAN', '#37b67a');
-  prop(A, 'hp', 'prop2', 'BELI EMAS', '#2e7a5c');
-  prop(A, 'kunci', 'prop3', 'SIMPAN BUKTI', '#ffd23a');
-  prop(A, 'gelembung', 'prop4', 'RUTIN YA!', '#ffffff');
-  prop(A, 'amplop', 'prop5', '100 RIBU', '#e2a83a');
-  prop(A, 'koin', 'prop6', 'MaLiclips', '#ffd23a'); // identitas MaLiclips, tampil di outro
+  ruang(A, 0, '#2a2e4a', '#6a7088', 'KAMAR\nMALAM', '#141830', '#a8d8ff', '#4a5070', 0); // kamar malam gelap
+  ruang(A, 60, '#cfe0e8', '#b8c8d0', 'SERVIS HP\nCEPAT', '#123a5c', '#7ee2ff', '#4a7a9e', 1); // meja servis HP
+  ruang(A, 120, '#4a1e1e', '#8a5a4a', 'ZONA\nBATERAI', '#2a0e0e', '#ff8a5a', '#9e3a2a', 2); // ruang baterai raksasa
+  ruang(A, 180, '#f2d8b8', '#c8a878', 'WARUNG\nKOPI', '#5c3412', '#ffe8c2', '#a87850', 3); // warung kopi sore
+  ruang(A, 240, '#2e2a4a', '#5a5480', 'APLIKASI\nASING', '#181430', '#c8b8ff', '#6a5a9e', 4); // ruang aplikasi asing
+  ruang(A, 300, '#e2ecf8', '#a8bcd8', 'GANTI\nPASSWORD', '#1e4a7a', '#c8e8ff', '#4a7aae', 5); // ruang ganti password
+  ruang(A, 360, '#f8ecd0', '#d8c098', 'HP\nAMAN', '#7a4a12', '#ffe8b8', '#c88a4a', 6); // teras pagi aman
+  prop(A, 'mata', 'prop0', 'DIINTIP?', '#e2473f');
+  prop(A, 'api', 'prop1', 'PANAS SENDIRI', '#ff7a2a');
+  prop(A, 'baterai', 'prop2', 'BOROS!', '#e2473f');
+  prop(A, 'hp', 'prop3', 'APLIKASI ASING', '#6a5a9e');
+  prop(A, 'kunci', 'prop4', 'GANTI PASSWORD', '#37b67a');
+  prop(A, 'perisai', 'prop5', 'HP AMAN', '#37b67a');
   return A.selesai();
 }
