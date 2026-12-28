@@ -1,5 +1,5 @@
 
-// world.js episode "Layar Login Bank Palsu di Atas Aplikasi Asli? Ini Overlay" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "HP Lemot Setelah Update? 2 Pengaturan Biang Keroknya" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#3a2a4a', '#9aa8b8', 'RUANG\nBANK', '#1d1430', '#e8c8ff', '#5a6a9e', 203); // ruang bank mini
-  ruang(A, 60, '#d8e8f2', '#c8b898', 'MEJA\nHP', '#123a5c', '#ffffff', '#4a7a9e', 204); // meja HP melayang
-  ruang(A, 120, '#4a1e1e', '#d8c8b0', 'KANTOR\nAPLIKASI', '#2a0e0e', '#ffb8a8', '#e2473f', 205); // kantor aplikasi palsu
-  ruang(A, 180, '#f6ecd8', '#c8a878', 'RUANG\nIZIN', '#3a2a12', '#ffd23a', '#8a7a4a', 206); // ruang izin aplikasi
-  ruang(A, 240, '#1e3a3a', '#a8c8b8', 'MEJA\nSENTER', '#0e2424', '#a8f0e0', '#37b67a', 207); // meja senter aplikasi
-  ruang(A, 300, '#e8e0c8', '#d8b890', 'BANK\nCABANG', '#3a2a1a', '#ffe8b8', '#b87850', 208); // bank cabang pagi
-  ruang(A, 360, '#2a2a4a', '#b8b8d0', 'TERAS\nCEK', '#14142a', '#c8d8ff', '#5c5c9e', 209); // teras cek izin
-  prop(A, 'hp', 'prop0', 'LOGIN BANK?', '#e2473f');
-  prop(A, 'mata', 'prop1', 'TAMPILAN BEDA', '#ffd23a');
-  prop(A, 'kotak', 'prop2', 'JENDELA MELAYANG', '#7a5a9e');
-  prop(A, 'brankas', 'prop3', 'REKENING', '#4a7a9e');
-  prop(A, 'perisai', 'prop4', 'CABUT IZIN', '#37b67a');
-  prop(A, 'kunci', 'prop5', 'PIN KAMU', '#ffd23a');
+  ruang(A, 0, '#1e2e4a', '#b8c8d0', 'UPDATE\nSISTEM', '#1d1430', '#ffd23a', '#4a7a9e', 56); // ruang update sistem
+  ruang(A, 60, '#e8dcc8', '#c8a878', 'BENGKEL\nHP', '#1d1430', '#ffd23a', '#a87850', 57); // bengkel HP pagi
+  ruang(A, 120, '#3a2a4a', '#9aa8b8', 'ANIMASI', '#1d1430', '#ffd23a', '#5a6a9e', 58); // ruang animasi layar
+  ruang(A, 180, '#4a3a5c', '#c8b898', 'APLIKASI\nBANGUN', '#1d1430', '#ffd23a', '#8a7a4a', 59); // gudang aplikasi bangun
+  ruang(A, 240, '#cfe0e8', '#a8c898', 'SERVIS\nCEPAT', '#1d1430', '#ffd23a', '#5c9e5c', 60); // meja servis
+  ruang(A, 300, '#4a3a2e', '#d8b890', 'KOS\nMALAM', '#1d1430', '#ffd23a', '#b87850', 61); // kamar kos malam
+  ruang(A, 360, '#f6ecd8', '#d8c8b0', 'TERAS\nPAGI', '#1d1430', '#ffd23a', '#7a4a9e', 62); // teras pagi cerah
+  prop(A, 'hp', 'prop0', 'UPDATE BARU', '#37b6e0');
+  prop(A, 'jam', 'prop1', 'TERASA LAMBAT', '#e2473f');
+  prop(A, 'kotak', 'prop2', 'RAM SESAK', '#7a5a9e');
+  prop(A, 'kunci', 'prop3', 'BATASI LATAR', '#37b67a');
+  prop(A, 'gelembung', 'prop4', 'HP-KU TUA?', '#ffffff');
+  prop(A, 'perisai', 'prop5', 'RESTART', '#ffd23a');
   return A.selesai();
 }
