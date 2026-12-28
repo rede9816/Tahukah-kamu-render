@@ -1,5 +1,5 @@
 
-// world.js episode "Zoom 100x di HP Itu Bohong? Beda Zoom Digital dan Optik" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Video HP Masih Goyang? Beda OIS dan EIS yang Jarang Dijelasin" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#3a2a4a', '#9aa8b8', 'LAPANGAN\nFOTO', '#1d1430', '#e8c8ff', '#5a6a9e', 175); // lapangan foto jauh
-  ruang(A, 60, '#d8e8f2', '#c8b898', 'RUANG\nLENSA', '#123a5c', '#ffffff', '#4a7a9e', 176); // ruang lensa kamera
-  ruang(A, 120, '#4a1e1e', '#d8c8b0', 'MEJA\nCROP', '#2a0e0e', '#ffb8a8', '#e2473f', 177); // meja crop foto
-  ruang(A, 180, '#f6ecd8', '#c8a878', 'BUKIT\nPEMANDANGAN', '#3a2a12', '#ffd23a', '#8a7a4a', 178); // bukit pemandangan
-  ruang(A, 240, '#1e3a3a', '#a8c8b8', 'STUDIO\nIKLAN', '#0e2424', '#a8f0e0', '#37b67a', 179); // studio iklan HP
-  ruang(A, 300, '#e8e0c8', '#d8b890', 'TAMAN\nKOTA', '#3a2a1a', '#ffe8b8', '#b87850', 180); // taman kota sore
-  ruang(A, 360, '#2a2a4a', '#b8b8d0', 'RUANG\nGALERI', '#14142a', '#c8d8ff', '#5c5c9e', 181); // ruang galeri zoom
-  prop(A, 'hp', 'prop0', 'ZOOM 100x', '#e2473f');
-  prop(A, 'mata', 'prop1', 'PECAAAH', '#9aa8b8');
-  prop(A, 'kotak', 'prop2', 'CROP FOTO', '#7a5a9e');
-  prop(A, 'gelembung', 'prop3', 'DETAILNYA MANA?', '#ffffff');
-  prop(A, 'perisai', 'prop4', 'ZOOM OPTIK', '#37b67a');
-  prop(A, 'menara', 'prop5', 'OBJEK JAUH', '#4a7a9e');
+  ruang(A, 0, '#f6ecd8', '#c8a878', 'JALAN\nSORE', '#3a2a12', '#ffd23a', '#8a7a4a', 182); // jalan sore bergetar
+  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'RUANG\nLENSA', '#0e2424', '#a8f0e0', '#37b67a', 183); // ruang lensa bergerak
+  ruang(A, 120, '#e8e0c8', '#d8b890', 'MEJA\nEDIT', '#3a2a1a', '#ffe8b8', '#b87850', 184); // meja edit video
+  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'PERAHU\nKECIL', '#14142a', '#c8d8ff', '#5c5c9e', 185); // perahu kecil goyang
+  ruang(A, 240, '#f6d9a0', '#d8b890', 'STUDIO\nREKAM', '#4a2a12', '#fff0c8', '#c86a2a', 186); // studio rekam malam
+  ruang(A, 300, '#263238', '#b0bec5', 'TANGGA\nRUMAH', '#10181c', '#b2ebf2', '#4a7a9e', 187); // tangga rumah
+  ruang(A, 360, '#2e3450', '#d8c8b0', 'TERAS\nPEGANG', '#1d1430', '#ffd23a', '#7a4a9e', 188); // teras pegang HP
+  prop(A, 'hp', 'prop0', 'VIDEO GOYANG', '#e2473f');
+  prop(A, 'mata', 'prop1', 'EFEK JELLY', '#9aa8b8');
+  prop(A, 'kotak', 'prop2', 'EIS CROP', '#7a5a9e');
+  prop(A, 'perisai', 'prop3', 'OIS FISIK', '#37b67a');
+  prop(A, 'gelembung', 'prop4', 'DUA TANGAN!', '#ffffff');
+  prop(A, 'jam', 'prop5', 'JALAN PELAN', '#ffd23a');
   return A.selesai();
 }
