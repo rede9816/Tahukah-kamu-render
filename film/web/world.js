@@ -1,5 +1,5 @@
 
-// world.js episode "Update Aplikasi Ditunda? Celahnya Dibuka Sendiri" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Screenshot Transfer Bisa Palsu, Cek 3 Hal Ini" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -145,18 +145,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2a2e4a', '#5a6080', 'NANTI\nSAJA', '#141830', '#8ad8ff', '#4a5a9e', 21); // kamar gaming
-  ruang(A, 60, '#3a2e5c', '#7a6a9e', 'UPDATE\nTERSEDIA', '#1d1430', '#ffd23a', '#7a4a9e', 22); // ruang notifikasi
-  ruang(A, 120, '#24242e', '#4a4a58', 'CELAH\nKEAMANAN', '#101016', '#ffd23a', '#5a5a68', 23); // lorong gelap
-  ruang(A, 180, '#3a3a42', '#6a6a72', 'APLIKASI\nERROR', '#1d1d24', '#ffd8ff', '#8a8a92', 24); // studio foto
-  ruang(A, 240, '#dcf0e8', '#a8c8bc', 'TOKO\nAPLIKASI', '#1e5c4a', '#d8fff0', '#3a9e7a', 25); // toko aplikasi
-  ruang(A, 300, '#22304a', '#2c3a55', 'UPDATE SAAT\nWIFI', '#0e1a2e', '#7ee2ff', '#3a5a8a', 26); // ruang router wifi
-  ruang(A, 360, '#f8f0d8', '#d8ccb0', 'APLIKASI\nAMAN', '#7a5c12', '#fff0c8', '#c8a04a', 27); // teras terang aman
-  prop(A, 'gelembung', 'prop0', 'NANTI SAJA', '#ffffff');
-  prop(A, 'jam', 'prop1', 'BERMINGGU-MINGGU', '#e2473f');
-  prop(A, 'mata', 'prop2', 'DISUSUPI', '#e2473f');
-  prop(A, 'hp', 'prop3', 'ERROR!', '#6a5a9e');
-  prop(A, 'perisai', 'prop4', 'UPDATE OTOMATIS', '#37b67a');
-  prop(A, 'hp', 'prop5', 'AMAN!', '#2fb5a8');
+  ruang(A, 0, '#f2e4c8', '#d8c098', 'WARUNG\nKELONTONG', '#7a3412', '#ffe8b8', '#c87a3a', 28); // warung kelontong
+  ruang(A, 60, '#f8e0e8', '#e0c0cc', 'OLSHOP\nRUMAHAN', '#7a2a4a', '#ffd8e8', '#c86a8a', 29); // toko online rumahan
+  ruang(A, 120, '#d8e8f2', '#b8c8d8', 'BANK MINI\nAMAN', '#123a5c', '#ffffff', '#4a7a9e', 30); // bank mini
+  ruang(A, 180, '#f8e8c8', '#d8b888', 'PASAR\nPAGI', '#7a4a12', '#ffe8b8', '#c88a4a', 31); // pasar pagi
+  ruang(A, 240, '#1e3a2e', '#3a5c4a', 'MUTASI\nREKENING', '#0e241a', '#7ee2a8', '#2e7a5c', 32); // ruang mutasi
+  ruang(A, 300, '#e8dcc8', '#c8b898', 'PACKING\nPAKET', '#5c4412', '#ffd23a', '#a88450', 33); // meja packing paket
+  ruang(A, 360, '#e8f2dc', '#b8c8a8', 'WARUNG\nAMAN', '#2e5c2e', '#e8ffd8', '#6a9e5c', 34); // teras warung aman
+  prop(A, 'hp', 'prop0', 'BUKTI TRANSFER', '#e2473f');
+  prop(A, 'amplop', 'prop1', 'NAMA BEDA', '#ffd23a');
+  prop(A, 'jam', 'prop2', 'JAM ANEH', '#e2473f');
+  prop(A, 'brankas', 'prop3', 'SALDO TETAP', '#4a7a9e');
+  prop(A, 'perisai', 'prop4', 'CEK MUTASI', '#37b67a');
+  prop(A, 'kotak', 'prop5', 'BARANG AMAN', '#37b67a');
   return A.selesai();
 }

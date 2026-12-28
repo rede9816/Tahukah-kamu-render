@@ -1,15 +1,15 @@
 
-// Film Tech 2.5D Bee: "Update Aplikasi Ditunda? Celahnya Dibuka Sendiri" — tokoh utama KAMU, set/props khusus episode ini.
+// Film Tech 2.5D Bee: "Screenshot Transfer Bisa Palsu, Cek 3 Hal Ini" — tokoh utama KAMU, set/props khusus episode ini.
 import { clamp, lerp, ramp, sin, abs, q, E, pop, kick, dip, cam, K, m, Bk, JL, balon, TX, potret, film } from './director.js';
 import { SIANG, SORE, DALAM } from './lighting.js';
 import { mixL } from './director.js';
 
-export const TOTAL = 816;
-const ST = [["1A", 0], ["1B", 164], ["2A", 315], ["2B", 460], ["3A", 616], ["4A", 707], ["4B", 787]];
+export const TOTAL = 797;
+const ST = [["1A", 0], ["1B", 149], ["2A", 301], ["2B", 447], ["3A", 605], ["4A", 684], ["4B", 768]];
 const TR = { '1B':['Z'], '2A':['W',1,0], '2B':['Z'], '3A':['W',-1,0], '4A':['W',0,-1], '4B':['W',-1,0.2] };
 
 const KAMU = { cloth:'#2fb5a8', pant:'#6a5fb0', skin:'#d8a078', hat:'none', h1:'rambut', hb:'rambutB', rb:'D', bx:'mGaris', mid:'kolor', shoe:'#2b2140', hr:'hp', R:'hold', L:'down' };
-const TEMAN = { cloth:'#2e7a5c', pant:'#1e3a2e', hat:'cap', cap:'#ffffff', hair:'#ffffff', skin:'#e2a878', seed:6 };
+const TEMAN = { cloth:'#c86a2a', pant:'#5c3a1e', hat:'hair', cap:'#3a2412', hair:'#3a2412', skin:'#e2a878', seed:7 };
 
 const X = [0, 60, 120, 180, 240, 300, 360];
 function shotAtSet(i, s, a, b, o) {
@@ -25,18 +25,18 @@ function shotAtSet(i, s, a, b, o) {
           ...(o.teman ? [m({ ...TEMAN, expr: 'oh', L: 'open', R: 'open', look: -0.6, facing: -0.5 }, [x + 1.55, 0, -1.1])] : []),
           ...TX(o.tx, [x + 0.1, 2.26, -0.9], o.txs || 0.54, o.txc || '#ffd23a', s - (a + 0.18), Math.max(0.8, b - a - 0.3))] };
 }
-const B = [0.0, 5.48, 10.52, 15.35, 20.56, 23.57, 26.26, 27.21];
+const B = [0.0, 4.97, 10.04, 14.92, 20.19, 22.83, 25.63, 26.58];
 const N = {
-  '1A': (f, l, s) => { const r = shotAtSet(0, s, B[0], B[1], { expr: 'oh', tx: 'UPDATE DITUNDA?', txs: 0.5, txc: '#ff6a4a',
+  '1A': (f, l, s) => { const r = shotAtSet(0, s, B[0], B[1], { expr: 'oh', tx: 'SCREENSHOT TRANSFER?', txs: 0.5, txc: '#ff6a4a',
       props: (x) => ({ prop0: { p: [x + 1.15, 0, -1.0], r: [0, -0.3, 0] }, prop1: { p: [x - 1.12, 0, -0.7] } }) });
-    r.act.push(...TX('CELAHNYA DIBUKA SENDIRI!', [0.1, 2.26, -0.9], 0.44, '#ffd23a', s - 0.95, Math.max(0.8, B[1] - 1.1))); return r; },
+    r.act.push(...TX('BISA PALSU, CEK 3 HAL!', [0.1, 2.26, -0.9], 0.44, '#ffd23a', s - 0.95, Math.max(0.8, B[1] - 1.1))); return r; },
   '1B': (f, l, s) => shotAtSet(1, s, B[1], B[2], { expr: 'bingung', L: 'point', tx: '1', txs: 0.82, txc: '#ffd23a',
       props: (x) => ({ prop1: { p: [x + 1.12, 0, -1.0], r: [0, -0.25, 0] } }) }),
   '2A': (f, l, s) => shotAtSet(2, s, B[2], B[3], { expr: 'oh', sweat: 1, tx: '2', txs: 0.82, txc: '#ffd23a',
       props: (x) => ({ prop2: { p: [x + 1.12, 0, -1.0], r: [0, -0.25, 0] }, prop0: { p: [x - 1.12, 0, -0.8] } }) }),
   '2B': (f, l, s) => shotAtSet(3, s, B[3], B[4], { expr: 'kepo', teman: 1, tx: '3', txs: 0.82, txc: '#ffd23a',
       props: (x) => ({ prop3: { p: [x - 1.15, 0, -0.9] } }) }),
-  '3A': (f, l, s) => shotAtSet(4, s, B[4], B[5], { expr: 'jumawa', L: 'point', tx: 'UPDATE OTOMATIS!', txs: 0.5, txc: '#7ee2a8',
+  '3A': (f, l, s) => shotAtSet(4, s, B[4], B[5], { expr: 'jumawa', L: 'point', tx: 'CEK MUTASI DULU!', txs: 0.5, txc: '#7ee2a8',
       props: (x) => ({ prop3: { p: [x + 1.12, 0, -1.0], r: [0, -0.25, 0] }, prop1: { p: [x - 1.12, 0, -0.8] } }) }),
   '4A': (f, l, s) => shotAtSet(5, s, B[5], B[6], { expr: 'santai', tx: 'KOMEN NOMORNYA!', txs: 0.56, txc: '#ffffff',
       props: (x) => ({ prop4: { p: [x + 1.12, 0, -1.0], r: [0, -0.25, 0] }, prop2: { p: [x - 1.15, 0, -0.9] } }) }),
