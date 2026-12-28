@@ -1,5 +1,5 @@
 
-// world.js episode "Quick Share Semua Orang? File Asing Bisa Masuk HP" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Titik Hitam di Layar HP? Tes Dead Pixel Pakai Cara Ini" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2a2e4a', '#c8b898', 'QUICK\nSHARE', '#1d1430', '#ffd23a', '#8a7a4a', 28); // quick share
-  ruang(A, 60, '#1e3a2e', '#a8c898', 'KERETA', '#1d1430', '#ffd23a', '#5c9e5c', 29); // kereta
-  ruang(A, 120, '#3a2e5c', '#d8b890', 'KAFE', '#1d1430', '#ffd23a', '#b87850', 30); // kafe
-  ruang(A, 180, '#24242e', '#d8c8b0', 'FILE\nASING', '#1d1430', '#ffd23a', '#7a4a9e', 31); // file asing
-  ruang(A, 240, '#4a2e3a', '#b8c8d0', 'KONTAK\nSAJA', '#1d1430', '#ffd23a', '#4a7a9e', 32); // kontak saja
-  ruang(A, 300, '#f8ecd8', '#c8a878', 'PENGATURAN', '#1d1430', '#ffd23a', '#a87850', 33); // pengaturan
-  ruang(A, 360, '#f6d9a0', '#9aa8b8', 'AMAN', '#1d1430', '#ffd23a', '#5a6a9e', 34); // aman
-  prop(A, 'mata', 'prop0', 'FILE ASING', '#37b67a');
-  prop(A, 'hp', 'prop1', 'HP', '#e2473f');
-  prop(A, 'gelembung', 'prop2', 'JANGAN PENCET', '#ffffff');
-  prop(A, 'kunci', 'prop3', 'KONTAK', '#ffd23a');
-  prop(A, 'perisai', 'prop4', 'MATIKAN', '#37b67a');
-  prop(A, 'kotak', 'prop5', 'AMAN', '#7a5a9e');
+  ruang(A, 0, '#2e3450', '#d8c8b0', 'RUANG\nLAYAR', '#1d1430', '#ffd23a', '#7a4a9e', 168); // ruang layar polos
+  ruang(A, 60, '#123a2a', '#b8c8d0', 'MEJA\nTES', '#10241c', '#a8e8c8', '#2e7a5c', 169); // meja tes warna
+  ruang(A, 120, '#f2d8b8', '#c8a878', 'TOKO\nHP', '#3a2412', '#ffd23a', '#a87850', 170); // toko HP baru
+  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'RUANG\nGARANSI', '#1d1430', '#e8c8ff', '#5a6a9e', 171); // ruang garansi
+  ruang(A, 240, '#d8e8f2', '#c8b898', 'STUDIO\nFOTO', '#123a5c', '#ffffff', '#4a7a9e', 172); // studio foto layar
+  ruang(A, 300, '#4a1e1e', '#d8c8b0', 'MEJA\nSERVIS', '#2a0e0e', '#ffb8a8', '#e2473f', 173); // meja servis resmi
+  ruang(A, 360, '#f6ecd8', '#c8a878', 'KAMAR\nGELAP', '#3a2a12', '#ffd23a', '#8a7a4a', 174); // kamar gelap malam
+  prop(A, 'hp', 'prop0', 'TITIK HITAM', '#1d1430');
+  prop(A, 'mata', 'prop1', 'KELIHATAN TERUS', '#e2473f');
+  prop(A, 'kotak', 'prop2', 'WARNA POLOS', '#ffffff');
+  prop(A, 'gelembung', 'prop3', 'STUCK PIXEL?', '#ffffff');
+  prop(A, 'perisai', 'prop4', 'GARANSI', '#37b67a');
+  prop(A, 'amplop', 'prop5', 'BUKTI FOTO', '#4a7a9e');
   return A.selesai();
 }
