@@ -1,5 +1,5 @@
 
-// world.js episode "Gaji Harian Rp100 Ribu, Sebulan Kalah UMR?" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Dropship Tanpa Stok, Untung Rp20 Ribu per Order" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,19 +151,19 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f2e0b8', '#c8a878', 'PROYEK\nPAGI', '#6a4a1e', '#ffd23a', '#a87a4a', 42); // lokasi proyek pagi
-  ruang(A, 60, '#e8f2dc', '#b8c8a8', 'GAJI\nHARIAN', '#2e5c2e', '#ffffff', '#6a9e5c', 43); // loket gaji harian
-  ruang(A, 120, '#dcefe2', '#b8c8a8', 'ISTIRAHAT\nDULU', '#123a2a', '#7ee2a8', '#4a9e6a', 44); // kamar kos istirahat
-  ruang(A, 180, '#e2f2e8', '#a8c8b8', 'KANTOR\nKOTA', '#1e5c4a', '#ffffff', '#3a9e7a', 45); // kantor kota besar
-  ruang(A, 240, '#f6ecd8', '#d8c098', 'WARUNG\nKOPI', '#5c4412', '#ffe8b8', '#c99668', 46); // warung kopi pekerja
-  ruang(A, 300, '#fff3d6', '#dcc8a8', 'KONTRAK\nKERJA', '#7a5c12', '#ffffff', '#c8a04a', 47); // meja kontrak kerja
-  ruang(A, 360, '#d8ecd8', '#a8c898', 'DANA\nDARURAT', '#1e5c3a', '#d8ffe8', '#4a9e6a', 48); // teras dana darurat
-  prop(A, 'amplop', 'prop0', '100 RIBU', '#e2a83a');
-  prop(A, 'kalender', 'prop1', '25 HARI', '#37b67a');
-  prop(A, 'perisai', 'prop2', 'BPJS?', '#e2473f');
-  prop(A, 'hp', 'prop3', 'GAJI CAIR', '#2e7a5c');
-  prop(A, 'gelembung', 'prop4', 'KONTRAK DULU!', '#ffffff');
-  prop(A, 'brankas', 'prop5', 'CADANGAN', '#2e7a5c');
+  ruang(A, 0, '#dcefe2', '#b8c8a8', 'JUALAN\nONLINE', '#123a2a', '#7ee2a8', '#4a9e6a', 49); // meja jualan online
+  ruang(A, 60, '#e8f2dc', '#b8c8a8', 'GUDANG\nSUPPLIER', '#2e5c2e', '#ffffff', '#6a9e5c', 50); // gudang supplier
+  ruang(A, 120, '#f6ecd8', '#d8c098', 'PACKING\nPAKET', '#5c4412', '#ffd23a', '#c99668', 51); // ruang packing paket
+  ruang(A, 180, '#fff3d6', '#dcc8a8', 'FOTO\nPRODUK', '#7a5c12', '#ffffff', '#c8a04a', 52); // studio foto produk
+  ruang(A, 240, '#e2f2e8', '#a8c8b8', 'CHAT\nPELANGGAN', '#1e5c4a', '#ffffff', '#3a9e7a', 53); // ruang chat pelanggan
+  ruang(A, 300, '#f2e0b8', '#c8a878', 'EKSPEDISI\nCEPAT', '#6a4a1e', '#ffd23a', '#a87a4a', 54); // loket ekspedisi
+  ruang(A, 360, '#d8ecd8', '#a8c898', 'ORDER\nMASUK', '#1e5c3a', '#d8ffe8', '#4a9e6a', 55); // teras order masuk
+  prop(A, 'hp', 'prop0', 'ORDER MASUK', '#2e7a5c');
+  prop(A, 'kotak', 'prop1', 'PAKET KIRIM', '#c99668');
+  prop(A, 'amplop', 'prop2', 'UNTUNG 20RB', '#ffd23a');
+  prop(A, 'gelembung', 'prop3', 'KOMPLAIN!', '#ffffff');
+  prop(A, 'mata', 'prop4', 'FOTO JUJUR', '#37b67a');
+  prop(A, 'brankas', 'prop5', '3 JT SEBULAN', '#2e7a5c');
   prop(A, 'koin', 'prop6', 'MaLiclips', '#ffd23a'); // identitas MaLiclips, tampil di outro
   return A.selesai();
 }
