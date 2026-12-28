@@ -1,5 +1,5 @@
 
-// world.js episode "Barcode Tiket Difoto? Kursimu Bisa Diambil Orang" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Layar HP Bergerak Sendiri? Cek 4 Sebab Ghost Touch Ini" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f8e0e8', '#9aa8b8', 'TIKET\nMASUK', '#1d1430', '#ffd23a', '#5a6a9e', 21); // tiket masuk
-  ruang(A, 60, '#1e3a2e', '#c8b898', 'BAR\nCODE', '#1d1430', '#ffd23a', '#8a7a4a', 22); // bar code
-  ruang(A, 120, '#3a2e1e', '#a8c898', 'GERBANG', '#1d1430', '#ffd23a', '#5c9e5c', 23); // gerbang
-  ruang(A, 180, '#4a1e1e', '#d8b890', 'LOKET', '#1d1430', '#ffd23a', '#b87850', 24); // loket
-  ruang(A, 240, '#e8e0c8', '#d8c8b0', 'APLIKASI\nRESMI', '#1d1430', '#ffd23a', '#7a4a9e', 25); // aplikasi resmi
-  ruang(A, 300, '#d8e8f2', '#b8c8d0', 'BLUR\nKODE', '#1d1430', '#ffd23a', '#4a7a9e', 26); // blur kode
-  ruang(A, 360, '#f6d9a0', '#c8a878', 'AMAN', '#1d1430', '#ffd23a', '#a87850', 27); // aman
-  prop(A, 'amplop', 'prop0', 'BARCODE', '#e2473f');
-  prop(A, 'gelembung', 'prop1', 'TIKET', '#ffffff');
-  prop(A, 'hp', 'prop2', 'DISALIN', '#6a5a9e');
-  prop(A, 'kunci', 'prop3', 'KURSI', '#ffd23a');
-  prop(A, 'mata', 'prop4', 'BLUR', '#e2473f');
-  prop(A, 'perisai', 'prop5', 'MASUK', '#37b67a');
+  ruang(A, 0, '#2a2a4a', '#b8b8d0', 'KAMAR\nTIDUR', '#14142a', '#c8d8ff', '#5c5c9e', 161); // kamar tidur malam
+  ruang(A, 60, '#f6d9a0', '#d8b890', 'MEJA\nSERVIS', '#4a2a12', '#fff0c8', '#c86a2a', 162); // meja servis layar
+  ruang(A, 120, '#263238', '#b0bec5', 'RUANG\nTEMPERED', '#10181c', '#b2ebf2', '#4a7a9e', 163); // ruang tempered glass
+  ruang(A, 180, '#2e3450', '#d8c8b0', 'MEJA\nMAKAN', '#1d1430', '#ffd23a', '#7a4a9e', 164); // meja makan basah
+  ruang(A, 240, '#123a2a', '#b8c8d0', 'RUANG\nMODE', '#10241c', '#a8e8c8', '#2e7a5c', 165); // ruang mode aman
+  ruang(A, 300, '#f2d8b8', '#c8a878', 'KONTER\nGANTI', '#3a2412', '#ffd23a', '#a87850', 166); // konter ganti layar
+  ruang(A, 360, '#3a2a4a', '#9aa8b8', 'TERAS\nRUMAH', '#1d1430', '#e8c8ff', '#5a6a9e', 167); // teras rumah tenang
+  prop(A, 'hp', 'prop0', 'GERAK SENDIRI', '#e2473f');
+  prop(A, 'mata', 'prop1', 'SIAPA MENCET?', '#e2473f');
+  prop(A, 'kotak', 'prop2', 'CASING', '#7a5a9e');
+  prop(A, 'gelembung', 'prop3', 'LAYAR BASAH?', '#ffffff');
+  prop(A, 'kabel', 'prop4', 'LEPAS CHARGER', '#ffd23a');
+  prop(A, 'perisai', 'prop5', 'MODE AMAN', '#37b67a');
   return A.selesai();
 }
