@@ -1,5 +1,5 @@
 
-// world.js episode "Copy Password di HP? Clipboard Bisa Dibaca Aplikasi" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Video Call Putus-Putus? Kecepatan Upload Kamu yang Kecil" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2e2a4a', '#b8c8d0', 'CLIP\nBOARD', '#1d1430', '#ffd23a', '#4a7a9e', 7); // clip board
-  ruang(A, 60, '#dcf0e8', '#c8a878', 'SALIN\nTEMPEL', '#1d1430', '#ffd23a', '#a87850', 8); // salin tempel
-  ruang(A, 120, '#3a3a42', '#9aa8b8', 'KEY\nBOARD', '#1d1430', '#ffd23a', '#5a6a9e', 9); // key board
-  ruang(A, 180, '#1e3a2e', '#c8b898', 'PASSWORD', '#1d1430', '#ffd23a', '#8a7a4a', 10); // password
-  ruang(A, 240, '#dce8dc', '#a8c898', 'AUTOFILL', '#1d1430', '#ffd23a', '#5c9e5c', 11); // autofill
-  ruang(A, 300, '#24242e', '#d8b890', 'BERSIHKAN', '#1d1430', '#ffd23a', '#b87850', 12); // bersihkan
-  ruang(A, 360, '#f6d9a0', '#d8c8b0', 'AMAN', '#1d1430', '#ffd23a', '#7a4a9e', 13); // aman
-  prop(A, 'mata', 'prop0', 'PASSWORD', '#e2473f');
-  prop(A, 'hp', 'prop1', 'OTP', '#6a5a9e');
-  prop(A, 'kunci', 'prop2', 'DIBACA', '#ffd23a');
-  prop(A, 'gelembung', 'prop3', 'KEYBOARD', '#ffffff');
-  prop(A, 'perisai', 'prop4', 'AUTOFILL', '#37b67a');
-  prop(A, 'kotak', 'prop5', 'CLIPBOARD', '#7a5a9e');
+  ruang(A, 0, '#2e3450', '#d8c8b0', 'RUANG\nMEETING', '#1d1430', '#ffd23a', '#7a4a9e', 196); // ruang meeting online
+  ruang(A, 60, '#123a2a', '#b8c8d0', 'KAMAR\nVIDEO', '#10241c', '#a8e8c8', '#2e7a5c', 197); // kamar video call
+  ruang(A, 120, '#f2d8b8', '#c8a878', 'MEJA\nSPEEDTEST', '#3a2412', '#ffd23a', '#a87850', 198); // meja speedtest upload
+  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'RUANG\nBACKUP', '#1d1430', '#e8c8ff', '#5a6a9e', 199); // ruang backup foto
+  ruang(A, 240, '#d8e8f2', '#c8b898', 'KANTOR\nKECIL', '#123a5c', '#ffffff', '#4a7a9e', 200); // kantor kecil sore
+  ruang(A, 300, '#4a1e1e', '#d8c8b0', 'MEJA\nLAPTOP', '#2a0e0e', '#ffb8a8', '#e2473f', 201); // meja laptop kerja
+  ruang(A, 360, '#f6ecd8', '#c8a878', 'TERAS\nSINYAL', '#3a2a12', '#ffd23a', '#8a7a4a', 202); // teras sinyal penuh
+  prop(A, 'hp', 'prop0', 'MEMBEKU', '#9aa8b8');
+  prop(A, 'menara', 'prop1', 'UPLOAD KECIL', '#e2473f');
+  prop(A, 'kotak', 'prop2', 'BACKUP FOTO', '#7a5a9e');
+  prop(A, 'jam', 'prop3', 'SPEEDTEST', '#ffd23a');
+  prop(A, 'gelembung', 'prop4', '480p AJA!', '#ffffff');
+  prop(A, 'perisai', 'prop5', 'STABIL', '#37b67a');
   return A.selesai();
 }
