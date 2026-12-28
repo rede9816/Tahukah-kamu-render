@@ -1,5 +1,5 @@
 
-// world.js episode "HP Lemot Setelah Update? 2 Pengaturan Biang Keroknya" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Sering Bersihkan RAM? HP Malah Makin Lemot" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#1e2e4a', '#b8c8d0', 'UPDATE\nSISTEM', '#1d1430', '#ffd23a', '#4a7a9e', 56); // ruang update sistem
-  ruang(A, 60, '#e8dcc8', '#c8a878', 'BENGKEL\nHP', '#1d1430', '#ffd23a', '#a87850', 57); // bengkel HP pagi
-  ruang(A, 120, '#3a2a4a', '#9aa8b8', 'ANIMASI', '#1d1430', '#ffd23a', '#5a6a9e', 58); // ruang animasi layar
-  ruang(A, 180, '#4a3a5c', '#c8b898', 'APLIKASI\nBANGUN', '#1d1430', '#ffd23a', '#8a7a4a', 59); // gudang aplikasi bangun
-  ruang(A, 240, '#cfe0e8', '#a8c898', 'SERVIS\nCEPAT', '#1d1430', '#ffd23a', '#5c9e5c', 60); // meja servis
-  ruang(A, 300, '#4a3a2e', '#d8b890', 'KOS\nMALAM', '#1d1430', '#ffd23a', '#b87850', 61); // kamar kos malam
-  ruang(A, 360, '#f6ecd8', '#d8c8b0', 'TERAS\nPAGI', '#1d1430', '#ffd23a', '#7a4a9e', 62); // teras pagi cerah
-  prop(A, 'hp', 'prop0', 'UPDATE BARU', '#37b6e0');
-  prop(A, 'jam', 'prop1', 'TERASA LAMBAT', '#e2473f');
-  prop(A, 'kotak', 'prop2', 'RAM SESAK', '#7a5a9e');
-  prop(A, 'kunci', 'prop3', 'BATASI LATAR', '#37b67a');
-  prop(A, 'gelembung', 'prop4', 'HP-KU TUA?', '#ffffff');
-  prop(A, 'perisai', 'prop5', 'RESTART', '#ffd23a');
+  ruang(A, 0, '#d8e8d0', '#c8a878', 'RAM\nHP', '#1d1430', '#ffd23a', '#a87850', 63); // ram hp
+  ruang(A, 60, '#3a2a4a', '#9aa8b8', 'TUTUP\nSEMUA', '#1d1430', '#ffd23a', '#5a6a9e', 64); // tutup semua
+  ruang(A, 120, '#1e2e4a', '#c8b898', 'LOADING', '#1d1430', '#ffd23a', '#8a7a4a', 65); // loading
+  ruang(A, 180, '#f8f0d8', '#a8c898', 'SISTEM\nANDROID', '#1d1430', '#ffd23a', '#5c9e5c', 66); // sistem android
+  ruang(A, 240, '#4a2418', '#d8b890', 'APLIKASI', '#1d1430', '#ffd23a', '#b87850', 67); // aplikasi
+  ruang(A, 300, '#dce8dc', '#d8c8b0', 'RESTART', '#1d1430', '#ffd23a', '#7a4a9e', 68); // restart
+  ruang(A, 360, '#e0ecd8', '#b8c8d0', 'LANCAR', '#1d1430', '#ffd23a', '#4a7a9e', 69); // lancar
+  prop(A, 'kotak', 'prop0', 'RAM', '#7a5a9e');
+  prop(A, 'gelembung', 'prop1', 'TUTUP', '#ffffff');
+  prop(A, 'hp', 'prop2', 'LOADING', '#e2473f');
+  prop(A, 'baterai', 'prop3', 'BATERAI', '#ff7a2a');
+  prop(A, 'kunci', 'prop4', 'SISTEM', '#37b67a');
+  prop(A, 'jam', 'prop5', 'LANCAR', '#e2473f');
   return A.selesai();
 }
