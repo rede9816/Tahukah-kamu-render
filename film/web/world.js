@@ -1,5 +1,5 @@
 
-// world.js episode "Copy Password di HP? Clipboard Bisa Dibaca Aplikasi" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Powerbank 10.000 mAh Kok Cuma Ngecharge Sekali? Ini Sebabnya" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2e2a4a', '#b8c8d0', 'CLIP\nBOARD', '#1d1430', '#ffd23a', '#4a7a9e', 7); // clip board
-  ruang(A, 60, '#dcf0e8', '#c8a878', 'SALIN\nTEMPEL', '#1d1430', '#ffd23a', '#a87850', 8); // salin tempel
-  ruang(A, 120, '#3a3a42', '#9aa8b8', 'KEY\nBOARD', '#1d1430', '#ffd23a', '#5a6a9e', 9); // key board
-  ruang(A, 180, '#1e3a2e', '#c8b898', 'PASSWORD', '#1d1430', '#ffd23a', '#8a7a4a', 10); // password
-  ruang(A, 240, '#dce8dc', '#a8c898', 'AUTOFILL', '#1d1430', '#ffd23a', '#5c9e5c', 11); // autofill
-  ruang(A, 300, '#24242e', '#d8b890', 'BERSIHKAN', '#1d1430', '#ffd23a', '#b87850', 12); // bersihkan
-  ruang(A, 360, '#f6d9a0', '#d8c8b0', 'AMAN', '#1d1430', '#ffd23a', '#7a4a9e', 13); // aman
-  prop(A, 'mata', 'prop0', 'PASSWORD', '#e2473f');
-  prop(A, 'hp', 'prop1', 'OTP', '#6a5a9e');
-  prop(A, 'kunci', 'prop2', 'DIBACA', '#ffd23a');
-  prop(A, 'gelembung', 'prop3', 'KEYBOARD', '#ffffff');
-  prop(A, 'perisai', 'prop4', 'AUTOFILL', '#37b67a');
-  prop(A, 'kotak', 'prop5', 'CLIPBOARD', '#7a5a9e');
+  ruang(A, 0, '#3a2a4a', '#9aa8b8', 'MEJA\nCAS', '#1d1430', '#e8c8ff', '#5a6a9e', 147); // meja cas malam
+  ruang(A, 60, '#d8e8f2', '#c8b898', 'TOKO\nAKSESORIS', '#123a5c', '#ffffff', '#4a7a9e', 148); // toko aksesoris HP
+  ruang(A, 120, '#4a1e1e', '#d8c8b0', 'RUANG\nBATERAI', '#2a0e0e', '#ffb8a8', '#e2473f', 149); // ruang baterai raksasa
+  ruang(A, 180, '#f6ecd8', '#c8a878', 'BUS\nPERJALANAN', '#3a2a12', '#ffd23a', '#8a7a4a', 150); // bus perjalanan jauh
+  ruang(A, 240, '#1e3a3a', '#a8c8b8', 'MEJA\nHITUNG', '#0e2424', '#a8f0e0', '#37b67a', 151); // meja hitung energi
+  ruang(A, 300, '#e8e0c8', '#d8b890', 'KONTER\nELEKTRONIK', '#3a2a1a', '#ffe8b8', '#b87850', 152); // konter elektronik
+  ruang(A, 360, '#2a2a4a', '#b8b8d0', 'TERAS\nCAS', '#14142a', '#c8d8ff', '#5c5c9e', 153); // teras cas sore
+  prop(A, 'baterai', 'prop0', '10.000 mAh', '#37b67a');
+  prop(A, 'hp', 'prop1', '5.000 mAh', '#4a7a9e');
+  prop(A, 'api', 'prop2', 'PANAS', '#e2473f');
+  prop(A, 'kabel', 'prop3', 'KONVERSI', '#ffd23a');
+  prop(A, 'kotak', 'prop4', 'KAPASITAS TERUKUR', '#7a5a9e');
+  prop(A, 'koin', 'prop5', 'HARGA IKLAN', '#ffd23a');
   return A.selesai();
 }
