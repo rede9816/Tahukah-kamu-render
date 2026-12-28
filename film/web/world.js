@@ -1,5 +1,5 @@
 
-// world.js episode "Kartu Memori 512 GB Murah? Kapasitasnya Bisa Palsu" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "USB Debugging Masih Nyala? Matikan Sebelum HP Dipinjam Orang" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#3a3630', '#9aa8b8', 'KARTU\nMEMORI', '#1d1430', '#ffd23a', '#5a6a9e', 70); // kartu memori
-  ruang(A, 60, '#4a3a2e', '#c8b898', '512 GB', '#1d1430', '#ffd23a', '#8a7a4a', 71); // 512 gb
-  ruang(A, 120, '#f8e8c8', '#a8c898', 'FILE\nRUSAK', '#1d1430', '#ffd23a', '#5c9e5c', 72); // file rusak
-  ruang(A, 180, '#2e2a4a', '#d8b890', 'FOTO\nHILANG', '#1d1430', '#ffd23a', '#b87850', 73); // foto hilang
-  ruang(A, 240, '#dce8dc', '#d8c8b0', 'TES\nTULIS', '#1d1430', '#ffd23a', '#7a4a9e', 74); // tes tulis
-  ruang(A, 300, '#1e3a2e', '#b8c8d0', 'TOKO\nRESMI', '#1d1430', '#ffd23a', '#4a7a9e', 75); // toko resmi
-  ruang(A, 360, '#f6ecd8', '#c8a878', 'BACKUP', '#1d1430', '#ffd23a', '#a87850', 76); // backup
-  prop(A, 'kotak', 'prop0', '512 GB', '#c86a2a');
-  prop(A, 'amplop', 'prop1', 'PALSU', '#ffd23a');
-  prop(A, 'hp', 'prop2', 'FILE RUSAK', '#e2473f');
-  prop(A, 'tong', 'prop3', 'FOTO', '#37b67a');
-  prop(A, 'gelembung', 'prop4', 'TES', '#ffffff');
-  prop(A, 'perisai', 'prop5', 'BACKUP', '#ffd23a');
+  ruang(A, 0, '#2a2a4a', '#b8b8d0', 'BENGKEL\nHP', '#14142a', '#c8d8ff', '#5c5c9e', 217); // bengkel HP malam
+  ruang(A, 60, '#f6d9a0', '#d8b890', 'MEJA\nKOMPUTER', '#4a2a12', '#fff0c8', '#c86a2a', 218); // meja komputer oprek
+  ruang(A, 120, '#263238', '#b0bec5', 'RUANG\nOPSI', '#10181c', '#b2ebf2', '#4a7a9e', 219); // ruang opsi pengembang
+  ruang(A, 180, '#2e3450', '#d8c8b0', 'KONTER\nCAS', '#1d1430', '#ffd23a', '#7a4a9e', 220); // konter cas umum
+  ruang(A, 240, '#123a2a', '#b8c8d0', 'MEJA\nKABEL', '#10241c', '#a8e8c8', '#2e7a5c', 221); // meja kabel data
+  ruang(A, 300, '#f2d8b8', '#c8a878', 'RUANG\nSAKLAR', '#3a2412', '#ffd23a', '#a87850', 222); // ruang saklar raksasa
+  ruang(A, 360, '#3a2a4a', '#9aa8b8', 'TERAS\nPINJAM', '#1d1430', '#e8c8ff', '#5a6a9e', 223); // teras pinjam HP
+  prop(A, 'hp', 'prop0', 'DEBUGGING ON', '#e2473f');
+  prop(A, 'kabel', 'prop1', 'KABEL DATA', '#ffd23a');
+  prop(A, 'kotak', 'prop2', 'KOMPUTER', '#4a7a9e');
+  prop(A, 'gelembung', 'prop3', 'MATIKAN!', '#ffffff');
+  prop(A, 'perisai', 'prop4', 'SAKLAR MATI', '#37b67a');
+  prop(A, 'kunci', 'prop5', 'DATA AMAN', '#ffd23a');
   return A.selesai();
 }
