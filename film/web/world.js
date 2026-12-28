@@ -1,5 +1,5 @@
 
-// world.js episode "Sering Bersihkan RAM? HP Malah Makin Lemot" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Izin Aksesibilitas Bisa Membaca Layar HP Kamu, Jangan Asal Kasih" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#d8e8d0', '#c8a878', 'RAM\nHP', '#1d1430', '#ffd23a', '#a87850', 63); // ram hp
-  ruang(A, 60, '#3a2a4a', '#9aa8b8', 'TUTUP\nSEMUA', '#1d1430', '#ffd23a', '#5a6a9e', 64); // tutup semua
-  ruang(A, 120, '#1e2e4a', '#c8b898', 'LOADING', '#1d1430', '#ffd23a', '#8a7a4a', 65); // loading
-  ruang(A, 180, '#f8f0d8', '#a8c898', 'SISTEM\nANDROID', '#1d1430', '#ffd23a', '#5c9e5c', 66); // sistem android
-  ruang(A, 240, '#4a2418', '#d8b890', 'APLIKASI', '#1d1430', '#ffd23a', '#b87850', 67); // aplikasi
-  ruang(A, 300, '#dce8dc', '#d8c8b0', 'RESTART', '#1d1430', '#ffd23a', '#7a4a9e', 68); // restart
-  ruang(A, 360, '#e0ecd8', '#b8c8d0', 'LANCAR', '#1d1430', '#ffd23a', '#4a7a9e', 69); // lancar
-  prop(A, 'kotak', 'prop0', 'RAM', '#7a5a9e');
-  prop(A, 'gelembung', 'prop1', 'TUTUP', '#ffffff');
-  prop(A, 'hp', 'prop2', 'LOADING', '#e2473f');
-  prop(A, 'baterai', 'prop3', 'BATERAI', '#ff7a2a');
-  prop(A, 'kunci', 'prop4', 'SISTEM', '#37b67a');
-  prop(A, 'jam', 'prop5', 'LANCAR', '#e2473f');
+  ruang(A, 0, '#f6ecd8', '#c8a878', 'RUANG\nIZIN', '#3a2a12', '#ffd23a', '#8a7a4a', 210); // ruang izin raksasa
+  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'MEJA\nAPLIKASI', '#0e2424', '#a8f0e0', '#37b67a', 211); // meja aplikasi hadiah
+  ruang(A, 120, '#e8e0c8', '#d8b890', 'KAMAR\nHP', '#3a2a1a', '#ffe8b8', '#b87850', 212); // kamar HP bergerak
+  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'RUANG\nDAFTAR', '#14142a', '#c8d8ff', '#5c5c9e', 213); // ruang daftar izin
+  ruang(A, 240, '#f6d9a0', '#d8b890', 'BANK\nMINI', '#4a2a12', '#fff0c8', '#c86a2a', 214); // bank mini pagi
+  ruang(A, 300, '#263238', '#b0bec5', 'MEJA\nCEK', '#10181c', '#b2ebf2', '#4a7a9e', 215); // meja cek aplikasi
+  ruang(A, 360, '#2e3450', '#d8c8b0', 'TERAS\nRUMAH', '#1d1430', '#ffd23a', '#7a4a9e', 216); // teras rumah aman
+  prop(A, 'hp', 'prop0', 'BERGERAK SENDIRI', '#e2473f');
+  prop(A, 'mata', 'prop1', 'BACA CHAT', '#e2473f');
+  prop(A, 'kotak', 'prop2', 'APLIKASI HADIAH', '#ffd23a');
+  prop(A, 'gelembung', 'prop3', 'IZINKAN?', '#ffffff');
+  prop(A, 'perisai', 'prop4', 'CABUT IZIN', '#37b67a');
+  prop(A, 'kunci', 'prop5', 'TRANSAKSI', '#ffd23a');
   return A.selesai();
 }
