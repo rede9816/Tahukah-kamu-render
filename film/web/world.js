@@ -1,5 +1,5 @@
 
-// world.js episode "Isi Chat Terbaca di Layar Kunci? Sembunyikan Pratinjau Ini" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Pinjamkan HP ke Teman? Pakai Mode Tamu Biar Galeri Aman" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#3a2a4a', '#9aa8b8', 'MEJA\nWARUNG', '#1d1430', '#e8c8ff', '#5a6a9e', 119); // meja warung kopi
-  ruang(A, 60, '#d8e8f2', '#c8b898', 'LAYAR\nKUNCI', '#123a5c', '#ffffff', '#4a7a9e', 120); // layar kunci raksasa
-  ruang(A, 120, '#4a1e1e', '#d8c8b0', 'KANTOR\nSORE', '#2a0e0e', '#ffb8a8', '#e2473f', 121); // kantor sore hari
-  ruang(A, 180, '#f6ecd8', '#c8a878', 'TERAS\nRUMAH', '#3a2a12', '#ffd23a', '#8a7a4a', 122); // teras rumah malam
-  ruang(A, 240, '#1e3a3a', '#a8c8b8', 'RUANG\nNOTIFIKASI', '#0e2424', '#a8f0e0', '#37b67a', 123); // ruang notifikasi
-  ruang(A, 300, '#e8e0c8', '#d8b890', 'MEJA\nMAKAN', '#3a2a1a', '#ffe8b8', '#b87850', 124); // meja makan keluarga
-  ruang(A, 360, '#2a2a4a', '#b8b8d0', 'POS\nSATPAM', '#14142a', '#c8d8ff', '#5c5c9e', 125); // pos satpam malam
-  prop(A, 'hp', 'prop0', 'CHAT TERBACA', '#e2473f');
-  prop(A, 'mata', 'prop1', 'MELIRIK', '#e2473f');
-  prop(A, 'kunci', 'prop2', 'OTP', '#ffd23a');
-  prop(A, 'gelembung', 'prop3', 'ISI PESAN...', '#ffffff');
-  prop(A, 'perisai', 'prop4', 'SEMBUNYIKAN', '#37b67a');
-  prop(A, 'amplop', 'prop5', 'NOTIFIKASI', '#4a7a9e');
+  ruang(A, 0, '#f6ecd8', '#c8a878', 'RUANG\nTAMU', '#3a2a12', '#ffd23a', '#8a7a4a', 126); // ruang tamu sore
+  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'KONTER\nPULSA', '#0e2424', '#a8f0e0', '#37b67a', 127); // konter pulsa
+  ruang(A, 120, '#e8e0c8', '#d8b890', 'MEJA\nBELAJAR', '#3a2a1a', '#ffe8b8', '#b87850', 128); // meja belajar
+  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'TERAS\nKOS', '#14142a', '#c8d8ff', '#5c5c9e', 129); // teras kos
+  ruang(A, 240, '#f6d9a0', '#d8b890', 'RUANG\nGALERI', '#4a2a12', '#fff0c8', '#c86a2a', 130); // ruang galeri foto
+  ruang(A, 300, '#263238', '#b0bec5', 'KANTIN\nSEKOLAH', '#10181c', '#b2ebf2', '#4a7a9e', 131); // kantin sekolah
+  ruang(A, 360, '#2e3450', '#d8c8b0', 'RUANG\nKELUARGA', '#1d1430', '#ffd23a', '#7a4a9e', 132); // ruang keluarga
+  prop(A, 'hp', 'prop0', 'PINJAM DONG', '#ffd23a');
+  prop(A, 'mata', 'prop1', 'GALERI?', '#e2473f');
+  prop(A, 'kunci', 'prop2', 'MODE TAMU', '#37b67a');
+  prop(A, 'kotak', 'prop3', 'PENGGUNA KEDUA', '#7a5a9e');
+  prop(A, 'perisai', 'prop4', 'AKUN AMAN', '#37b67a');
+  prop(A, 'pin', 'prop5', 'PIN KAMU', '#e2473f');
   return A.selesai();
 }
