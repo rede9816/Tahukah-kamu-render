@@ -1,5 +1,5 @@
 
-// world.js episode "Lokasi HP Dilacak Siapa? Cek Riwayat Lokasi Google" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Zoom 100x di HP Itu Bohong? Beda Zoom Digital dan Optik" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#1e3a2e', '#a8c898', 'PETA\nLANGSUNG', '#1d1430', '#ffd23a', '#5c9e5c', 35); // ruang peta raksasa
-  ruang(A, 60, '#f2d8b8', '#d8b890', 'WARUNG\nLANGGANAN', '#1d1430', '#ffd23a', '#b87850', 36); // warung langganan
-  ruang(A, 120, '#e4e0d8', '#d8c8b0', 'STASIUN', '#1d1430', '#ffd23a', '#7a4a9e', 37); // stasiun kereta pagi
-  ruang(A, 180, '#e8ecf2', '#b8c8d0', 'KANTOR', '#1d1430', '#ffd23a', '#4a7a9e', 38); // kantor pagi
-  ruang(A, 240, '#2a2e4a', '#c8a878', 'KOTA\nMALAM', '#1d1430', '#ffd23a', '#a87850', 39); // jalan kota malam
-  ruang(A, 300, '#24242e', '#9aa8b8', 'AKUN\nGOOGLE', '#1d1430', '#ffd23a', '#5a6a9e', 40); // ruang pengaturan akun
-  ruang(A, 360, '#dcecd0', '#c8b898', 'TAMAN\nKOTA', '#1d1430', '#ffd23a', '#8a7a4a', 41); // taman kota sore
-  prop(A, 'pin', 'prop0', 'KAMU DI SINI', '#e2473f');
-  prop(A, 'mata', 'prop1', 'POLA HARIAN', '#ffd23a');
-  prop(A, 'hp', 'prop2', 'LINIMASA', '#37b6e0');
-  prop(A, 'kalender', 'prop3', 'BERTAHUN-TAHUN', '#ffd23a');
-  prop(A, 'perisai', 'prop4', 'JEDA', '#37b67a');
-  prop(A, 'kunci', 'prop5', 'AKUNMU', '#37b67a');
+  ruang(A, 0, '#3a2a4a', '#9aa8b8', 'LAPANGAN\nFOTO', '#1d1430', '#e8c8ff', '#5a6a9e', 175); // lapangan foto jauh
+  ruang(A, 60, '#d8e8f2', '#c8b898', 'RUANG\nLENSA', '#123a5c', '#ffffff', '#4a7a9e', 176); // ruang lensa kamera
+  ruang(A, 120, '#4a1e1e', '#d8c8b0', 'MEJA\nCROP', '#2a0e0e', '#ffb8a8', '#e2473f', 177); // meja crop foto
+  ruang(A, 180, '#f6ecd8', '#c8a878', 'BUKIT\nPEMANDANGAN', '#3a2a12', '#ffd23a', '#8a7a4a', 178); // bukit pemandangan
+  ruang(A, 240, '#1e3a3a', '#a8c8b8', 'STUDIO\nIKLAN', '#0e2424', '#a8f0e0', '#37b67a', 179); // studio iklan HP
+  ruang(A, 300, '#e8e0c8', '#d8b890', 'TAMAN\nKOTA', '#3a2a1a', '#ffe8b8', '#b87850', 180); // taman kota sore
+  ruang(A, 360, '#2a2a4a', '#b8b8d0', 'RUANG\nGALERI', '#14142a', '#c8d8ff', '#5c5c9e', 181); // ruang galeri zoom
+  prop(A, 'hp', 'prop0', 'ZOOM 100x', '#e2473f');
+  prop(A, 'mata', 'prop1', 'PECAAAH', '#9aa8b8');
+  prop(A, 'kotak', 'prop2', 'CROP FOTO', '#7a5a9e');
+  prop(A, 'gelembung', 'prop3', 'DETAILNYA MANA?', '#ffffff');
+  prop(A, 'perisai', 'prop4', 'ZOOM OPTIK', '#37b67a');
+  prop(A, 'menara', 'prop5', 'OBJEK JAUH', '#4a7a9e');
   return A.selesai();
 }
