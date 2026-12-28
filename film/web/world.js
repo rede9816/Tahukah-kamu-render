@@ -1,5 +1,5 @@
 
-// world.js episode "Dropship Tanpa Stok, Untung Rp20 Ribu per Order" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Akun Masih Login di Perangkat Lain? Cek 3 Tanda" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -135,12 +135,6 @@ function prop(A, kind, name, label, color) {
     for (let r = 0; r < 3; r++) for (let i = 0; i < 5; i++)
       add(sp(0.045, 10), S('', (r * 5 + i) % 4 ? '#c8ccd4' : '#e2473f', 0.5), -0.32 + i * 0.16, 1.08 - r * 0.24, 0.05, g);
     add(pl(0.9, 0.28), papan(label, 640, 190, '#7a1e1e', '#ffffff', 88), 0, 0.34, 0.1, g);
-  } else if (kind === 'koin') {
-    add(cy(0.52, 0.52, 0.12, 36), S('', '#ffd23a', 0.3, { em: '#e8a81c', ei: 0.45 }), 0, 1.08, 0, g, [Math.PI / 2, 0, 0]);
-    add(tor(0.52, 0.05), S('', '#e8a81c', 0.35), 0, 1.08, 0.05, g);
-    add(tor(0.38, 0.028), S('', '#fff0b8', 0.35), 0, 1.08, 0.07, g);
-    add(pl(0.62, 0.34), papan('Rp', 384, 220, '#ffd23a', '#7a4a08', 150), 0, 1.08, 0.08, g);
-    add(pl(0.94, 0.28), papan(label, 640, 190, '#123a2a', '#ffd23a', 96), 0, 0.34, 0.1, g);
   } else { // kotak bertumpuk
     add(bx(0.85, 0.62, 0.62, 1.2, 0.03), C, 0, 0.32, 0, g, [0, 0.15, 0]);
     add(bx(0.66, 0.5, 0.5, 1.2, 0.03), S('', '#c98f55', 0.8), 0.08, 0.88, 0, g, [0, -0.2, 0]);
@@ -151,19 +145,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#dcefe2', '#b8c8a8', 'JUALAN\nONLINE', '#123a2a', '#7ee2a8', '#4a9e6a', 49); // meja jualan online
-  ruang(A, 60, '#e8f2dc', '#b8c8a8', 'GUDANG\nSUPPLIER', '#2e5c2e', '#ffffff', '#6a9e5c', 50); // gudang supplier
-  ruang(A, 120, '#f6ecd8', '#d8c098', 'PACKING\nPAKET', '#5c4412', '#ffd23a', '#c99668', 51); // ruang packing paket
-  ruang(A, 180, '#fff3d6', '#dcc8a8', 'FOTO\nPRODUK', '#7a5c12', '#ffffff', '#c8a04a', 52); // studio foto produk
-  ruang(A, 240, '#e2f2e8', '#a8c8b8', 'CHAT\nPELANGGAN', '#1e5c4a', '#ffffff', '#3a9e7a', 53); // ruang chat pelanggan
-  ruang(A, 300, '#f2e0b8', '#c8a878', 'EKSPEDISI\nCEPAT', '#6a4a1e', '#ffd23a', '#a87a4a', 54); // loket ekspedisi
-  ruang(A, 360, '#d8ecd8', '#a8c898', 'ORDER\nMASUK', '#1e5c3a', '#d8ffe8', '#4a9e6a', 55); // teras order masuk
-  prop(A, 'hp', 'prop0', 'ORDER MASUK', '#2e7a5c');
-  prop(A, 'kotak', 'prop1', 'PAKET KIRIM', '#c99668');
-  prop(A, 'amplop', 'prop2', 'UNTUNG 20RB', '#ffd23a');
-  prop(A, 'gelembung', 'prop3', 'KOMPLAIN!', '#ffffff');
-  prop(A, 'mata', 'prop4', 'FOTO JUJUR', '#37b67a');
-  prop(A, 'brankas', 'prop5', '3 JT SEBULAN', '#2e7a5c');
-  prop(A, 'koin', 'prop6', 'MaLiclips', '#ffd23a'); // identitas MaLiclips, tampil di outro
+  ruang(A, 0, '#f2e0cc', '#d8b890', 'KAFE\nSORE', '#6a3a1e', '#ffe0c2', '#b87850', 35); // kafe pinggir jalan
+  ruang(A, 60, '#1e3a2e', '#3a5c4a', 'SESI\nAKTIF', '#0e241a', '#7ee2a8', '#2e7a5c', 36); // ruang chat raksasa
+  ruang(A, 120, '#e4e0d8', '#b8b0a0', 'KOTA\nASING', '#4a3a2e', '#ffd8a8', '#8a7a68', 37); // stasiun kereta
+  ruang(A, 180, '#e8ecf2', '#c0c8d4', 'CHAT\nTERBACA', '#1e3a5c', '#a8d8ff', '#5a7a9e', 38); // ruang kantor
+  ruang(A, 240, '#3a3a42', '#6a6a72', 'PASSWORD\nBERUBAH', '#1d1d24', '#ffd23a', '#8a8a92', 39); // ruang brankas gelap
+  ruang(A, 300, '#e2ecf8', '#a8bcd8', 'GANTI\nPASSWORD', '#1e4a7a', '#c8e8ff', '#4a7aae', 40); // ruang ganti password
+  ruang(A, 360, '#e8f2dc', '#b8c8a8', 'AKUN\nAMAN', '#2e5c2e', '#e8ffd8', '#6a9e5c', 41); // teras rumah aman
+  prop(A, 'hp', 'prop0', 'LOGIN DI SINI?', '#e2473f');
+  prop(A, 'pin', 'prop1', 'KOTA ASING', '#e2473f');
+  prop(A, 'mata', 'prop2', 'IKUT MEMBACA', '#ffd23a');
+  prop(A, 'kunci', 'prop3', 'PASSWORD BERUBAH', '#e2473f');
+  prop(A, 'perisai', 'prop4', 'KELUAR SEMUA', '#37b67a');
+  prop(A, 'kunci', 'prop5', 'AKUN AMAN', '#37b67a');
   return A.selesai();
 }
