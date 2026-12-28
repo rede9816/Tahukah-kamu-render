@@ -1,5 +1,5 @@
 
-// world.js episode "Laundry Kiloan Rp7 Ribu, Sebulan Rp280 Ribu" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Cek HP Disadap: Kode *#21# Itu Mitos, Ini Bahayanya" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,19 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#dcefe2', '#b8c8a8', 'LAUNDRY\nKILOAN', '#123a2a', '#7ee2a8', '#4a9e6a', 56); // laundry kiloan hijau
-  ruang(A, 60, '#e2f2e8', '#a8c8b8', 'MESIN\nCUCI', '#1e5c4a', '#ffffff', '#3a9e7a', 57); // ruang mesin cuci
-  ruang(A, 120, '#f6ecd8', '#d8c098', 'JEMURAN\nPAGI', '#5c4412', '#ffe8b8', '#c99668', 58); // jemuran teras pagi
-  ruang(A, 180, '#fff3d6', '#dcc8a8', 'LIPAT\nBAJU', '#7a5c12', '#ffffff', '#c8a04a', 59); // meja lipat baju
-  ruang(A, 240, '#e8f2dc', '#b8c8a8', 'KAMAR\nRAPI', '#2e5c2e', '#ffffff', '#6a9e5c', 60); // kamar kos rapi
-  ruang(A, 300, '#f2e0b8', '#c8a878', 'TOKO\nDETERJEN', '#6a4a1e', '#ffd23a', '#a87a4a', 61); // toko deterjen
-  ruang(A, 360, '#d8ecd8', '#a8c898', 'HEMAT\nSEPARUH', '#1e5c3a', '#d8ffe8', '#4a9e6a', 62); // teras hemat laundry
-  prop(A, 'kotak', 'prop0', '10 KG', '#3a9e7a');
-  prop(A, 'kalender', 'prop1', '4 MINGGU', '#e2a83a');
-  prop(A, 'amplop', 'prop2', '280 RIBU', '#ffd23a');
-  prop(A, 'gelembung', 'prop3', 'CUCI SENDIRI!', '#ffffff');
-  prop(A, 'jam', 'prop4', 'WAKTU ISTIRAHAT', '#37b67a');
-  prop(A, 'brankas', 'prop5', 'HEMAT 140RB', '#2e7a5c');
-  prop(A, 'koin', 'prop6', 'MaLiclips', '#ffd23a'); // identitas MaLiclips, tampil di outro
+  ruang(A, 0, '#2e3450', '#d8c8b0', 'KONTER\nPULSA', '#1d1430', '#ffd23a', '#7a4a9e', 0); // konter pulsa malam
+  ruang(A, 60, '#1e2e4a', '#b8c8d0', 'DIAL\nPAD', '#1d1430', '#ffd23a', '#4a7a9e', 1); // ruang dial pad raksasa
+  ruang(A, 120, '#f2d8b8', '#c8a878', 'WARUNG\nKOPI', '#1d1430', '#ffd23a', '#a87850', 2); // warung kopi sore
+  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'SMS\nMASUK', '#1d1430', '#ffd23a', '#5a6a9e', 3); // ruang SMS masuk
+  ruang(A, 240, '#d8e8f2', '#c8b898', 'BANK\nMINI', '#1d1430', '#ffd23a', '#8a7a4a', 4); // bank mini
+  ruang(A, 300, '#2e3a5c', '#a8c898', 'RUMAH\nAMAN', '#1d1430', '#ffd23a', '#5c9e5c', 5); // teras rumah malam
+  ruang(A, 360, '#e8e0c8', '#d8b890', 'POS\nKAMLING', '#1d1430', '#ffd23a', '#b87850', 6); // pos kamling
+  prop(A, 'hp', 'prop0', '*#21#', '#e2473f');
+  prop(A, 'kunci', 'prop1', 'OTP', '#ffd23a');
+  prop(A, 'gelembung', 'prop2', 'DARI OPERATOR?', '#ffffff');
+  prop(A, 'mata', 'prop3', 'DIALIHKAN', '#e2473f');
+  prop(A, 'perisai', 'prop4', '##002#', '#37b67a');
+  prop(A, 'brankas', 'prop5', 'REKENING', '#4a7a9e');
   return A.selesai();
 }
