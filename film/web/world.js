@@ -1,5 +1,5 @@
 
-// world.js episode "Titik Hitam di Layar HP? Tes Dead Pixel Pakai Cara Ini" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Lokasi HP Dilacak Siapa? Cek Riwayat Lokasi Google" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2e3450', '#d8c8b0', 'RUANG\nLAYAR', '#1d1430', '#ffd23a', '#7a4a9e', 168); // ruang layar polos
-  ruang(A, 60, '#123a2a', '#b8c8d0', 'MEJA\nTES', '#10241c', '#a8e8c8', '#2e7a5c', 169); // meja tes warna
-  ruang(A, 120, '#f2d8b8', '#c8a878', 'TOKO\nHP', '#3a2412', '#ffd23a', '#a87850', 170); // toko HP baru
-  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'RUANG\nGARANSI', '#1d1430', '#e8c8ff', '#5a6a9e', 171); // ruang garansi
-  ruang(A, 240, '#d8e8f2', '#c8b898', 'STUDIO\nFOTO', '#123a5c', '#ffffff', '#4a7a9e', 172); // studio foto layar
-  ruang(A, 300, '#4a1e1e', '#d8c8b0', 'MEJA\nSERVIS', '#2a0e0e', '#ffb8a8', '#e2473f', 173); // meja servis resmi
-  ruang(A, 360, '#f6ecd8', '#c8a878', 'KAMAR\nGELAP', '#3a2a12', '#ffd23a', '#8a7a4a', 174); // kamar gelap malam
-  prop(A, 'hp', 'prop0', 'TITIK HITAM', '#1d1430');
-  prop(A, 'mata', 'prop1', 'KELIHATAN TERUS', '#e2473f');
-  prop(A, 'kotak', 'prop2', 'WARNA POLOS', '#ffffff');
-  prop(A, 'gelembung', 'prop3', 'STUCK PIXEL?', '#ffffff');
-  prop(A, 'perisai', 'prop4', 'GARANSI', '#37b67a');
-  prop(A, 'amplop', 'prop5', 'BUKTI FOTO', '#4a7a9e');
+  ruang(A, 0, '#1e3a2e', '#a8c898', 'PETA\nLANGSUNG', '#1d1430', '#ffd23a', '#5c9e5c', 35); // ruang peta raksasa
+  ruang(A, 60, '#f2d8b8', '#d8b890', 'WARUNG\nLANGGANAN', '#1d1430', '#ffd23a', '#b87850', 36); // warung langganan
+  ruang(A, 120, '#e4e0d8', '#d8c8b0', 'STASIUN', '#1d1430', '#ffd23a', '#7a4a9e', 37); // stasiun kereta pagi
+  ruang(A, 180, '#e8ecf2', '#b8c8d0', 'KANTOR', '#1d1430', '#ffd23a', '#4a7a9e', 38); // kantor pagi
+  ruang(A, 240, '#2a2e4a', '#c8a878', 'KOTA\nMALAM', '#1d1430', '#ffd23a', '#a87850', 39); // jalan kota malam
+  ruang(A, 300, '#24242e', '#9aa8b8', 'AKUN\nGOOGLE', '#1d1430', '#ffd23a', '#5a6a9e', 40); // ruang pengaturan akun
+  ruang(A, 360, '#dcecd0', '#c8b898', 'TAMAN\nKOTA', '#1d1430', '#ffd23a', '#8a7a4a', 41); // taman kota sore
+  prop(A, 'pin', 'prop0', 'KAMU DI SINI', '#e2473f');
+  prop(A, 'mata', 'prop1', 'POLA HARIAN', '#ffd23a');
+  prop(A, 'hp', 'prop2', 'LINIMASA', '#37b6e0');
+  prop(A, 'kalender', 'prop3', 'BERTAHUN-TAHUN', '#ffd23a');
+  prop(A, 'perisai', 'prop4', 'JEDA', '#37b67a');
+  prop(A, 'kunci', 'prop5', 'AKUNMU', '#37b67a');
   return A.selesai();
 }
