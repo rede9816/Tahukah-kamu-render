@@ -1,5 +1,5 @@
 
-// world.js episode "Casing Bening Menguning? Dicuci Nggak Bakal Putih Lagi" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Barcode Tiket Difoto? Kursimu Bisa Diambil Orang" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f6ecd8', '#c8a878', 'MEJA\nJEMUR', '#3a2a12', '#ffd23a', '#8a7a4a', 154); // meja jemur siang
-  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'DASBOR\nMOTOR', '#0e2424', '#a8f0e0', '#37b67a', 155); // dasbor motor panas
-  ruang(A, 120, '#e8e0c8', '#d8b890', 'TOKO\nCASING', '#3a2a1a', '#ffe8b8', '#b87850', 156); // toko casing HP
-  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'RUANG\nSINAR', '#14142a', '#c8d8ff', '#5c5c9e', 157); // ruang sinar matahari
-  ruang(A, 240, '#f6d9a0', '#d8b890', 'WASTAFEL\nCUCI', '#4a2a12', '#fff0c8', '#c86a2a', 158); // wastafel cuci casing
-  ruang(A, 300, '#263238', '#b0bec5', 'LACI\nCASING', '#10181c', '#b2ebf2', '#4a7a9e', 159); // laci casing lama
-  ruang(A, 360, '#2e3450', '#d8c8b0', 'TERAS\nRUMAH', '#1d1430', '#ffd23a', '#7a4a9e', 160); // teras rumah cerah
-  prop(A, 'hp', 'prop0', 'CASING KUNING', '#ffd23a');
-  prop(A, 'api', 'prop1', 'SINAR UV', '#e2473f');
-  prop(A, 'tong', 'prop2', 'SABUN', '#9aa8b8');
-  prop(A, 'gelembung', 'prop3', 'DICUCI LAGI?', '#ffffff');
-  prop(A, 'kotak', 'prop4', 'BAHAN TAHAN KUNING', '#37b67a');
-  prop(A, 'mata', 'prop5', 'KELIHATAN BANGET', '#e2473f');
+  ruang(A, 0, '#f8e0e8', '#9aa8b8', 'TIKET\nMASUK', '#1d1430', '#ffd23a', '#5a6a9e', 21); // tiket masuk
+  ruang(A, 60, '#1e3a2e', '#c8b898', 'BAR\nCODE', '#1d1430', '#ffd23a', '#8a7a4a', 22); // bar code
+  ruang(A, 120, '#3a2e1e', '#a8c898', 'GERBANG', '#1d1430', '#ffd23a', '#5c9e5c', 23); // gerbang
+  ruang(A, 180, '#4a1e1e', '#d8b890', 'LOKET', '#1d1430', '#ffd23a', '#b87850', 24); // loket
+  ruang(A, 240, '#e8e0c8', '#d8c8b0', 'APLIKASI\nRESMI', '#1d1430', '#ffd23a', '#7a4a9e', 25); // aplikasi resmi
+  ruang(A, 300, '#d8e8f2', '#b8c8d0', 'BLUR\nKODE', '#1d1430', '#ffd23a', '#4a7a9e', 26); // blur kode
+  ruang(A, 360, '#f6d9a0', '#c8a878', 'AMAN', '#1d1430', '#ffd23a', '#a87850', 27); // aman
+  prop(A, 'amplop', 'prop0', 'BARCODE', '#e2473f');
+  prop(A, 'gelembung', 'prop1', 'TIKET', '#ffffff');
+  prop(A, 'hp', 'prop2', 'DISALIN', '#6a5a9e');
+  prop(A, 'kunci', 'prop3', 'KURSI', '#ffd23a');
+  prop(A, 'mata', 'prop4', 'BLUR', '#e2473f');
+  prop(A, 'perisai', 'prop5', 'MASUK', '#37b67a');
   return A.selesai();
 }
