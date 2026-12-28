@@ -1,5 +1,5 @@
 
-// world.js episode "Video Call Putus-Putus? Kecepatan Upload Kamu yang Kecil" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Speaker HP Sember? Debu Kecil Bikin Suara Pecah" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2e3450', '#d8c8b0', 'RUANG\nMEETING', '#1d1430', '#ffd23a', '#7a4a9e', 196); // ruang meeting online
-  ruang(A, 60, '#123a2a', '#b8c8d0', 'KAMAR\nVIDEO', '#10241c', '#a8e8c8', '#2e7a5c', 197); // kamar video call
-  ruang(A, 120, '#f2d8b8', '#c8a878', 'MEJA\nSPEEDTEST', '#3a2412', '#ffd23a', '#a87850', 198); // meja speedtest upload
-  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'RUANG\nBACKUP', '#1d1430', '#e8c8ff', '#5a6a9e', 199); // ruang backup foto
-  ruang(A, 240, '#d8e8f2', '#c8b898', 'KANTOR\nKECIL', '#123a5c', '#ffffff', '#4a7a9e', 200); // kantor kecil sore
-  ruang(A, 300, '#4a1e1e', '#d8c8b0', 'MEJA\nLAPTOP', '#2a0e0e', '#ffb8a8', '#e2473f', 201); // meja laptop kerja
-  ruang(A, 360, '#f6ecd8', '#c8a878', 'TERAS\nSINYAL', '#3a2a12', '#ffd23a', '#8a7a4a', 202); // teras sinyal penuh
-  prop(A, 'hp', 'prop0', 'MEMBEKU', '#9aa8b8');
-  prop(A, 'menara', 'prop1', 'UPLOAD KECIL', '#e2473f');
-  prop(A, 'kotak', 'prop2', 'BACKUP FOTO', '#7a5a9e');
-  prop(A, 'jam', 'prop3', 'SPEEDTEST', '#ffd23a');
-  prop(A, 'gelembung', 'prop4', '480p AJA!', '#ffffff');
-  prop(A, 'perisai', 'prop5', 'STABIL', '#37b67a');
+  ruang(A, 0, '#1e3a2e', '#d8c8b0', 'SPEAKER\nHP', '#1d1430', '#ffd23a', '#7a4a9e', 49); // speaker hp
+  ruang(A, 60, '#4a3a5c', '#b8c8d0', 'SAKU', '#1d1430', '#ffd23a', '#4a7a9e', 50); // saku
+  ruang(A, 120, '#f8e0e8', '#c8a878', 'CASING', '#1d1430', '#ffd23a', '#a87850', 51); // casing
+  ruang(A, 180, '#1e2e4a', '#9aa8b8', 'JANGAN\nTUSUK', '#1d1430', '#ffd23a', '#5a6a9e', 52); // jangan tusuk
+  ruang(A, 240, '#dce8dc', '#c8b898', 'SIKAT\nLEMBUT', '#1d1430', '#ffd23a', '#8a7a4a', 53); // sikat lembut
+  ruang(A, 300, '#f2d8b8', '#a8c898', 'TES\nSUARA', '#1d1430', '#ffd23a', '#5c9e5c', 54); // tes suara
+  ruang(A, 360, '#e8f2dc', '#d8b890', 'JERNIH', '#1d1430', '#ffd23a', '#b87850', 55); // jernih
+  prop(A, 'kotak', 'prop0', 'SPEAKER', '#37b67a');
+  prop(A, 'hp', 'prop1', 'DEBU', '#e2473f');
+  prop(A, 'gelembung', 'prop2', 'JARUM', '#ffffff');
+  prop(A, 'tong', 'prop3', 'SIKAT', '#37b67a');
+  prop(A, 'jam', 'prop4', 'SUARA', '#e2473f');
+  prop(A, 'perisai', 'prop5', 'JERNIH', '#ffd23a');
   return A.selesai();
 }

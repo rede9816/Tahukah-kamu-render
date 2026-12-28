@@ -1,15 +1,15 @@
 
-// Film Tech 2.5D Bee: "Video Call Putus-Putus? Kecepatan Upload Kamu yang Kecil" — tokoh utama KAMU, set/props khusus episode ini.
+// Film Tech 2.5D Bee: "Speaker HP Sember? Debu Kecil Bikin Suara Pecah" — tokoh utama KAMU, set/props khusus episode ini.
 import { clamp, lerp, ramp, sin, abs, q, E, pop, kick, dip, cam, K, m, Bk, JL, balon, TX, potret, film } from './director.js';
 import { SIANG, SORE, DALAM } from './lighting.js';
 import { mixL } from './director.js';
 
-export const TOTAL = 807;
-const ST = [["1A", 0], ["1B", 86], ["2A", 251], ["2B", 348], ["3A", 456], ["4A", 668], ["4B", 786]];
+export const TOTAL = 818;
+const ST = [["1A", 0], ["1B", 97], ["2A", 285], ["2B", 383], ["3A", 489], ["4A", 698], ["4B", 798]];
 const TR = { '1B':['Z'], '2A':['W',1,0], '2B':['Z'], '3A':['W',-1,0], '4A':['W',0,-1], '4B':['W',-1,0.2] };
 
 const KAMU = { cloth:'#2fb5a8', pant:'#6a5fb0', skin:'#d8a078', hat:'none', h1:'rambut', hb:'rambutB', rb:'D', bx:'mGaris', mid:'kolor', shoe:'#2b2140', hr:'hp', R:'hold', L:'down' };
-const TEMAN = { cloth:'#3a6a9e', pant:'#243a5c', hat:'cap', cap:'#ffd23a', hair:'#ffd23a', skin:'#e2a878', seed:31 };
+const TEMAN = { cloth:'#123a5c', pant:'#2b2f45', hat:'cap', cap:'#ffd23a', hair:'#ffd23a', skin:'#e2a878', seed:10 };
 
 const X = [0, 60, 120, 180, 240, 300, 360];
 function shotAtSet(i, s, a, b, o) {
@@ -25,20 +25,20 @@ function shotAtSet(i, s, a, b, o) {
           ...(o.teman ? [m({ ...TEMAN, expr: 'oh', L: 'open', R: 'open', look: -0.6, facing: -0.5 }, [x + 1.55, 0, -1.1])] : []),
           ...TX(o.tx, [x + 0.1, 2.42, -0.9], o.txs || 0.54, o.txc || '#ffd23a', s - (a + 0.18), Math.max(0.8, b - a - 0.3))] };
 }
-const B = [0.0, 2.89, 8.38, 11.61, 15.21, 22.28, 26.22, 26.92];
+const B = [0.0, 3.26, 9.51, 12.77, 16.3, 23.27, 26.6, 27.3];
 const N = {
-  '1A': (f, l, s) => { const r = shotAtSet(0, s, B[0], B[1], { expr: 'oh', tx: 'VIDEO CALL PUTUS!', txs: 0.62, txc: '#ff6a4a',
+  '1A': (f, l, s) => { const r = shotAtSet(0, s, B[0], B[1], { expr: 'oh', tx: 'SPEAKER HP SEMBER?', txs: 0.62, txc: '#ff6a4a',
       props: (x) => ({ prop0: { p: [x + 1.15, 0, -1.0], r: [0, -0.3, 0] }, prop1: { p: [x - 1.12, 0, -0.7] } }) });
-    r.act.push(...TX('PADAHAL SINYAL PENUH!', [0.1, 2.42, -0.9], 0.5, '#ffd23a', s - 0.95, Math.max(0.8, B[1] - 1.1))); return r; },
-  '1B': (f, l, s) => shotAtSet(1, s, B[1], B[2], { expr: 'bingung', L: 'point', tx: 'GAMBAR MEMBEKU!', txc: '#7ee2ff',
+    r.act.push(...TX('CEK DEBU KECIL INI!', [0.1, 2.42, -0.9], 0.5, '#ffd23a', s - 0.95, Math.max(0.8, B[1] - 1.1))); return r; },
+  '1B': (f, l, s) => shotAtSet(1, s, B[1], B[2], { expr: 'bingung', L: 'point', tx: 'BELUM TENTU RUSAK!', txc: '#7ee2ff',
       props: (x) => ({ prop1: { p: [x + 1.12, 0, -1.0], r: [0, -0.25, 0] } }) }),
-  '2A': (f, l, s) => shotAtSet(2, s, B[2], B[3], { expr: 'oh', sweat: 1, tx: 'UPLOAD KECIL!', txc: '#ff6a4a',
+  '2A': (f, l, s) => shotAtSet(2, s, B[2], B[3], { expr: 'oh', sweat: 1, tx: 'DEBU NUMPUK!', txc: '#ff6a4a',
       props: (x) => ({ prop2: { p: [x + 1.12, 0, -1.0], r: [0, -0.25, 0] }, prop0: { p: [x - 1.12, 0, -0.8] } }) }),
-  '2B': (f, l, s) => shotAtSet(3, s, B[3], B[4], { expr: 'kepo', teman: 1, tx: 'BACKUP BARENGAN!', txc: '#ffd23a',
+  '2B': (f, l, s) => shotAtSet(3, s, B[3], B[4], { expr: 'kepo', teman: 1, tx: 'JANGAN DITUSUK!', txc: '#ffd23a',
       props: (x) => ({ prop3: { p: [x - 1.15, 0, -0.9] } }) }),
-  '3A': (f, l, s) => shotAtSet(4, s, B[4], B[5], { expr: 'jumawa', L: 'point', tx: 'CEK SPEEDTEST!', txc: '#7ee2a8',
+  '3A': (f, l, s) => shotAtSet(4, s, B[4], B[5], { expr: 'jumawa', L: 'point', tx: 'SIKAT LEMBUT!', txc: '#7ee2a8',
       props: (x) => ({ prop3: { p: [x + 1.12, 0, -1.0], r: [0, -0.25, 0] }, prop1: { p: [x - 1.12, 0, -0.8] } }) }),
-  '4A': (f, l, s) => shotAtSet(5, s, B[5], B[6], { expr: 'santai', tx: 'TURUNKAN KE 480P', txc: '#ffffff',
+  '4A': (f, l, s) => shotAtSet(5, s, B[5], B[6], { expr: 'santai', tx: 'TES LAGI!', txc: '#ffffff',
       props: (x) => ({ prop4: { p: [x + 1.12, 0, -1.0], r: [0, -0.25, 0] }, prop2: { p: [x - 1.15, 0, -0.9] } }) }),
   '4B': (f, l, s) => { const x = 360, u = E(s, B[6], B[7]);
     return { cam: K(s, [[B[6], cam([x + 0.4, 1.5, 2.2], [x + 0.1, 1.25, -2], 42, 1)],
