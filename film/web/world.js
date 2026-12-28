@@ -1,5 +1,5 @@
 
-// world.js episode "Video HP Masih Goyang? Beda OIS dan EIS yang Jarang Dijelasin" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Cek HP Disadap: Kode *#21# Itu Mitos, Ini Bahayanya" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f6ecd8', '#c8a878', 'JALAN\nSORE', '#3a2a12', '#ffd23a', '#8a7a4a', 182); // jalan sore bergetar
-  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'RUANG\nLENSA', '#0e2424', '#a8f0e0', '#37b67a', 183); // ruang lensa bergerak
-  ruang(A, 120, '#e8e0c8', '#d8b890', 'MEJA\nEDIT', '#3a2a1a', '#ffe8b8', '#b87850', 184); // meja edit video
-  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'PERAHU\nKECIL', '#14142a', '#c8d8ff', '#5c5c9e', 185); // perahu kecil goyang
-  ruang(A, 240, '#f6d9a0', '#d8b890', 'STUDIO\nREKAM', '#4a2a12', '#fff0c8', '#c86a2a', 186); // studio rekam malam
-  ruang(A, 300, '#263238', '#b0bec5', 'TANGGA\nRUMAH', '#10181c', '#b2ebf2', '#4a7a9e', 187); // tangga rumah
-  ruang(A, 360, '#2e3450', '#d8c8b0', 'TERAS\nPEGANG', '#1d1430', '#ffd23a', '#7a4a9e', 188); // teras pegang HP
-  prop(A, 'hp', 'prop0', 'VIDEO GOYANG', '#e2473f');
-  prop(A, 'mata', 'prop1', 'EFEK JELLY', '#9aa8b8');
-  prop(A, 'kotak', 'prop2', 'EIS CROP', '#7a5a9e');
-  prop(A, 'perisai', 'prop3', 'OIS FISIK', '#37b67a');
-  prop(A, 'gelembung', 'prop4', 'DUA TANGAN!', '#ffffff');
-  prop(A, 'jam', 'prop5', 'JALAN PELAN', '#ffd23a');
+  ruang(A, 0, '#2e3450', '#d8c8b0', 'KONTER\nPULSA', '#1d1430', '#ffd23a', '#7a4a9e', 0); // konter pulsa malam
+  ruang(A, 60, '#1e2e4a', '#b8c8d0', 'DIAL\nPAD', '#1d1430', '#ffd23a', '#4a7a9e', 1); // ruang dial pad raksasa
+  ruang(A, 120, '#f2d8b8', '#c8a878', 'WARUNG\nKOPI', '#1d1430', '#ffd23a', '#a87850', 2); // warung kopi sore
+  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'SMS\nMASUK', '#1d1430', '#ffd23a', '#5a6a9e', 3); // ruang SMS masuk
+  ruang(A, 240, '#d8e8f2', '#c8b898', 'BANK\nMINI', '#1d1430', '#ffd23a', '#8a7a4a', 4); // bank mini
+  ruang(A, 300, '#2e3a5c', '#a8c898', 'RUMAH\nAMAN', '#1d1430', '#ffd23a', '#5c9e5c', 5); // teras rumah malam
+  ruang(A, 360, '#e8e0c8', '#d8b890', 'POS\nKAMLING', '#1d1430', '#ffd23a', '#b87850', 6); // pos kamling
+  prop(A, 'hp', 'prop0', '*#21#', '#e2473f');
+  prop(A, 'kunci', 'prop1', 'OTP', '#ffd23a');
+  prop(A, 'gelembung', 'prop2', 'DARI OPERATOR?', '#ffffff');
+  prop(A, 'mata', 'prop3', 'DIALIHKAN', '#e2473f');
+  prop(A, 'perisai', 'prop4', '##002#', '#37b67a');
+  prop(A, 'brankas', 'prop5', 'REKENING', '#4a7a9e');
   return A.selesai();
 }
