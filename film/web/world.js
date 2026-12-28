@@ -1,5 +1,5 @@
 
-// world.js episode "Pinjamkan HP ke Teman? Pakai Mode Tamu Biar Galeri Aman" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Laundry Kiloan Rp7 Ribu, Sebulan Rp280 Ribu" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,19 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f6ecd8', '#c8a878', 'RUANG\nTAMU', '#3a2a12', '#ffd23a', '#8a7a4a', 126); // ruang tamu sore
-  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'KONTER\nPULSA', '#0e2424', '#a8f0e0', '#37b67a', 127); // konter pulsa
-  ruang(A, 120, '#e8e0c8', '#d8b890', 'MEJA\nBELAJAR', '#3a2a1a', '#ffe8b8', '#b87850', 128); // meja belajar
-  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'TERAS\nKOS', '#14142a', '#c8d8ff', '#5c5c9e', 129); // teras kos
-  ruang(A, 240, '#f6d9a0', '#d8b890', 'RUANG\nGALERI', '#4a2a12', '#fff0c8', '#c86a2a', 130); // ruang galeri foto
-  ruang(A, 300, '#263238', '#b0bec5', 'KANTIN\nSEKOLAH', '#10181c', '#b2ebf2', '#4a7a9e', 131); // kantin sekolah
-  ruang(A, 360, '#2e3450', '#d8c8b0', 'RUANG\nKELUARGA', '#1d1430', '#ffd23a', '#7a4a9e', 132); // ruang keluarga
-  prop(A, 'hp', 'prop0', 'PINJAM DONG', '#ffd23a');
-  prop(A, 'mata', 'prop1', 'GALERI?', '#e2473f');
-  prop(A, 'kunci', 'prop2', 'MODE TAMU', '#37b67a');
-  prop(A, 'kotak', 'prop3', 'PENGGUNA KEDUA', '#7a5a9e');
-  prop(A, 'perisai', 'prop4', 'AKUN AMAN', '#37b67a');
-  prop(A, 'pin', 'prop5', 'PIN KAMU', '#e2473f');
+  ruang(A, 0, '#dcefe2', '#b8c8a8', 'LAUNDRY\nKILOAN', '#123a2a', '#7ee2a8', '#4a9e6a', 56); // laundry kiloan hijau
+  ruang(A, 60, '#e2f2e8', '#a8c8b8', 'MESIN\nCUCI', '#1e5c4a', '#ffffff', '#3a9e7a', 57); // ruang mesin cuci
+  ruang(A, 120, '#f6ecd8', '#d8c098', 'JEMURAN\nPAGI', '#5c4412', '#ffe8b8', '#c99668', 58); // jemuran teras pagi
+  ruang(A, 180, '#fff3d6', '#dcc8a8', 'LIPAT\nBAJU', '#7a5c12', '#ffffff', '#c8a04a', 59); // meja lipat baju
+  ruang(A, 240, '#e8f2dc', '#b8c8a8', 'KAMAR\nRAPI', '#2e5c2e', '#ffffff', '#6a9e5c', 60); // kamar kos rapi
+  ruang(A, 300, '#f2e0b8', '#c8a878', 'TOKO\nDETERJEN', '#6a4a1e', '#ffd23a', '#a87a4a', 61); // toko deterjen
+  ruang(A, 360, '#d8ecd8', '#a8c898', 'HEMAT\nSEPARUH', '#1e5c3a', '#d8ffe8', '#4a9e6a', 62); // teras hemat laundry
+  prop(A, 'kotak', 'prop0', '10 KG', '#3a9e7a');
+  prop(A, 'kalender', 'prop1', '4 MINGGU', '#e2a83a');
+  prop(A, 'amplop', 'prop2', '280 RIBU', '#ffd23a');
+  prop(A, 'gelembung', 'prop3', 'CUCI SENDIRI!', '#ffffff');
+  prop(A, 'jam', 'prop4', 'WAKTU ISTIRAHAT', '#37b67a');
+  prop(A, 'brankas', 'prop5', 'HEMAT 140RB', '#2e7a5c');
+  prop(A, 'koin', 'prop6', 'MaLiclips', '#ffd23a'); // identitas MaLiclips, tampil di outro
   return A.selesai();
 }
