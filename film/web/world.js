@@ -1,5 +1,5 @@
 
-// world.js episode "Izin Aksesibilitas Bisa Membaca Layar HP Kamu, Jangan Asal Kasih" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Kartu Memori 512 GB Murah? Kapasitasnya Bisa Palsu" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f6ecd8', '#c8a878', 'RUANG\nIZIN', '#3a2a12', '#ffd23a', '#8a7a4a', 210); // ruang izin raksasa
-  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'MEJA\nAPLIKASI', '#0e2424', '#a8f0e0', '#37b67a', 211); // meja aplikasi hadiah
-  ruang(A, 120, '#e8e0c8', '#d8b890', 'KAMAR\nHP', '#3a2a1a', '#ffe8b8', '#b87850', 212); // kamar HP bergerak
-  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'RUANG\nDAFTAR', '#14142a', '#c8d8ff', '#5c5c9e', 213); // ruang daftar izin
-  ruang(A, 240, '#f6d9a0', '#d8b890', 'BANK\nMINI', '#4a2a12', '#fff0c8', '#c86a2a', 214); // bank mini pagi
-  ruang(A, 300, '#263238', '#b0bec5', 'MEJA\nCEK', '#10181c', '#b2ebf2', '#4a7a9e', 215); // meja cek aplikasi
-  ruang(A, 360, '#2e3450', '#d8c8b0', 'TERAS\nRUMAH', '#1d1430', '#ffd23a', '#7a4a9e', 216); // teras rumah aman
-  prop(A, 'hp', 'prop0', 'BERGERAK SENDIRI', '#e2473f');
-  prop(A, 'mata', 'prop1', 'BACA CHAT', '#e2473f');
-  prop(A, 'kotak', 'prop2', 'APLIKASI HADIAH', '#ffd23a');
-  prop(A, 'gelembung', 'prop3', 'IZINKAN?', '#ffffff');
-  prop(A, 'perisai', 'prop4', 'CABUT IZIN', '#37b67a');
-  prop(A, 'kunci', 'prop5', 'TRANSAKSI', '#ffd23a');
+  ruang(A, 0, '#3a3630', '#9aa8b8', 'KARTU\nMEMORI', '#1d1430', '#ffd23a', '#5a6a9e', 70); // kartu memori
+  ruang(A, 60, '#4a3a2e', '#c8b898', '512 GB', '#1d1430', '#ffd23a', '#8a7a4a', 71); // 512 gb
+  ruang(A, 120, '#f8e8c8', '#a8c898', 'FILE\nRUSAK', '#1d1430', '#ffd23a', '#5c9e5c', 72); // file rusak
+  ruang(A, 180, '#2e2a4a', '#d8b890', 'FOTO\nHILANG', '#1d1430', '#ffd23a', '#b87850', 73); // foto hilang
+  ruang(A, 240, '#dce8dc', '#d8c8b0', 'TES\nTULIS', '#1d1430', '#ffd23a', '#7a4a9e', 74); // tes tulis
+  ruang(A, 300, '#1e3a2e', '#b8c8d0', 'TOKO\nRESMI', '#1d1430', '#ffd23a', '#4a7a9e', 75); // toko resmi
+  ruang(A, 360, '#f6ecd8', '#c8a878', 'BACKUP', '#1d1430', '#ffd23a', '#a87850', 76); // backup
+  prop(A, 'kotak', 'prop0', '512 GB', '#c86a2a');
+  prop(A, 'amplop', 'prop1', 'PALSU', '#ffd23a');
+  prop(A, 'hp', 'prop2', 'FILE RUSAK', '#e2473f');
+  prop(A, 'tong', 'prop3', 'FOTO', '#37b67a');
+  prop(A, 'gelembung', 'prop4', 'TES', '#ffffff');
+  prop(A, 'perisai', 'prop5', 'BACKUP', '#ffd23a');
   return A.selesai();
 }
