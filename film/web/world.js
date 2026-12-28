@@ -1,5 +1,5 @@
 
-// world.js episode "USB Debugging Masih Nyala? Matikan Sebelum HP Dipinjam Orang" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Telat Servis Motor, Biaya Bengkak Jadi Rp1,5 Juta?" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,19 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2a2a4a', '#b8b8d0', 'BENGKEL\nHP', '#14142a', '#c8d8ff', '#5c5c9e', 217); // bengkel HP malam
-  ruang(A, 60, '#f6d9a0', '#d8b890', 'MEJA\nKOMPUTER', '#4a2a12', '#fff0c8', '#c86a2a', 218); // meja komputer oprek
-  ruang(A, 120, '#263238', '#b0bec5', 'RUANG\nOPSI', '#10181c', '#b2ebf2', '#4a7a9e', 219); // ruang opsi pengembang
-  ruang(A, 180, '#2e3450', '#d8c8b0', 'KONTER\nCAS', '#1d1430', '#ffd23a', '#7a4a9e', 220); // konter cas umum
-  ruang(A, 240, '#123a2a', '#b8c8d0', 'MEJA\nKABEL', '#10241c', '#a8e8c8', '#2e7a5c', 221); // meja kabel data
-  ruang(A, 300, '#f2d8b8', '#c8a878', 'RUANG\nSAKLAR', '#3a2412', '#ffd23a', '#a87850', 222); // ruang saklar raksasa
-  ruang(A, 360, '#3a2a4a', '#9aa8b8', 'TERAS\nPINJAM', '#1d1430', '#e8c8ff', '#5a6a9e', 223); // teras pinjam HP
-  prop(A, 'hp', 'prop0', 'DEBUGGING ON', '#e2473f');
-  prop(A, 'kabel', 'prop1', 'KABEL DATA', '#ffd23a');
-  prop(A, 'kotak', 'prop2', 'KOMPUTER', '#4a7a9e');
-  prop(A, 'gelembung', 'prop3', 'MATIKAN!', '#ffffff');
-  prop(A, 'perisai', 'prop4', 'SAKLAR MATI', '#37b67a');
-  prop(A, 'kunci', 'prop5', 'DATA AMAN', '#ffd23a');
+  ruang(A, 0, '#dcefe2', '#b8c8a8', 'BENGKEL\nMOTOR', '#123a2a', '#7ee2a8', '#4a9e6a', 63); // bengkel motor pagi
+  ruang(A, 60, '#f6ecd8', '#d8c098', 'GANTI\nOLI', '#5c4412', '#ffd23a', '#c99668', 64); // ruang ganti oli
+  ruang(A, 120, '#f2e0b8', '#c8a878', 'MESIN\nPANAS', '#6a4a1e', '#ffd23a', '#a87a4a', 65); // jalan motor panas
+  ruang(A, 180, '#fff3d6', '#dcc8a8', 'TAGIHAN\nBENGKEL', '#7a5c12', '#ffffff', '#c8a04a', 66); // meja tagihan bengkel
+  ruang(A, 240, '#e2f2e8', '#a8c8b8', 'CATAT\nKILOMETER', '#1e5c4a', '#ffffff', '#3a9e7a', 67); // teras catat kilometer
+  ruang(A, 300, '#e8f2dc', '#b8c8a8', 'SISIHKAN\n50 RIBU', '#2e5c2e', '#ffffff', '#6a9e5c', 68); // meja sisih uang motor
+  ruang(A, 360, '#d8ecd8', '#a8c898', 'MOTOR\nSEHAT', '#1e5c3a', '#d8ffe8', '#4a9e6a', 69); // jalan pulang lega
+  prop(A, 'kotak', 'prop0', 'SERVIS MOTOR', '#3a9e7a');
+  prop(A, 'kalender', 'prop1', 'TELAT 3 BULAN', '#e2473f');
+  prop(A, 'amplop', 'prop2', 'TAGIHAN 1,5 JT', '#ffd23a');
+  prop(A, 'gelembung', 'prop3', 'OLI DULU!', '#ffffff');
+  prop(A, 'hp', 'prop4', 'CATAT KM', '#2e7a5c');
+  prop(A, 'brankas', 'prop5', 'SISIH 50RB', '#2e7a5c');
+  prop(A, 'koin', 'prop6', 'MaLiclips', '#ffd23a'); // identitas MaLiclips, tampil di outro
   return A.selesai();
 }
