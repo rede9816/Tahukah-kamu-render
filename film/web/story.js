@@ -1,15 +1,15 @@
 
-// Film Tech 2.5D Bee: "Akun Masih Login di Perangkat Lain? Cek 3 Tanda" — tokoh utama KAMU, set/props khusus episode ini.
+// Film Tech 2.5D Bee: "Rekap Minggu Ini + Polling Topik Besok" — tokoh utama KAMU, set/props khusus episode ini.
 import { clamp, lerp, ramp, sin, abs, q, E, pop, kick, dip, cam, K, m, Bk, JL, balon, TX, potret, film } from './director.js';
 import { SIANG, SORE, DALAM } from './lighting.js';
 import { mixL } from './director.js';
 
-export const TOTAL = 802;
-const ST = [["1A", 0], ["1B", 144], ["2A", 301], ["2B", 463], ["3A", 599], ["4A", 692], ["4B", 774]];
+export const TOTAL = 866;
+const ST = [["1A", 0], ["1B", 157], ["2A", 317], ["2B", 459], ["3A", 627], ["4A", 731], ["4B", 837]];
 const TR = { '1B':['Z'], '2A':['W',1,0], '2B':['Z'], '3A':['W',-1,0], '4A':['W',0,-1], '4B':['W',-1,0.2] };
 
 const KAMU = { cloth:'#2fb5a8', pant:'#6a5fb0', skin:'#d8a078', hat:'none', h1:'rambut', hb:'rambutB', rb:'D', bx:'mGaris', mid:'kolor', shoe:'#2b2140', hr:'hp', R:'hold', L:'down' };
-const TEMAN = { cloth:'#3a6a9e', pant:'#243a5c', hat:'cap', cap:'#ffd23a', hair:'#ffd23a', skin:'#e2a878', seed:8 };
+const TEMAN = { cloth:'#5c9e5c', pant:'#2e4a2e', hat:'cap', cap:'#ffffff', hair:'#ffffff', skin:'#e2a878', seed:9 };
 
 const X = [0, 60, 120, 180, 240, 300, 360];
 function shotAtSet(i, s, a, b, o) {
@@ -25,20 +25,20 @@ function shotAtSet(i, s, a, b, o) {
           ...(o.teman ? [m({ ...TEMAN, expr: 'oh', L: 'open', R: 'open', look: -0.6, facing: -0.5 }, [x + 1.55, 0, -1.1])] : []),
           ...TX(o.tx, [x + 0.1, 2.26, -0.9], o.txs || 0.54, o.txc || '#ffd23a', s - (a + 0.18), Math.max(0.8, b - a - 0.3))] };
 }
-const B = [0.0, 4.83, 10.04, 15.46, 19.99, 23.09, 25.81, 26.76];
+const B = [0.0, 5.25, 10.57, 15.33, 20.93, 24.39, 27.92, 28.87];
 const N = {
-  '1A': (f, l, s) => { const r = shotAtSet(0, s, B[0], B[1], { expr: 'oh', tx: 'AKUNMU MASIH LOGIN?', txs: 0.5, txc: '#ff6a4a',
+  '1A': (f, l, s) => { const r = shotAtSet(0, s, B[0], B[1], { expr: 'oh', tx: 'REKAP MINGGU INI!', txs: 0.5, txc: '#ff6a4a',
       props: (x) => ({ prop0: { p: [x + 1.15, 0, -1.0], r: [0, -0.3, 0] }, prop1: { p: [x - 1.12, 0, -0.7] } }) });
-    r.act.push(...TX('DI HP ORANG LAIN!', [0.1, 2.26, -0.9], 0.44, '#ffd23a', s - 0.95, Math.max(0.8, B[1] - 1.1))); return r; },
+    r.act.push(...TX('KAMU KENA NOMOR BERAPA?', [0.1, 2.26, -0.9], 0.44, '#ffd23a', s - 0.95, Math.max(0.8, B[1] - 1.1))); return r; },
   '1B': (f, l, s) => shotAtSet(1, s, B[1], B[2], { expr: 'bingung', L: 'point', tx: '1', txs: 0.82, txc: '#ffd23a',
       props: (x) => ({ prop1: { p: [x + 1.12, 0, -1.0], r: [0, -0.25, 0] } }) }),
   '2A': (f, l, s) => shotAtSet(2, s, B[2], B[3], { expr: 'oh', sweat: 1, tx: '2', txs: 0.82, txc: '#ffd23a',
       props: (x) => ({ prop2: { p: [x + 1.12, 0, -1.0], r: [0, -0.25, 0] }, prop0: { p: [x - 1.12, 0, -0.8] } }) }),
   '2B': (f, l, s) => shotAtSet(3, s, B[3], B[4], { expr: 'kepo', teman: 1, tx: '3', txs: 0.82, txc: '#ffd23a',
       props: (x) => ({ prop3: { p: [x - 1.15, 0, -0.9] } }) }),
-  '3A': (f, l, s) => shotAtSet(4, s, B[4], B[5], { expr: 'jumawa', L: 'point', tx: 'KELUAR SEMUA PERANGKAT!', txs: 0.5, txc: '#7ee2a8',
+  '3A': (f, l, s) => shotAtSet(4, s, B[4], B[5], { expr: 'jumawa', L: 'point', tx: 'BESOK BAHAS APA?', txs: 0.5, txc: '#7ee2a8',
       props: (x) => ({ prop3: { p: [x + 1.12, 0, -1.0], r: [0, -0.25, 0] }, prop1: { p: [x - 1.12, 0, -0.8] } }) }),
-  '4A': (f, l, s) => shotAtSet(5, s, B[5], B[6], { expr: 'santai', tx: 'KOMEN NOMORNYA!', txs: 0.56, txc: '#ffffff',
+  '4A': (f, l, s) => shotAtSet(5, s, B[5], B[6], { expr: 'santai', tx: 'KOMEN PILIHANMU!', txs: 0.56, txc: '#ffffff',
       props: (x) => ({ prop4: { p: [x + 1.12, 0, -1.0], r: [0, -0.25, 0] }, prop2: { p: [x - 1.15, 0, -0.9] } }) }),
   '4B': (f, l, s) => { const x = 360, u = E(s, B[6], B[7]);
     return { cam: K(s, [[B[6], cam([x + 0.4, 1.5, 2.2], [x + 0.1, 1.25, -2], 42, 1)],

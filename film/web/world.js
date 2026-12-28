@@ -1,5 +1,5 @@
 
-// world.js episode "Akun Masih Login di Perangkat Lain? Cek 3 Tanda" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Rekap Minggu Ini + Polling Topik Besok" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -145,18 +145,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f2e0cc', '#d8b890', 'KAFE\nSORE', '#6a3a1e', '#ffe0c2', '#b87850', 35); // kafe pinggir jalan
-  ruang(A, 60, '#1e3a2e', '#3a5c4a', 'SESI\nAKTIF', '#0e241a', '#7ee2a8', '#2e7a5c', 36); // ruang chat raksasa
-  ruang(A, 120, '#e4e0d8', '#b8b0a0', 'KOTA\nASING', '#4a3a2e', '#ffd8a8', '#8a7a68', 37); // stasiun kereta
-  ruang(A, 180, '#e8ecf2', '#c0c8d4', 'CHAT\nTERBACA', '#1e3a5c', '#a8d8ff', '#5a7a9e', 38); // ruang kantor
-  ruang(A, 240, '#3a3a42', '#6a6a72', 'PASSWORD\nBERUBAH', '#1d1d24', '#ffd23a', '#8a8a92', 39); // ruang brankas gelap
-  ruang(A, 300, '#e2ecf8', '#a8bcd8', 'GANTI\nPASSWORD', '#1e4a7a', '#c8e8ff', '#4a7aae', 40); // ruang ganti password
-  ruang(A, 360, '#e8f2dc', '#b8c8a8', 'AKUN\nAMAN', '#2e5c2e', '#e8ffd8', '#6a9e5c', 41); // teras rumah aman
-  prop(A, 'hp', 'prop0', 'LOGIN DI SINI?', '#e2473f');
-  prop(A, 'pin', 'prop1', 'KOTA ASING', '#e2473f');
-  prop(A, 'mata', 'prop2', 'IKUT MEMBACA', '#ffd23a');
-  prop(A, 'kunci', 'prop3', 'PASSWORD BERUBAH', '#e2473f');
-  prop(A, 'perisai', 'prop4', 'KELUAR SEMUA', '#37b67a');
-  prop(A, 'kunci', 'prop5', 'AKUN AMAN', '#37b67a');
+  ruang(A, 0, '#2e3450', '#6a7088', 'REKAP\nMINGGU INI', '#141830', '#ffd23a', '#4a5070', 42); // studio rekap
+  ruang(A, 60, '#dce8dc', '#b8c8b8', 'RINGKASAN\nBUAT KAMU', '#2e4a2e', '#d8ffd8', '#6a9e6a', 43); // ruang papan tulis
+  ruang(A, 120, '#2a2e4a', '#6a7088', 'HP\nDISADAP', '#141830', '#a8d8ff', '#4a5070', 44); // kamar malam gelap
+  ruang(A, 180, '#3a3a42', '#6a6a72', 'PASSWORD\nSAMA', '#1d1d24', '#ffd23a', '#8a8a92', 45); // ruang brankas
+  ruang(A, 240, '#f2e4c8', '#d8c098', 'SCREENSHOT\nPALSU', '#7a3412', '#ffe8b8', '#c87a3a', 46); // warung kelontong
+  ruang(A, 300, '#f2e8f8', '#c8b8d8', 'POLLING\nBESOK', '#4a2a6a', '#e8d8ff', '#8a6aae', 47); // ruang polling
+  ruang(A, 360, '#f8ecd0', '#d8c098', 'SAMPAI\nBESOK', '#7a4a12', '#ffe8b8', '#c88a4a', 48); // teras pagi cerah
+  prop(A, 'gelembung', 'prop0', 'REKAP!', '#ffffff');
+  prop(A, 'mata', 'prop1', 'DISADAP?', '#e2473f');
+  prop(A, 'kunci', 'prop2', 'PASSWORD SAMA', '#ffd23a');
+  prop(A, 'hp', 'prop3', 'BUKTI PALSU', '#e2473f');
+  prop(A, 'gelembung', 'prop4', 'PILIH TOPIK!', '#ffffff');
+  prop(A, 'perisai', 'prop5', 'FOLLOW YA', '#37b67a');
   return A.selesai();
 }
