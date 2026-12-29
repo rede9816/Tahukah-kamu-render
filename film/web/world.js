@@ -1,5 +1,5 @@
 
-// world.js episode "Fotokopi Dekat Kampus, 500 Lembar Sehari Untung Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Keran Bocor Segelas per Menit, Sebulan Air Terbuang Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#dcefe2', '#b8c8d0', 'FOTOKOPI\nKAMPUS', '#1d1430', '#ffd23a', '#4a7a9e', 105); // fotokopi kampus
-  ruang(A, 60, '#f6ecd8', '#c8a878', 'MESIN\nFOTOKOPI', '#1d1430', '#ffd23a', '#a87850', 106); // mesin fotokopi
-  ruang(A, 120, '#f2d8b8', '#9aa8b8', 'ANTRE\nMAHASISWA', '#1d1430', '#ffd23a', '#5a6a9e', 107); // antre mahasiswa
-  ruang(A, 180, '#123a2a', '#c8b898', 'LIBUR\nKAMPUS', '#1d1430', '#ffd23a', '#8a7a4a', 108); // libur kampus
-  ruang(A, 240, '#f6d9a0', '#a8c898', 'SERVIS\nMESIN', '#1d1430', '#ffd23a', '#5c9e5c', 109); // servis mesin
-  ruang(A, 300, '#dcefe2', '#d8b890', 'JILID\nPRINT', '#1d1430', '#ffd23a', '#b87850', 110); // jilid print
-  ruang(A, 360, '#2a2e4a', '#d8c8b0', 'UNTUNG', '#1d1430', '#ffd23a', '#7a4a9e', 111); // untung
-  prop(A, 'koin', 'prop0', '500 LEMBAR', '#ffd23a');
-  prop(A, 'kotak', 'prop1', '300 RUPIAH', '#37b67a');
-  prop(A, 'amplop', 'prop2', 'MESIN', '#ffd23a');
-  prop(A, 'api', 'prop3', 'SEPI', '#ff7a2a');
-  prop(A, 'gelembung', 'prop4', 'SERVIS', '#ffffff');
-  prop(A, 'brankas', 'prop5', 'UNTUNG', '#c8a04a');
+  ruang(A, 0, '#f6ecd8', '#c8a878', 'KAMAR\nMANDI', '#3a2a12', '#ffd23a', '#8a7a4a', 294); // kamar mandi bocor
+  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'EMBER\nUKUR', '#0e2424', '#a8f0e0', '#37b67a', 295); // ember ukur air
+  ruang(A, 120, '#e8e0c8', '#d8b890', 'METERAN\nAIR', '#3a2a1a', '#ffe8b8', '#b87850', 296); // meteran air rumah
+  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'TOKO\nSEAL', '#14142a', '#c8d8ff', '#5c5c9e', 297); // toko seal keran
+  ruang(A, 240, '#f6d9a0', '#d8b890', 'DAPUR\nKERAN', '#4a2a12', '#fff0c8', '#c86a2a', 298); // dapur keran menetes
+  ruang(A, 300, '#263238', '#b0bec5', 'PIPA\nBAWAH', '#10181c', '#b2ebf2', '#4a7a9e', 299); // pipa bawah lantai
+  ruang(A, 360, '#2e3450', '#d8c8b0', 'TERAS\nPERBAIKAN', '#1d1430', '#ffd23a', '#7a4a9e', 300); // teras perbaikan rumah
+  prop(A, 'tong', 'prop0', 'AIR BOCOR', '#37b6e0');
+  prop(A, 'jam', 'prop1', '1 MENIT', '#e2473f');
+  prop(A, 'koin', 'prop2', 'TAGIHAN NAIK', '#ffd23a');
+  prop(A, 'kunci', 'prop3', 'SEAL BARU', '#37b67a');
+  prop(A, 'gelembung', 'prop4', 'METERAN JALAN!', '#ffffff');
+  prop(A, 'perisai', 'prop5', 'BERES', '#4a7a9e');
   return A.selesai();
 }
