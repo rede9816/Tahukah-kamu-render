@@ -1,5 +1,5 @@
 
-// world.js episode "Titip Jualan di Kantin Dipotong 20%, Harga Jual Harus Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Ban Motor Botak Ditunda 3 Bulan, Hematnya Cuma Segini" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2a2a4a', '#b8b8d0', 'KANTIN\nSEKOLAH', '#14142a', '#c8d8ff', '#5c5c9e', 329); // kantin sekolah pagi
-  ruang(A, 60, '#f6d9a0', '#d8b890', 'ETALASE\nTITIPAN', '#4a2a12', '#fff0c8', '#c86a2a', 330); // etalase titipan
-  ruang(A, 120, '#263238', '#b0bec5', 'MEJA\nHITUNG', '#10181c', '#b2ebf2', '#4a7a9e', 331); // meja hitung potongan
-  ruang(A, 180, '#2e3450', '#d8c8b0', 'RAK\nBUNGKUS', '#1d1430', '#ffd23a', '#7a4a9e', 332); // rak bungkus makanan
-  ruang(A, 240, '#123a2a', '#b8c8d0', 'KASIR\nKANTIN', '#10241c', '#a8e8c8', '#2e7a5c', 333); // kasir kantin ramai
-  ruang(A, 300, '#f2d8b8', '#c8a878', 'KOTAK\nSISA', '#3a2412', '#ffd23a', '#a87850', 334); // kotak sisa jualan
-  ruang(A, 360, '#3a2a4a', '#9aa8b8', 'DAPUR\nPRODUKSI', '#1d1430', '#e8c8ff', '#5a6a9e', 335); // dapur produksi titipan
-  prop(A, 'kotak', 'prop0', 'TITIPAN', '#c86a2a');
-  prop(A, 'koin', 'prop1', 'POTONG 20%', '#ffd23a');
-  prop(A, 'amplop', 'prop2', 'TERIMA 8RB', '#37b67a');
-  prop(A, 'gelembung', 'prop3', 'SISA GIMANA?', '#ffffff');
-  prop(A, 'kalender', 'prop4', 'HARI INI', '#4a7a9e');
-  prop(A, 'perisai', 'prop5', 'HARGA PAS', '#37b67a');
+  ruang(A, 0, '#3a2a4a', '#9aa8b8', 'BENGKEL\nBAN', '#1d1430', '#e8c8ff', '#5a6a9e', 315); // bengkel ban motor
+  ruang(A, 60, '#d8e8f2', '#c8b898', 'JALAN\nBASAH', '#123a5c', '#ffffff', '#4a7a9e', 316); // jalan basah malam
+  ruang(A, 120, '#4a1e1e', '#d8c8b0', 'RAK\nBAN', '#2a0e0e', '#ffb8a8', '#e2473f', 317); // rak ban baru
+  ruang(A, 180, '#f6ecd8', '#c8a878', 'MEJA\nUKUR', '#3a2a12', '#ffd23a', '#8a7a4a', 318); // meja ukur alur
+  ruang(A, 240, '#1e3a3a', '#a8c8b8', 'PARKIRAN\nMOTOR', '#0e2424', '#a8f0e0', '#37b67a', 319); // parkiran motor hujan
+  ruang(A, 300, '#e8e0c8', '#d8b890', 'KOMPRESOR\nANGIN', '#3a2a1a', '#ffe8b8', '#b87850', 320); // kompresor angin ban
+  ruang(A, 360, '#2a2a4a', '#b8b8d0', 'JALAN\nPULANG', '#14142a', '#c8d8ff', '#5c5c9e', 321); // jalan pulang sore
+  prop(A, 'jam', 'prop0', '3 BULAN LAGI', '#e2473f');
+  prop(A, 'koin', 'prop1', 'RP280 RIBU', '#ffd23a');
+  prop(A, 'mata', 'prop2', 'ALUR HABIS', '#e2473f');
+  prop(A, 'kunci', 'prop3', 'BAN BARU', '#37b67a');
+  prop(A, 'gelembung', 'prop4', 'MASIH BISA?', '#ffffff');
+  prop(A, 'perisai', 'prop5', 'AMAN DI JALAN', '#4a7a9e');
   return A.selesai();
 }
