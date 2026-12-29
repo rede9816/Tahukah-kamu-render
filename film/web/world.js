@@ -1,5 +1,5 @@
 
-// world.js episode "Cuci Sepatu Rp35 Ribu, Untung Bersihnya Sisa Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Preorder 50 Nasi Box Tanpa DP, Batal H-1 Rugi Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2e3450', '#d8c8b0', 'STUDIO\nCUCI', '#1d1430', '#ffd23a', '#7a4a9e', 308); // studio cuci sepatu
-  ruang(A, 60, '#123a2a', '#b8c8d0', 'RAK\nSEPATU', '#10241c', '#a8e8c8', '#2e7a5c', 309); // rak sepatu antre
-  ruang(A, 120, '#f2d8b8', '#c8a878', 'MEJA\nSABUN', '#3a2412', '#ffd23a', '#a87850', 310); // meja sabun khusus
-  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'PENGERING\nSEPATU', '#1d1430', '#e8c8ff', '#5a6a9e', 311); // pengering sepatu
-  ruang(A, 240, '#d8e8f2', '#c8b898', 'KASIR\nJASA', '#123a5c', '#ffffff', '#4a7a9e', 312); // kasir jasa cuci
-  ruang(A, 300, '#4a1e1e', '#d8c8b0', 'BANGKU\nTUNGGU', '#2a0e0e', '#ffb8a8', '#e2473f', 313); // bangku tunggu pelanggan
-  ruang(A, 360, '#f6ecd8', '#c8a878', 'ETALASE\nSEPATU', '#3a2a12', '#ffd23a', '#8a7a4a', 314); // etalase sepatu bersih
-  prop(A, 'kotak', 'prop0', 'SEPATU KOTOR', '#7a5a9e');
-  prop(A, 'koin', 'prop1', 'RP35 RIBU', '#ffd23a');
-  prop(A, 'jam', 'prop2', '45 MENIT', '#e2473f');
-  prop(A, 'tong', 'prop3', 'SABUN', '#37b6e0');
-  prop(A, 'gelembung', 'prop4', 'ANTRE NGGAK?', '#ffffff');
-  prop(A, 'perisai', 'prop5', 'BERSIH', '#37b67a');
+  ruang(A, 0, '#2a2a4a', '#b8b8d0', 'DAPUR\nNASI', '#14142a', '#c8d8ff', '#5c5c9e', 301); // dapur nasi box
+  ruang(A, 60, '#f6d9a0', '#d8b890', 'MEJA\nORDER', '#4a2a12', '#fff0c8', '#c86a2a', 302); // meja order masuk
+  ruang(A, 120, '#263238', '#b0bec5', 'PASAR\nBAHAN', '#10181c', '#b2ebf2', '#4a7a9e', 303); // pasar bahan segar
+  ruang(A, 180, '#2e3450', '#d8c8b0', 'KASIR\nDP', '#1d1430', '#ffd23a', '#7a4a9e', 304); // kasir DP masuk
+  ruang(A, 240, '#123a2a', '#b8c8d0', 'CHAT\nPELANGGAN', '#10241c', '#a8e8c8', '#2e7a5c', 305); // chat pelanggan batal
+  ruang(A, 300, '#f2d8b8', '#c8a878', 'RAK\nBOX', '#3a2412', '#ffd23a', '#a87850', 306); // rak box kosong
+  ruang(A, 360, '#3a2a4a', '#9aa8b8', 'DAPUR\nPRODUKSI', '#1d1430', '#e8c8ff', '#5a6a9e', 307); // dapur produksi pagi
+  prop(A, 'kotak', 'prop0', '50 BOX', '#c86a2a');
+  prop(A, 'amplop', 'prop1', 'TANPA DP', '#e2473f');
+  prop(A, 'koin', 'prop2', 'RP1,25 JUTA', '#ffd23a');
+  prop(A, 'kalender', 'prop3', 'BATAL H-1', '#e2473f');
+  prop(A, 'gelembung', 'prop4', 'DP DULU YA', '#ffffff');
+  prop(A, 'perisai', 'prop5', 'ATURAN JELAS', '#37b67a');
   return A.selesai();
 }
