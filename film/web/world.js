@@ -1,5 +1,5 @@
 
-// world.js episode "Aplikasi Nggak Bisa Dihapus? Dia Jadi Admin Perangkat" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Kode OTP Masuk Sendiri? Akunmu Dicoba Dibobol 3 Kali" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2e3450', '#d8c8b0', 'RUANG\nAPLIKASI', '#1d1430', '#ffd23a', '#7a4a9e', 224); // ruang aplikasi bandel
-  ruang(A, 60, '#123a2a', '#b8c8d0', 'MEJA\nPENGATURAN', '#10241c', '#a8e8c8', '#2e7a5c', 225); // meja pengaturan keamanan
-  ruang(A, 120, '#f2d8b8', '#c8a878', 'KANTOR\nADMIN', '#3a2412', '#ffd23a', '#a87850', 226); // kantor admin perangkat
-  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'RUANG\nUNINSTALL', '#1d1430', '#e8c8ff', '#5a6a9e', 227); // ruang uninstall
-  ruang(A, 240, '#d8e8f2', '#c8b898', 'MEJA\nCEK', '#123a5c', '#ffffff', '#4a7a9e', 228); // meja cek nama aplikasi
-  ruang(A, 300, '#4a1e1e', '#d8c8b0', 'KONTER\nSERVIS', '#2a0e0e', '#ffb8a8', '#e2473f', 229); // konter servis HP
-  ruang(A, 360, '#f6ecd8', '#c8a878', 'TERAS\nHP', '#3a2a12', '#ffd23a', '#8a7a4a', 230); // teras HP bersih
-  prop(A, 'hp', 'prop0', 'NGGAK BISA HAPUS', '#e2473f');
-  prop(A, 'kunci', 'prop1', 'ADMIN', '#ffd23a');
-  prop(A, 'kotak', 'prop2', 'APLIKASI ANEH', '#7a5a9e');
-  prop(A, 'gelembung', 'prop3', 'CABUT IZIN!', '#ffffff');
-  prop(A, 'tong', 'prop4', 'UNINSTALL', '#37b67a');
-  prop(A, 'mata', 'prop5', 'NAMA ASING', '#e2473f');
+  ruang(A, 0, '#3a2a4a', '#d8b890', 'SMS\nOTP', '#1d1430', '#ffd23a', '#b87850', 42); // ruang SMS OTP
+  ruang(A, 60, '#d8e8f2', '#d8c8b0', 'BANK\nMINI', '#1d1430', '#ffd23a', '#7a4a9e', 43); // bank mini pagi
+  ruang(A, 120, '#4a1e1e', '#b8c8d0', 'LOGIN\nGAGAL', '#1d1430', '#ffd23a', '#4a7a9e', 44); // ruang login raksasa
+  ruang(A, 180, '#f2d8b8', '#c8a878', 'WARUNG\nKOPI', '#1d1430', '#ffd23a', '#a87850', 45); // warung kopi sore
+  ruang(A, 240, '#dce8dc', '#9aa8b8', 'MEJA\nKERJA', '#1d1430', '#ffd23a', '#5a6a9e', 46); // meja kerja rumah
+  ruang(A, 300, '#3a3a42', '#c8b898', 'BRANKAS', '#1d1430', '#ffd23a', '#8a7a4a', 47); // ruang brankas
+  ruang(A, 360, '#2e3a5c', '#a8c898', 'TERAS\nMALAM', '#1d1430', '#ffd23a', '#5c9e5c', 48); // teras malam
+  prop(A, 'kunci', 'prop0', 'OTP 6 DIGIT', '#ffd23a');
+  prop(A, 'gelembung', 'prop1', 'MINTA KODENYA?', '#ffffff');
+  prop(A, 'mata', 'prop2', 'LAGI NYOBA', '#e2473f');
+  prop(A, 'hp', 'prop3', 'SMS MASUK', '#6a5a9e');
+  prop(A, 'perisai', 'prop4', '2 LANGKAH', '#37b67a');
+  prop(A, 'brankas', 'prop5', 'AKUNMU', '#4a7a9e');
   return A.selesai();
 }
