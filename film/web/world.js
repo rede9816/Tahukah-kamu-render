@@ -1,5 +1,5 @@
 
-// world.js episode "Fotokopi Dekat Kampus, 500 Lembar Sehari Untung Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Galon Rp20 Ribu vs Filter Air, Setahun Hemat Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#dcefe2', '#b8c8d0', 'FOTOKOPI\nKAMPUS', '#1d1430', '#ffd23a', '#4a7a9e', 105); // fotokopi kampus
-  ruang(A, 60, '#f6ecd8', '#c8a878', 'MESIN\nFOTOKOPI', '#1d1430', '#ffd23a', '#a87850', 106); // mesin fotokopi
-  ruang(A, 120, '#f2d8b8', '#9aa8b8', 'ANTRE\nMAHASISWA', '#1d1430', '#ffd23a', '#5a6a9e', 107); // antre mahasiswa
-  ruang(A, 180, '#123a2a', '#c8b898', 'LIBUR\nKAMPUS', '#1d1430', '#ffd23a', '#8a7a4a', 108); // libur kampus
-  ruang(A, 240, '#f6d9a0', '#a8c898', 'SERVIS\nMESIN', '#1d1430', '#ffd23a', '#5c9e5c', 109); // servis mesin
-  ruang(A, 300, '#dcefe2', '#d8b890', 'JILID\nPRINT', '#1d1430', '#ffd23a', '#b87850', 110); // jilid print
-  ruang(A, 360, '#2a2e4a', '#d8c8b0', 'UNTUNG', '#1d1430', '#ffd23a', '#7a4a9e', 111); // untung
-  prop(A, 'koin', 'prop0', '500 LEMBAR', '#ffd23a');
-  prop(A, 'kotak', 'prop1', '300 RUPIAH', '#37b67a');
-  prop(A, 'amplop', 'prop2', 'MESIN', '#ffd23a');
-  prop(A, 'api', 'prop3', 'SEPI', '#ff7a2a');
-  prop(A, 'gelembung', 'prop4', 'SERVIS', '#ffffff');
-  prop(A, 'brankas', 'prop5', 'UNTUNG', '#c8a04a');
+  ruang(A, 0, '#123a2a', '#c8a878', 'GALON\nAIR', '#1d1430', '#ffd23a', '#a87850', 112); // galon air
+  ruang(A, 60, '#f6ecd8', '#9aa8b8', 'DAPUR\nKOS', '#1d1430', '#ffd23a', '#5a6a9e', 113); // dapur kos
+  ruang(A, 120, '#1e4a34', '#c8b898', 'FILTER\nAIR', '#1d1430', '#ffd23a', '#8a7a4a', 114); // filter air
+  ruang(A, 180, '#dcefe2', '#a8c898', 'CARTRIDGE', '#1d1430', '#ffd23a', '#5c9e5c', 115); // cartridge
+  ruang(A, 240, '#f2d8b8', '#d8b890', 'TES\nAIR', '#1d1430', '#ffd23a', '#b87850', 116); // tes air
+  ruang(A, 300, '#3a2a4a', '#d8c8b0', 'HITUNG\nSETAHUN', '#1d1430', '#ffd23a', '#7a4a9e', 117); // hitung setahun
+  ruang(A, 360, '#f6ecd8', '#b8c8d0', 'HEMAT', '#1d1430', '#ffd23a', '#4a7a9e', 118); // hemat
+  prop(A, 'koin', 'prop0', 'GALON 20RB', '#ffd23a');
+  prop(A, 'hp', 'prop1', 'SEJUTA', '#37b67a');
+  prop(A, 'kotak', 'prop2', 'FILTER', '#c86a2a');
+  prop(A, 'amplop', 'prop3', 'CARTRIDGE', '#e2473f');
+  prop(A, 'gelembung', 'prop4', 'TES AIR', '#ffffff');
+  prop(A, 'brankas', 'prop5', 'HEMAT', '#c8a04a');
   return A.selesai();
 }
