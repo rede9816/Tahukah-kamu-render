@@ -1,5 +1,5 @@
 
-// world.js episode "Ganti HP Chat WhatsApp Hilang? Cek Ini Sebelum Reset" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Undangan Kalender Asing Berisi Hadiah? Jangan Diklik" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f6ecd8', '#c8a878', 'TOKO\nHP', '#3a2a12', '#ffd23a', '#8a7a4a', 238); // toko HP baru
-  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'MEJA\nPINDAH', '#0e2424', '#a8f0e0', '#37b67a', 239); // meja pindah data
-  ruang(A, 120, '#e8e0c8', '#d8b890', 'RUANG\nBACKUP', '#3a2a1a', '#ffe8b8', '#b87850', 240); // ruang backup lama
-  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'KONTER\nGANTI', '#14142a', '#c8d8ff', '#5c5c9e', 241); // konter ganti nomor
-  ruang(A, 240, '#f6d9a0', '#d8b890', 'MEJA\nDUA', '#4a2a12', '#fff0c8', '#c86a2a', 242); // meja dua HP
-  ruang(A, 300, '#263238', '#b0bec5', 'RUANG\nCHAT', '#10181c', '#b2ebf2', '#4a7a9e', 243); // ruang chat kosong
-  ruang(A, 360, '#2e3450', '#d8c8b0', 'TERAS\nHP', '#1d1430', '#ffd23a', '#7a4a9e', 244); // teras HP baru
-  prop(A, 'hp', 'prop0', 'CHAT KOSONG', '#e2473f');
-  prop(A, 'kotak', 'prop1', 'HP BARU', '#4a7a9e');
-  prop(A, 'kalender', 'prop2', 'BACKUP LAMA', '#ffd23a');
-  prop(A, 'gelembung', 'prop3', 'CADANGKAN DULU!', '#ffffff');
-  prop(A, 'perisai', 'prop4', 'NOMOR SAMA', '#37b67a');
-  prop(A, 'amplop', 'prop5', 'CHAT BERTAHUN', '#7a5a9e');
+  ruang(A, 0, '#2a2a4a', '#b8b8d0', 'RUANG\nKALENDER', '#14142a', '#c8d8ff', '#5c5c9e', 245); // ruang kalender raksasa
+  ruang(A, 60, '#f6d9a0', '#d8b890', 'MEJA\nUNDANGAN', '#4a2a12', '#fff0c8', '#c86a2a', 246); // meja undangan asing
+  ruang(A, 120, '#263238', '#b0bec5', 'KANTOR\nSPAM', '#10181c', '#b2ebf2', '#4a7a9e', 247); // kantor spam pagi
+  ruang(A, 180, '#2e3450', '#d8c8b0', 'RUANG\nLINK', '#1d1430', '#ffd23a', '#7a4a9e', 248); // ruang link hadiah
+  ruang(A, 240, '#123a2a', '#b8c8d0', 'MEJA\nPENGATURAN', '#10241c', '#a8e8c8', '#2e7a5c', 249); // meja pengaturan kalender
+  ruang(A, 300, '#f2d8b8', '#c8a878', 'POS\nSATPAM', '#3a2412', '#ffd23a', '#a87850', 250); // pos satpam digital
+  ruang(A, 360, '#3a2a4a', '#9aa8b8', 'TERAS\nJADWAL', '#1d1430', '#e8c8ff', '#5a6a9e', 251); // teras jadwal bersih
+  prop(A, 'kalender', 'prop0', 'UNDANGAN ASING', '#e2473f');
+  prop(A, 'amplop', 'prop1', 'MENANG HADIAH?', '#ffd23a');
+  prop(A, 'mata', 'prop2', 'JANGAN KLIK', '#e2473f');
+  prop(A, 'tong', 'prop3', 'HAPUS SPAM', '#37b67a');
+  prop(A, 'gelembung', 'prop4', 'ORANG ASING!', '#ffffff');
+  prop(A, 'perisai', 'prop5', 'KALENDER BERSIH', '#4a7a9e');
   return A.selesai();
 }
