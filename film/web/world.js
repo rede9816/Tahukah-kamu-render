@@ -1,5 +1,5 @@
 
-// world.js episode "HP Lemot Saat Buka Kamera? Bukan RAM, Ini Sebabnya" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Aplikasi Nggak Bisa Dihapus? Dia Jadi Admin Perangkat" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f8e0e8', '#c8b898', 'STUDIO\nFOTO', '#1d1430', '#ffd23a', '#8a7a4a', 77); // studio foto keluarga
-  ruang(A, 60, '#3a3a42', '#a8c898', 'KAMERA', '#1d1430', '#ffd23a', '#5c9e5c', 78); // ruang kamera raksasa
-  ruang(A, 120, '#4a3a5c', '#d8b890', 'PENYIMPANAN\nPENUH', '#1d1430', '#ffd23a', '#b87850', 79); // gudang penyimpanan penuh
-  ruang(A, 180, '#dcf0e8', '#d8c8b0', 'KARTU\nMEMORI', '#1d1430', '#ffd23a', '#7a4a9e', 80); // toko kartu memori
-  ruang(A, 240, '#f8ecd8', '#b8c8d0', 'ULANG\nTAHUN', '#1d1430', '#ffd23a', '#4a7a9e', 81); // ruang ulang tahun anak
-  ruang(A, 300, '#dcecd0', '#c8a878', 'TAMAN\nPAGI', '#1d1430', '#ffd23a', '#a87850', 82); // taman kota pagi
-  ruang(A, 360, '#f6d9a0', '#9aa8b8', 'TERAS\nSORE', '#1d1430', '#ffd23a', '#5a6a9e', 83); // teras sore cerah
-  prop(A, 'hp', 'prop0', 'KAMERA LAMBAT', '#e2473f');
-  prop(A, 'kotak', 'prop1', 'SISA 1 GB', '#7a5a9e');
-  prop(A, 'jam', 'prop2', 'MOMEN LEWAT', '#e2473f');
-  prop(A, 'gelembung', 'prop3', 'BLUR LAGI...', '#ffffff');
-  prop(A, 'perisai', 'prop4', 'SISAKAN RUANG', '#37b67a');
-  prop(A, 'mata', 'prop5', 'FOKUS LAMA', '#ffd23a');
+  ruang(A, 0, '#2e3450', '#d8c8b0', 'RUANG\nAPLIKASI', '#1d1430', '#ffd23a', '#7a4a9e', 224); // ruang aplikasi bandel
+  ruang(A, 60, '#123a2a', '#b8c8d0', 'MEJA\nPENGATURAN', '#10241c', '#a8e8c8', '#2e7a5c', 225); // meja pengaturan keamanan
+  ruang(A, 120, '#f2d8b8', '#c8a878', 'KANTOR\nADMIN', '#3a2412', '#ffd23a', '#a87850', 226); // kantor admin perangkat
+  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'RUANG\nUNINSTALL', '#1d1430', '#e8c8ff', '#5a6a9e', 227); // ruang uninstall
+  ruang(A, 240, '#d8e8f2', '#c8b898', 'MEJA\nCEK', '#123a5c', '#ffffff', '#4a7a9e', 228); // meja cek nama aplikasi
+  ruang(A, 300, '#4a1e1e', '#d8c8b0', 'KONTER\nSERVIS', '#2a0e0e', '#ffb8a8', '#e2473f', 229); // konter servis HP
+  ruang(A, 360, '#f6ecd8', '#c8a878', 'TERAS\nHP', '#3a2a12', '#ffd23a', '#8a7a4a', 230); // teras HP bersih
+  prop(A, 'hp', 'prop0', 'NGGAK BISA HAPUS', '#e2473f');
+  prop(A, 'kunci', 'prop1', 'ADMIN', '#ffd23a');
+  prop(A, 'kotak', 'prop2', 'APLIKASI ANEH', '#7a5a9e');
+  prop(A, 'gelembung', 'prop3', 'CABUT IZIN!', '#ffffff');
+  prop(A, 'tong', 'prop4', 'UNINSTALL', '#37b67a');
+  prop(A, 'mata', 'prop5', 'NAMA ASING', '#e2473f');
   return A.selesai();
 }
