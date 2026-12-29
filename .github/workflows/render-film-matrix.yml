@@ -14,24 +14,33 @@ permissions:
 jobs:
   render-chunk:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 25
     strategy:
       fail-fast: false
       matrix:
-        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8]
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Install ffmpeg, Chrome deps, python deps
+      - name: Install deps ringan
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg libnss3 libdbus-1-3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 fonts-noto-color-emoji fonts-noto
-          python3 -m pip install -q numpy pillow opencv-python-headless || python3 -m pip install -q --break-system-packages numpy pillow opencv-python-headless
+          # subs.py hanya butuh Pillow; numpy/opencv tidak dipakai workflow
+          # ini dan pip-nya pernah macet 1971 detik (run 90 chunk 2).
+          python3 -m pip install -q pillow || python3 -m pip install -q --break-system-packages pillow
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends ffmpeg libnss3 libdbus-1-3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 fonts-noto-color-emoji fonts-noto
+          fi
       - name: Rakit proyek film dan render rentang frame
         run: |
+          # PIN mesin kisalora ke commit baik terakhir. Commit upstream
+          # 416b6aee (29 Des 2026) menambah gerbang flow.py yang membuat
+          # semua chunk gagal 1-3 detik. Jangan lepas pin tanpa uji dulu.
           git clone --depth 1 https://github.com/fxrnands/kisalora-animation.git /tmp/kisalora
+          git -C /tmp/kisalora fetch --depth 1 origin 31058025e978e15cd9c5fcf877bc8aa0b2926669
+          git -C /tmp/kisalora checkout -q 31058025e978e15cd9c5fcf877bc8aa0b2926669
           SKILL=/tmp/kisalora/plugins/animation-2-5d/skills/animation-2-5d
           python3 "$SKILL/scripts/start.py" "$PWD/proyek-film" --judul "Foto Dihapus Belum Tentu Hilang"
           cp film/web/story.js film/web/world.js proyek-film/web/
@@ -40,8 +49,8 @@ jobs:
           cd proyek-film
           python3 tools/subs.py
           node tools/build.mjs
-          START=$(( ${{ matrix.chunk }} * 100 ))
-          END=$(( START + 99 ))
+          START=$(( ${{ matrix.chunk }} * 75 ))
+          END=$(( START + 74 ))
           node tools/render.mjs --jendela 4 --rentang "$START-$END"
           ls frame | wc -l
       - uses: actions/upload-artifact@v4
@@ -49,17 +58,17 @@ jobs:
           name: frames-${{ matrix.chunk }}
           path: proyek-film/frame/*.jpg
           retention-days: 1
+          compression-level: 0
 
   gabung:
     needs: render-chunk
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - name: Install ffmpeg
+      - name: Install ffmpeg bila belum ada
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg
+          command -v ffmpeg >/dev/null || { sudo apt-get update; sudo apt-get install -y --no-install-recommends ffmpeg; }
       - uses: actions/download-artifact@v4
         with:
           pattern: frames-*
