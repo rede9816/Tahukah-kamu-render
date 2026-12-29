@@ -1,5 +1,5 @@
 
-// world.js episode "Printer WiFi Terbuka Bisa Dicetak Orang Asing, Kunci Ini" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Colokan Pintar Buat Jadwal Listrik, Tapi Jangan Beban Berat" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2a2a4a', '#b8b8d0', 'RUANG\nPRINTER', '#14142a', '#c8d8ff', '#5c5c9e', 273); // ruang printer kantor
-  ruang(A, 60, '#f6d9a0', '#d8b890', 'MEJA\nKERTAS', '#4a2a12', '#fff0c8', '#c86a2a', 274); // meja kertas aneh
-  ruang(A, 120, '#263238', '#b0bec5', 'KANTOR\nPAGI', '#10181c', '#b2ebf2', '#4a7a9e', 275); // kantor pagi hari
-  ruang(A, 180, '#2e3450', '#d8c8b0', 'RUANG\nJARINGAN', '#1d1430', '#ffd23a', '#7a4a9e', 276); // ruang jaringan printer
-  ruang(A, 240, '#123a2a', '#b8c8d0', 'MEJA\nANTREAN', '#10241c', '#a8e8c8', '#2e7a5c', 277); // meja antrean dokumen
-  ruang(A, 300, '#f2d8b8', '#c8a878', 'RUANG\nTAMU', '#3a2412', '#ffd23a', '#a87850', 278); // ruang tamu kantor
-  ruang(A, 360, '#3a2a4a', '#9aa8b8', 'TERAS\nCEK', '#1d1430', '#e8c8ff', '#5a6a9e', 279); // teras cek printer
-  prop(A, 'kotak', 'prop0', 'PRINTER', '#9aa8b8');
-  prop(A, 'amplop', 'prop1', 'KERTAS ANEH', '#ffffff');
-  prop(A, 'menara', 'prop2', 'WIFI DIRECT', '#e2473f');
-  prop(A, 'gelembung', 'prop3', 'SIAPA CETAK?', '#ffffff');
-  prop(A, 'kunci', 'prop4', 'PASSWORD', '#37b67a');
-  prop(A, 'perisai', 'prop5', 'JARINGAN AMAN', '#4a7a9e');
+  ruang(A, 0, '#2e3450', '#d8c8b0', 'TERAS\nLAMPU', '#1d1430', '#ffd23a', '#7a4a9e', 280); // teras lampu sore
+  ruang(A, 60, '#123a2a', '#b8c8d0', 'RUANG\nCOLOKAN', '#10241c', '#a8e8c8', '#2e7a5c', 281); // ruang colokan raksasa
+  ruang(A, 120, '#f2d8b8', '#c8a878', 'DAPUR\nPEMANAS', '#3a2412', '#ffd23a', '#a87850', 282); // dapur pemanas air
+  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'MEJA\nJADWAL', '#1d1430', '#e8c8ff', '#5a6a9e', 283); // meja jadwal listrik
+  ruang(A, 240, '#d8e8f2', '#c8b898', 'KAMAR\nKIPAS', '#123a5c', '#ffffff', '#4a7a9e', 284); // kamar kipas malam
+  ruang(A, 300, '#4a1e1e', '#d8c8b0', 'RUANG\nPANEL', '#2a0e0e', '#ffb8a8', '#e2473f', 285); // ruang panel listrik
+  ruang(A, 360, '#f6ecd8', '#c8a878', 'TERAS\nRUMAH', '#3a2a12', '#ffd23a', '#8a7a4a', 286); // teras rumah pintar
+  prop(A, 'jam', 'prop0', 'JAM 18.00', '#ffd23a');
+  prop(A, 'kabel', 'prop1', 'SMART PLUG', '#37b67a');
+  prop(A, 'api', 'prop2', 'BEBAN BERAT', '#e2473f');
+  prop(A, 'gelembung', 'prop3', 'CEK WATT!', '#ffffff');
+  prop(A, 'koin', 'prop4', 'HEMAT LISTRIK', '#ffd23a');
+  prop(A, 'perisai', 'prop5', 'BEBAN LEBIH', '#4a7a9e');
   return A.selesai();
 }
