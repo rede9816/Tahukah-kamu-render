@@ -1,5 +1,5 @@
 
-// world.js episode "Titip Jualan di Kantin Dipotong 20%, Harga Jual Harus Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Deterjen Bubuk vs Cair, Biaya per Cuciannya Beda Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2a2a4a', '#b8b8d0', 'KANTIN\nSEKOLAH', '#14142a', '#c8d8ff', '#5c5c9e', 329); // kantin sekolah pagi
-  ruang(A, 60, '#f6d9a0', '#d8b890', 'ETALASE\nTITIPAN', '#4a2a12', '#fff0c8', '#c86a2a', 330); // etalase titipan
-  ruang(A, 120, '#263238', '#b0bec5', 'MEJA\nHITUNG', '#10181c', '#b2ebf2', '#4a7a9e', 331); // meja hitung potongan
-  ruang(A, 180, '#2e3450', '#d8c8b0', 'RAK\nBUNGKUS', '#1d1430', '#ffd23a', '#7a4a9e', 332); // rak bungkus makanan
-  ruang(A, 240, '#123a2a', '#b8c8d0', 'KASIR\nKANTIN', '#10241c', '#a8e8c8', '#2e7a5c', 333); // kasir kantin ramai
-  ruang(A, 300, '#f2d8b8', '#c8a878', 'KOTAK\nSISA', '#3a2412', '#ffd23a', '#a87850', 334); // kotak sisa jualan
-  ruang(A, 360, '#3a2a4a', '#9aa8b8', 'DAPUR\nPRODUKSI', '#1d1430', '#e8c8ff', '#5a6a9e', 335); // dapur produksi titipan
-  prop(A, 'kotak', 'prop0', 'TITIPAN', '#c86a2a');
-  prop(A, 'koin', 'prop1', 'POTONG 20%', '#ffd23a');
-  prop(A, 'amplop', 'prop2', 'TERIMA 8RB', '#37b67a');
-  prop(A, 'gelembung', 'prop3', 'SISA GIMANA?', '#ffffff');
-  prop(A, 'kalender', 'prop4', 'HARI INI', '#4a7a9e');
-  prop(A, 'perisai', 'prop5', 'HARGA PAS', '#37b67a');
+  ruang(A, 0, '#2e3450', '#d8c8b0', 'RUANG\nCUCI', '#1d1430', '#ffd23a', '#7a4a9e', 364); // ruang cuci rumah
+  ruang(A, 60, '#123a2a', '#b8c8d0', 'RAK\nDETERJEN', '#10241c', '#a8e8c8', '#2e7a5c', 365); // rak deterjen bubuk
+  ruang(A, 120, '#f2d8b8', '#c8a878', 'MESIN\nCUCI', '#3a2412', '#ffd23a', '#a87850', 366); // mesin cuci berputar
+  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'MEJA\nTAKARAN', '#1d1430', '#e8c8ff', '#5a6a9e', 367); // meja takaran sabun
+  ruang(A, 240, '#d8e8f2', '#c8b898', 'JEMURAN\nPAKAIAN', '#123a5c', '#ffffff', '#4a7a9e', 368); // jemuran pakaian bersih
+  ruang(A, 300, '#4a1e1e', '#d8c8b0', 'TOKO\nKEBUTUHAN', '#2a0e0e', '#ffb8a8', '#e2473f', 369); // toko kebutuhan rumah
+  ruang(A, 360, '#f6ecd8', '#c8a878', 'DAPUR\nCUCI', '#3a2a12', '#ffd23a', '#8a7a4a', 370); // dapur cuci sore
+  prop(A, 'tong', 'prop0', 'DETERJEN', '#37b6e0');
+  prop(A, 'koin', 'prop1', 'RP45 RIBU', '#ffd23a');
+  prop(A, 'kotak', 'prop2', '40 CUCIAN', '#7a5a9e');
+  prop(A, 'gelembung', 'prop3', 'KURANG BUSA?', '#ffffff');
+  prop(A, 'jam', 'prop4', 'TAKARAN PAS', '#37b67a');
+  prop(A, 'perisai', 'prop5', 'BERSIH', '#4a7a9e');
   return A.selesai();
 }
