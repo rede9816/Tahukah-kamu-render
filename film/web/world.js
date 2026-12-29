@@ -1,5 +1,5 @@
 
-// world.js episode "Link Pendek Itu Menuju ke Mana? Cek Dulu Sebelum Klik" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Satu Huruf Beda, Situs Bank Jadi Palsu. Cek Domainnya" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2e3450', '#d8c8b0', 'RUANG\nPAKET', '#1d1430', '#ffd23a', '#7a4a9e', 252); // ruang paket tertahan
-  ruang(A, 60, '#123a2a', '#b8c8d0', 'MEJA\nLINK', '#10241c', '#a8e8c8', '#2e7a5c', 253); // meja link raksasa
-  ruang(A, 120, '#f2d8b8', '#c8a878', 'KANTOR\nKURIR', '#3a2412', '#ffd23a', '#a87850', 254); // kantor kurir palsu
-  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'RUANG\nPRATINJAU', '#1d1430', '#e8c8ff', '#5a6a9e', 255); // ruang pratinjau alamat
-  ruang(A, 240, '#d8e8f2', '#c8b898', 'MEJA\nCEK', '#123a5c', '#ffffff', '#4a7a9e', 256); // meja cek pengirim
-  ruang(A, 300, '#4a1e1e', '#d8c8b0', 'GUDANG\nPAKET', '#2a0e0e', '#ffb8a8', '#e2473f', 257); // gudang paket resmi
-  ruang(A, 360, '#f6ecd8', '#c8a878', 'TERAS\nBUANG', '#3a2a12', '#ffd23a', '#8a7a4a', 258); // teras buang spam
-  prop(A, 'amplop', 'prop0', 'LINK PENDEK', '#ffd23a');
-  prop(A, 'mata', 'prop1', 'TUJUAN?', '#e2473f');
-  prop(A, 'kotak', 'prop2', 'PAKET', '#c86a2a');
-  prop(A, 'gelembung', 'prop3', 'JANGAN KLIK DULU!', '#ffffff');
-  prop(A, 'perisai', 'prop4', 'CEK PRATINJAU', '#37b67a');
-  prop(A, 'tong', 'prop5', 'BUANG', '#9aa8b8');
+  ruang(A, 0, '#3a2a4a', '#9aa8b8', 'RUANG\nBANK', '#1d1430', '#e8c8ff', '#5a6a9e', 259); // ruang bank tiruan
+  ruang(A, 60, '#d8e8f2', '#c8b898', 'MEJA\nALAMAT', '#123a5c', '#ffffff', '#4a7a9e', 260); // meja alamat situs
+  ruang(A, 120, '#4a1e1e', '#d8c8b0', 'KANTOR\nPENIPU', '#2a0e0e', '#ffb8a8', '#e2473f', 261); // kantor penipu malam
+  ruang(A, 180, '#f6ecd8', '#c8a878', 'RUANG\nHURUF', '#3a2a12', '#ffd23a', '#8a7a4a', 262); // ruang huruf raksasa
+  ruang(A, 240, '#1e3a3a', '#a8c8b8', 'BANK\nCABANG', '#0e2424', '#a8f0e0', '#37b67a', 263); // bank cabang resmi
+  ruang(A, 300, '#e8e0c8', '#d8b890', 'MEJA\nBOOKMARK', '#3a2a1a', '#ffe8b8', '#b87850', 264); // meja bookmark aman
+  ruang(A, 360, '#2a2a4a', '#b8b8d0', 'TERAS\nGANTI', '#14142a', '#c8d8ff', '#5c5c9e', 265); // teras ganti password
+  prop(A, 'hp', 'prop0', 'SITUS MIRIP', '#e2473f');
+  prop(A, 'mata', 'prop1', 'SATU HURUF', '#ffd23a');
+  prop(A, 'brankas', 'prop2', 'BANK', '#4a7a9e');
+  prop(A, 'gelembung', 'prop3', 'BACA ALAMATNYA!', '#ffffff');
+  prop(A, 'perisai', 'prop4', 'APLIKASI RESMI', '#37b67a');
+  prop(A, 'kunci', 'prop5', 'GANTI PASSWORD', '#e2473f');
   return A.selesai();
 }
