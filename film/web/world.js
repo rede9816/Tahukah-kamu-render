@@ -1,5 +1,5 @@
 
-// world.js episode "Katering Kantor Dibayar 30 Hari, Modal Kerjanya Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Bagasi Pesawat 20 Kg Rp250 Ribu vs Kirim Paket, Mana Hemat?" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2a2a4a', '#b8b8d0', 'DAPUR\nKATERING', '#14142a', '#c8d8ff', '#5c5c9e', 357); // dapur katering kantor
-  ruang(A, 60, '#f6d9a0', '#d8b890', 'MEJA\nINVOICE', '#4a2a12', '#fff0c8', '#c86a2a', 358); // meja invoice masuk
-  ruang(A, 120, '#263238', '#b0bec5', 'PASAR\nBAHAN', '#10181c', '#b2ebf2', '#4a7a9e', 359); // pasar bahan pagi
-  ruang(A, 180, '#2e3450', '#d8c8b0', 'RAK\nBOX', '#1d1430', '#ffd23a', '#7a4a9e', 360); // rak box katering
-  ruang(A, 240, '#123a2a', '#b8c8d0', 'RUANG\nRAPAT', '#10241c', '#a8e8c8', '#2e7a5c', 361); // ruang rapat kantor
-  ruang(A, 300, '#f2d8b8', '#c8a878', 'KALENDER\nPEMBAYARAN', '#3a2412', '#ffd23a', '#a87850', 362); // kalender pembayaran
-  ruang(A, 360, '#3a2a4a', '#9aa8b8', 'KASIR\nDAPUR', '#1d1430', '#e8c8ff', '#5a6a9e', 363); // kasir dapur produksi
-  prop(A, 'kotak', 'prop0', '50 BOX', '#c86a2a');
-  prop(A, 'amplop', 'prop1', 'INVOICE', '#ffffff');
-  prop(A, 'kalender', 'prop2', '30 HARI', '#e2473f');
-  prop(A, 'koin', 'prop3', 'RP24 JUTA', '#ffd23a');
-  prop(A, 'gelembung', 'prop4', 'DP MINGGUAN?', '#ffffff');
-  prop(A, 'brankas', 'prop5', 'KAS AMAN', '#4a7a9e');
+  ruang(A, 0, '#2e3450', '#d8c8b0', 'BANDARA\nPAGI', '#1d1430', '#ffd23a', '#7a4a9e', 420); // bandara pagi hari
+  ruang(A, 60, '#123a2a', '#b8c8d0', 'TIMBANGAN\nBAGASI', '#10241c', '#a8e8c8', '#2e7a5c', 421); // timbangan bagasi
+  ruang(A, 120, '#f2d8b8', '#c8a878', 'GUDANG\nPAKET', '#3a2412', '#ffd23a', '#a87850', 422); // gudang paket kirim
+  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'KOPER\nKABIN', '#1d1430', '#e8c8ff', '#5a6a9e', 423); // koper kabin pesawat
+  ruang(A, 240, '#d8e8f2', '#c8b898', 'LOKET\nTIKET', '#123a5c', '#ffffff', '#4a7a9e', 424); // loket tiket pesawat
+  ruang(A, 300, '#4a1e1e', '#d8c8b0', 'MEJA\nOLEH', '#2a0e0e', '#ffb8a8', '#e2473f', 425); // meja oleh oleh
+  ruang(A, 360, '#f6ecd8', '#c8a878', 'RUANG\nTUNGGU', '#3a2a12', '#ffd23a', '#8a7a4a', 426); // ruang tunggu bandara
+  prop(A, 'kotak', 'prop0', 'KOPER 20KG', '#4a7a9e');
+  prop(A, 'koin', 'prop1', 'RP250 RIBU', '#ffd23a');
+  prop(A, 'amplop', 'prop2', 'PAKET KIRIM', '#c86a2a');
+  prop(A, 'kalender', 'prop3', '3 HARI', '#37b67a');
+  prop(A, 'gelembung', 'prop4', 'KELEBIHAN BERAT!', '#ffffff');
+  prop(A, 'perisai', 'prop5', 'KABIN AMAN', '#37b67a');
   return A.selesai();
 }
