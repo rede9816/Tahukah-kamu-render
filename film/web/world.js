@@ -1,5 +1,5 @@
 
-// world.js episode "Sewa Lapak Rp1 Juta vs Gerobak Keliling, Mana Untung?" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Cuci Sepatu Rp35 Ribu, Untung Bersihnya Sisa Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#dcefe2', '#d8b890', 'LAPAK\nPASAR', '#1d1430', '#ffd23a', '#b87850', 91); // lapak pasar
-  ruang(A, 60, '#1e4a34', '#d8c8b0', 'GEROBAK\nKELILING', '#1d1430', '#ffd23a', '#7a4a9e', 92); // gerobak keliling
-  ruang(A, 120, '#3a2a4a', '#b8c8d0', 'TITIK\nRAMAI', '#1d1430', '#ffd23a', '#4a7a9e', 93); // titik ramai
-  ruang(A, 180, '#f6ecd8', '#c8a878', 'SEWA\nBULANAN', '#1d1430', '#ffd23a', '#a87850', 94); // sewa bulanan
-  ruang(A, 240, '#3a2e1e', '#9aa8b8', 'HITUNG\nPEMBELI', '#1d1430', '#ffd23a', '#5a6a9e', 95); // hitung pembeli
-  ruang(A, 300, '#dcefe2', '#c8b898', 'BENSIN', '#1d1430', '#ffd23a', '#8a7a4a', 96); // bensin
-  ruang(A, 360, '#f6d9a0', '#a8c898', 'UNTUNG', '#1d1430', '#ffd23a', '#5c9e5c', 97); // untung
-  prop(A, 'koin', 'prop0', 'SEWA 1 JT', '#ffd23a');
-  prop(A, 'amplop', 'prop1', 'GEROBAK', '#37b67a');
-  prop(A, 'brankas', 'prop2', 'PEMBELI', '#c8a04a');
-  prop(A, 'kotak', 'prop3', 'SEWA', '#e2473f');
-  prop(A, 'kalender', 'prop4', 'BENSIN', '#ffd23a');
-  prop(A, 'gelembung', 'prop5', 'UNTUNG', '#ffffff');
+  ruang(A, 0, '#2e3450', '#d8c8b0', 'STUDIO\nCUCI', '#1d1430', '#ffd23a', '#7a4a9e', 308); // studio cuci sepatu
+  ruang(A, 60, '#123a2a', '#b8c8d0', 'RAK\nSEPATU', '#10241c', '#a8e8c8', '#2e7a5c', 309); // rak sepatu antre
+  ruang(A, 120, '#f2d8b8', '#c8a878', 'MEJA\nSABUN', '#3a2412', '#ffd23a', '#a87850', 310); // meja sabun khusus
+  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'PENGERING\nSEPATU', '#1d1430', '#e8c8ff', '#5a6a9e', 311); // pengering sepatu
+  ruang(A, 240, '#d8e8f2', '#c8b898', 'KASIR\nJASA', '#123a5c', '#ffffff', '#4a7a9e', 312); // kasir jasa cuci
+  ruang(A, 300, '#4a1e1e', '#d8c8b0', 'BANGKU\nTUNGGU', '#2a0e0e', '#ffb8a8', '#e2473f', 313); // bangku tunggu pelanggan
+  ruang(A, 360, '#f6ecd8', '#c8a878', 'ETALASE\nSEPATU', '#3a2a12', '#ffd23a', '#8a7a4a', 314); // etalase sepatu bersih
+  prop(A, 'kotak', 'prop0', 'SEPATU KOTOR', '#7a5a9e');
+  prop(A, 'koin', 'prop1', 'RP35 RIBU', '#ffd23a');
+  prop(A, 'jam', 'prop2', '45 MENIT', '#e2473f');
+  prop(A, 'tong', 'prop3', 'SABUN', '#37b6e0');
+  prop(A, 'gelembung', 'prop4', 'ANTRE NGGAK?', '#ffffff');
+  prop(A, 'perisai', 'prop5', 'BERSIH', '#37b67a');
   return A.selesai();
 }
