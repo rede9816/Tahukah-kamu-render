@@ -1,5 +1,5 @@
 
-// world.js episode "Kode OTP Masuk Sendiri? Akunmu Dicoba Dibobol 3 Kali" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "WhatsApp Disadap? Cek 1 Menu Perangkat Tertaut Ini" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#3a2a4a', '#d8b890', 'SMS\nOTP', '#1d1430', '#ffd23a', '#b87850', 42); // ruang SMS OTP
-  ruang(A, 60, '#d8e8f2', '#d8c8b0', 'BANK\nMINI', '#1d1430', '#ffd23a', '#7a4a9e', 43); // bank mini pagi
-  ruang(A, 120, '#4a1e1e', '#b8c8d0', 'LOGIN\nGAGAL', '#1d1430', '#ffd23a', '#4a7a9e', 44); // ruang login raksasa
-  ruang(A, 180, '#f2d8b8', '#c8a878', 'WARUNG\nKOPI', '#1d1430', '#ffd23a', '#a87850', 45); // warung kopi sore
-  ruang(A, 240, '#dce8dc', '#9aa8b8', 'MEJA\nKERJA', '#1d1430', '#ffd23a', '#5a6a9e', 46); // meja kerja rumah
-  ruang(A, 300, '#3a3a42', '#c8b898', 'BRANKAS', '#1d1430', '#ffd23a', '#8a7a4a', 47); // ruang brankas
-  ruang(A, 360, '#2e3a5c', '#a8c898', 'TERAS\nMALAM', '#1d1430', '#ffd23a', '#5c9e5c', 48); // teras malam
-  prop(A, 'kunci', 'prop0', 'OTP 6 DIGIT', '#ffd23a');
-  prop(A, 'gelembung', 'prop1', 'MINTA KODENYA?', '#ffffff');
-  prop(A, 'mata', 'prop2', 'LAGI NYOBA', '#e2473f');
-  prop(A, 'hp', 'prop3', 'SMS MASUK', '#6a5a9e');
-  prop(A, 'perisai', 'prop4', '2 LANGKAH', '#37b67a');
-  prop(A, 'brankas', 'prop5', 'AKUNMU', '#4a7a9e');
+  ruang(A, 0, '#1e3a2e', '#c8a878', 'CHAT\nMASUK', '#1d1430', '#ffd23a', '#a87850', 14); // ruang chat hijau
+  ruang(A, 60, '#f2e0cc', '#9aa8b8', 'KAFE\nSORE', '#1d1430', '#ffd23a', '#5a6a9e', 15); // kafe pinggir jalan
+  ruang(A, 120, '#2a2e4a', '#c8b898', 'LAPTOP\nSIAPA?', '#1d1430', '#ffd23a', '#8a7a4a', 16); // ruang laptop asing
+  ruang(A, 180, '#f2e0d0', '#a8c898', 'MEJA\nMAKAN', '#1d1430', '#ffd23a', '#5c9e5c', 17); // meja makan keluarga
+  ruang(A, 240, '#dce8dc', '#d8b890', 'SCAN\nQR', '#1d1430', '#ffd23a', '#b87850', 18); // ruang QR raksasa
+  ruang(A, 300, '#4a3a2e', '#d8c8b0', 'KOS\nMALAM', '#1d1430', '#ffd23a', '#7a4a9e', 19); // kamar kos malam
+  ruang(A, 360, '#f6ecd8', '#b8c8d0', 'TERAS\nPAGI', '#1d1430', '#ffd23a', '#4a7a9e', 20); // teras rumah pagi
+  prop(A, 'hp', 'prop0', 'WA KAMU', '#37b67a');
+  prop(A, 'mata', 'prop1', 'KEBACA DIA', '#e2473f');
+  prop(A, 'kotak', 'prop2', 'PERANGKAT ASING', '#7a5a9e');
+  prop(A, 'kunci', 'prop3', '2 LANGKAH', '#ffd23a');
+  prop(A, 'gelembung', 'prop4', 'JAM 2 PAGI?', '#ffffff');
+  prop(A, 'perisai', 'prop5', 'KELUARKAN', '#37b67a');
   return A.selesai();
 }
