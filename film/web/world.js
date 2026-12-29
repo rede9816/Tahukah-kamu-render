@@ -1,5 +1,5 @@
 
-// world.js episode "Keran Bocor Segelas per Menit, Sebulan Air Terbuang Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Ayam Utuh Rp42 Ribu Belum Tentu Hemat, Cek Bagian yang Dipakai" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f6ecd8', '#c8a878', 'KAMAR\nMANDI', '#3a2a12', '#ffd23a', '#8a7a4a', 294); // kamar mandi bocor
-  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'EMBER\nUKUR', '#0e2424', '#a8f0e0', '#37b67a', 295); // ember ukur air
-  ruang(A, 120, '#e8e0c8', '#d8b890', 'METERAN\nAIR', '#3a2a1a', '#ffe8b8', '#b87850', 296); // meteran air rumah
-  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'TOKO\nSEAL', '#14142a', '#c8d8ff', '#5c5c9e', 297); // toko seal keran
-  ruang(A, 240, '#f6d9a0', '#d8b890', 'DAPUR\nKERAN', '#4a2a12', '#fff0c8', '#c86a2a', 298); // dapur keran menetes
-  ruang(A, 300, '#263238', '#b0bec5', 'PIPA\nBAWAH', '#10181c', '#b2ebf2', '#4a7a9e', 299); // pipa bawah lantai
-  ruang(A, 360, '#2e3450', '#d8c8b0', 'TERAS\nPERBAIKAN', '#1d1430', '#ffd23a', '#7a4a9e', 300); // teras perbaikan rumah
-  prop(A, 'tong', 'prop0', 'AIR BOCOR', '#37b6e0');
-  prop(A, 'jam', 'prop1', '1 MENIT', '#e2473f');
-  prop(A, 'koin', 'prop2', 'TAGIHAN NAIK', '#ffd23a');
-  prop(A, 'kunci', 'prop3', 'SEAL BARU', '#37b67a');
-  prop(A, 'gelembung', 'prop4', 'METERAN JALAN!', '#ffffff');
-  prop(A, 'perisai', 'prop5', 'BERES', '#4a7a9e');
+  ruang(A, 0, '#3a2a4a', '#9aa8b8', 'LAPAK\nAYAM', '#1d1430', '#e8c8ff', '#5a6a9e', 287); // lapak ayam pagi
+  ruang(A, 60, '#d8e8f2', '#c8b898', 'DAPUR\nDADA', '#123a5c', '#ffffff', '#4a7a9e', 288); // dapur dada ayam
+  ruang(A, 120, '#4a1e1e', '#d8c8b0', 'FREEZER\nRUMAH', '#2a0e0e', '#ffb8a8', '#e2473f', 289); // freezer rumah penuh
+  ruang(A, 180, '#f6ecd8', '#c8a878', 'PANCI\nKALDU', '#3a2a12', '#ffd23a', '#8a7a4a', 290); // panci kaldu ayam
+  ruang(A, 240, '#1e3a3a', '#a8c8b8', 'MEJA\nNASI', '#0e2424', '#a8f0e0', '#37b67a', 291); // meja nasi goreng
+  ruang(A, 300, '#e8e0c8', '#d8b890', 'KERAN\nAIR', '#3a2a1a', '#ffe8b8', '#b87850', 292); // keran air bocor
+  ruang(A, 360, '#2a2a4a', '#b8b8d0', 'MEJA\nMAKAN', '#14142a', '#c8d8ff', '#5c5c9e', 293); // meja makan keluarga
+  prop(A, 'kotak', 'prop0', 'AYAM UTUH', '#c86a2a');
+  prop(A, 'koin', 'prop1', 'RP42 RIBU', '#ffd23a');
+  prop(A, 'gelembung', 'prop2', 'CUMA DADA?', '#ffffff');
+  prop(A, 'api', 'prop3', 'KALDU', '#ff7a2a');
+  prop(A, 'amplop', 'prop4', 'CEKER', '#37b67a');
+  prop(A, 'perisai', 'prop5', 'SEMUA KEPAKAI', '#4a7a9e');
   return A.selesai();
 }
