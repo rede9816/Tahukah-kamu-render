@@ -1,5 +1,5 @@
 
-// world.js episode "CCTV Rumah Masih Password Bawaan? Orang Asing Bisa Nonton" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Colokan Pintar Buat Jadwal Listrik, Tapi Jangan Beban Berat" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f6ecd8', '#c8a878', 'RUANG\nPANTAU', '#3a2a12', '#ffd23a', '#8a7a4a', 266); // ruang pantau CCTV
-  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'HALAMAN\nRUMAH', '#0e2424', '#a8f0e0', '#37b67a', 267); // halaman rumah malam
-  ruang(A, 120, '#e8e0c8', '#d8b890', 'MEJA\nPASSWORD', '#3a2a1a', '#ffe8b8', '#b87850', 268); // meja password bawaan
-  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'RUANG\nSERVER', '#14142a', '#c8d8ff', '#5c5c9e', 269); // ruang server kamera
-  ruang(A, 240, '#f6d9a0', '#d8b890', 'TERAS\nRUMAH', '#4a2a12', '#fff0c8', '#c86a2a', 270); // teras rumah sore
-  ruang(A, 300, '#263238', '#b0bec5', 'MEJA\nUPDATE', '#10181c', '#b2ebf2', '#4a7a9e', 271); // meja update firmware
-  ruang(A, 360, '#2e3450', '#d8c8b0', 'POS\nKEAMANAN', '#1d1430', '#ffd23a', '#7a4a9e', 272); // pos keamanan rumah
-  prop(A, 'mata', 'prop0', 'CCTV', '#e2473f');
-  prop(A, 'kunci', 'prop1', 'PASSWORD BAWAAN', '#ffd23a');
-  prop(A, 'hp', 'prop2', 'DITONTON JAUH', '#4a7a9e');
-  prop(A, 'gelembung', 'prop3', 'GANTI PASSWORD!', '#ffffff');
-  prop(A, 'perisai', 'prop4', 'UPDATE FIRMWARE', '#37b67a');
-  prop(A, 'menara', 'prop5', 'AKSES JARAK JAUH', '#7a5a9e');
+  ruang(A, 0, '#2e3450', '#d8c8b0', 'TERAS\nLAMPU', '#1d1430', '#ffd23a', '#7a4a9e', 280); // teras lampu sore
+  ruang(A, 60, '#123a2a', '#b8c8d0', 'RUANG\nCOLOKAN', '#10241c', '#a8e8c8', '#2e7a5c', 281); // ruang colokan raksasa
+  ruang(A, 120, '#f2d8b8', '#c8a878', 'DAPUR\nPEMANAS', '#3a2412', '#ffd23a', '#a87850', 282); // dapur pemanas air
+  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'MEJA\nJADWAL', '#1d1430', '#e8c8ff', '#5a6a9e', 283); // meja jadwal listrik
+  ruang(A, 240, '#d8e8f2', '#c8b898', 'KAMAR\nKIPAS', '#123a5c', '#ffffff', '#4a7a9e', 284); // kamar kipas malam
+  ruang(A, 300, '#4a1e1e', '#d8c8b0', 'RUANG\nPANEL', '#2a0e0e', '#ffb8a8', '#e2473f', 285); // ruang panel listrik
+  ruang(A, 360, '#f6ecd8', '#c8a878', 'TERAS\nRUMAH', '#3a2a12', '#ffd23a', '#8a7a4a', 286); // teras rumah pintar
+  prop(A, 'jam', 'prop0', 'JAM 18.00', '#ffd23a');
+  prop(A, 'kabel', 'prop1', 'SMART PLUG', '#37b67a');
+  prop(A, 'api', 'prop2', 'BEBAN BERAT', '#e2473f');
+  prop(A, 'gelembung', 'prop3', 'CEK WATT!', '#ffffff');
+  prop(A, 'koin', 'prop4', 'HEMAT LISTRIK', '#ffd23a');
+  prop(A, 'perisai', 'prop5', 'BEBAN LEBIH', '#4a7a9e');
   return A.selesai();
 }
