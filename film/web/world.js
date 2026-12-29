@@ -1,5 +1,5 @@
 
-// world.js episode "Ayam Utuh Rp42 Ribu Belum Tentu Hemat, Cek Bagian yang Dipakai" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Sewa Lapak Rp1 Juta vs Gerobak Keliling, Mana Untung?" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#3a2a4a', '#9aa8b8', 'LAPAK\nAYAM', '#1d1430', '#e8c8ff', '#5a6a9e', 287); // lapak ayam pagi
-  ruang(A, 60, '#d8e8f2', '#c8b898', 'DAPUR\nDADA', '#123a5c', '#ffffff', '#4a7a9e', 288); // dapur dada ayam
-  ruang(A, 120, '#4a1e1e', '#d8c8b0', 'FREEZER\nRUMAH', '#2a0e0e', '#ffb8a8', '#e2473f', 289); // freezer rumah penuh
-  ruang(A, 180, '#f6ecd8', '#c8a878', 'PANCI\nKALDU', '#3a2a12', '#ffd23a', '#8a7a4a', 290); // panci kaldu ayam
-  ruang(A, 240, '#1e3a3a', '#a8c8b8', 'MEJA\nNASI', '#0e2424', '#a8f0e0', '#37b67a', 291); // meja nasi goreng
-  ruang(A, 300, '#e8e0c8', '#d8b890', 'KERAN\nAIR', '#3a2a1a', '#ffe8b8', '#b87850', 292); // keran air bocor
-  ruang(A, 360, '#2a2a4a', '#b8b8d0', 'MEJA\nMAKAN', '#14142a', '#c8d8ff', '#5c5c9e', 293); // meja makan keluarga
-  prop(A, 'kotak', 'prop0', 'AYAM UTUH', '#c86a2a');
-  prop(A, 'koin', 'prop1', 'RP42 RIBU', '#ffd23a');
-  prop(A, 'gelembung', 'prop2', 'CUMA DADA?', '#ffffff');
-  prop(A, 'api', 'prop3', 'KALDU', '#ff7a2a');
-  prop(A, 'amplop', 'prop4', 'CEKER', '#37b67a');
-  prop(A, 'perisai', 'prop5', 'SEMUA KEPAKAI', '#4a7a9e');
+  ruang(A, 0, '#dcefe2', '#d8b890', 'LAPAK\nPASAR', '#1d1430', '#ffd23a', '#b87850', 91); // lapak pasar
+  ruang(A, 60, '#1e4a34', '#d8c8b0', 'GEROBAK\nKELILING', '#1d1430', '#ffd23a', '#7a4a9e', 92); // gerobak keliling
+  ruang(A, 120, '#3a2a4a', '#b8c8d0', 'TITIK\nRAMAI', '#1d1430', '#ffd23a', '#4a7a9e', 93); // titik ramai
+  ruang(A, 180, '#f6ecd8', '#c8a878', 'SEWA\nBULANAN', '#1d1430', '#ffd23a', '#a87850', 94); // sewa bulanan
+  ruang(A, 240, '#3a2e1e', '#9aa8b8', 'HITUNG\nPEMBELI', '#1d1430', '#ffd23a', '#5a6a9e', 95); // hitung pembeli
+  ruang(A, 300, '#dcefe2', '#c8b898', 'BENSIN', '#1d1430', '#ffd23a', '#8a7a4a', 96); // bensin
+  ruang(A, 360, '#f6d9a0', '#a8c898', 'UNTUNG', '#1d1430', '#ffd23a', '#5c9e5c', 97); // untung
+  prop(A, 'koin', 'prop0', 'SEWA 1 JT', '#ffd23a');
+  prop(A, 'amplop', 'prop1', 'GEROBAK', '#37b67a');
+  prop(A, 'brankas', 'prop2', 'PEMBELI', '#c8a04a');
+  prop(A, 'kotak', 'prop3', 'SEWA', '#e2473f');
+  prop(A, 'kalender', 'prop4', 'BENSIN', '#ffd23a');
+  prop(A, 'gelembung', 'prop5', 'UNTUNG', '#ffffff');
   return A.selesai();
 }
