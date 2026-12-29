@@ -1,5 +1,5 @@
 
-// world.js episode "Aplikasi Nggak Bisa Dihapus? Dia Jadi Admin Perangkat" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Ganti HP Chat WhatsApp Hilang? Cek Ini Sebelum Reset" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2e3450', '#d8c8b0', 'RUANG\nAPLIKASI', '#1d1430', '#ffd23a', '#7a4a9e', 224); // ruang aplikasi bandel
-  ruang(A, 60, '#123a2a', '#b8c8d0', 'MEJA\nPENGATURAN', '#10241c', '#a8e8c8', '#2e7a5c', 225); // meja pengaturan keamanan
-  ruang(A, 120, '#f2d8b8', '#c8a878', 'KANTOR\nADMIN', '#3a2412', '#ffd23a', '#a87850', 226); // kantor admin perangkat
-  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'RUANG\nUNINSTALL', '#1d1430', '#e8c8ff', '#5a6a9e', 227); // ruang uninstall
-  ruang(A, 240, '#d8e8f2', '#c8b898', 'MEJA\nCEK', '#123a5c', '#ffffff', '#4a7a9e', 228); // meja cek nama aplikasi
-  ruang(A, 300, '#4a1e1e', '#d8c8b0', 'KONTER\nSERVIS', '#2a0e0e', '#ffb8a8', '#e2473f', 229); // konter servis HP
-  ruang(A, 360, '#f6ecd8', '#c8a878', 'TERAS\nHP', '#3a2a12', '#ffd23a', '#8a7a4a', 230); // teras HP bersih
-  prop(A, 'hp', 'prop0', 'NGGAK BISA HAPUS', '#e2473f');
-  prop(A, 'kunci', 'prop1', 'ADMIN', '#ffd23a');
-  prop(A, 'kotak', 'prop2', 'APLIKASI ANEH', '#7a5a9e');
-  prop(A, 'gelembung', 'prop3', 'CABUT IZIN!', '#ffffff');
-  prop(A, 'tong', 'prop4', 'UNINSTALL', '#37b67a');
-  prop(A, 'mata', 'prop5', 'NAMA ASING', '#e2473f');
+  ruang(A, 0, '#f6ecd8', '#c8a878', 'TOKO\nHP', '#3a2a12', '#ffd23a', '#8a7a4a', 238); // toko HP baru
+  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'MEJA\nPINDAH', '#0e2424', '#a8f0e0', '#37b67a', 239); // meja pindah data
+  ruang(A, 120, '#e8e0c8', '#d8b890', 'RUANG\nBACKUP', '#3a2a1a', '#ffe8b8', '#b87850', 240); // ruang backup lama
+  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'KONTER\nGANTI', '#14142a', '#c8d8ff', '#5c5c9e', 241); // konter ganti nomor
+  ruang(A, 240, '#f6d9a0', '#d8b890', 'MEJA\nDUA', '#4a2a12', '#fff0c8', '#c86a2a', 242); // meja dua HP
+  ruang(A, 300, '#263238', '#b0bec5', 'RUANG\nCHAT', '#10181c', '#b2ebf2', '#4a7a9e', 243); // ruang chat kosong
+  ruang(A, 360, '#2e3450', '#d8c8b0', 'TERAS\nHP', '#1d1430', '#ffd23a', '#7a4a9e', 244); // teras HP baru
+  prop(A, 'hp', 'prop0', 'CHAT KOSONG', '#e2473f');
+  prop(A, 'kotak', 'prop1', 'HP BARU', '#4a7a9e');
+  prop(A, 'kalender', 'prop2', 'BACKUP LAMA', '#ffd23a');
+  prop(A, 'gelembung', 'prop3', 'CADANGKAN DULU!', '#ffffff');
+  prop(A, 'perisai', 'prop4', 'NOMOR SAMA', '#37b67a');
+  prop(A, 'amplop', 'prop5', 'CHAT BERTAHUN', '#7a5a9e');
   return A.selesai();
 }
