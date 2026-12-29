@@ -1,5 +1,5 @@
 
-// world.js episode "Keran Bocor Segelas per Menit, Sebulan Air Terbuang Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Gas 3 Kg vs 12 Kg, Biaya Masak per Harinya Beda Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f6ecd8', '#c8a878', 'KAMAR\nMANDI', '#3a2a12', '#ffd23a', '#8a7a4a', 294); // kamar mandi bocor
-  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'EMBER\nUKUR', '#0e2424', '#a8f0e0', '#37b67a', 295); // ember ukur air
-  ruang(A, 120, '#e8e0c8', '#d8b890', 'METERAN\nAIR', '#3a2a1a', '#ffe8b8', '#b87850', 296); // meteran air rumah
-  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'TOKO\nSEAL', '#14142a', '#c8d8ff', '#5c5c9e', 297); // toko seal keran
-  ruang(A, 240, '#f6d9a0', '#d8b890', 'DAPUR\nKERAN', '#4a2a12', '#fff0c8', '#c86a2a', 298); // dapur keran menetes
-  ruang(A, 300, '#263238', '#b0bec5', 'PIPA\nBAWAH', '#10181c', '#b2ebf2', '#4a7a9e', 299); // pipa bawah lantai
-  ruang(A, 360, '#2e3450', '#d8c8b0', 'TERAS\nPERBAIKAN', '#1d1430', '#ffd23a', '#7a4a9e', 300); // teras perbaikan rumah
-  prop(A, 'tong', 'prop0', 'AIR BOCOR', '#37b6e0');
-  prop(A, 'jam', 'prop1', '1 MENIT', '#e2473f');
-  prop(A, 'koin', 'prop2', 'TAGIHAN NAIK', '#ffd23a');
-  prop(A, 'kunci', 'prop3', 'SEAL BARU', '#37b67a');
-  prop(A, 'gelembung', 'prop4', 'METERAN JALAN!', '#ffffff');
-  prop(A, 'perisai', 'prop5', 'BERES', '#4a7a9e');
+  ruang(A, 0, '#f6ecd8', '#c8a878', 'DAPUR\nTABUNG', '#3a2a12', '#ffd23a', '#8a7a4a', 322); // dapur tabung gas
+  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'AGEN\nGAS', '#0e2424', '#a8f0e0', '#37b67a', 323); // agen gas pagi
+  ruang(A, 120, '#e8e0c8', '#d8b890', 'KOMPOR\nMENYALA', '#3a2a1a', '#ffe8b8', '#b87850', 324); // kompor menyala biru
+  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'KALENDER\nDAPUR', '#14142a', '#c8d8ff', '#5c5c9e', 325); // kalender dapur rumah
+  ruang(A, 240, '#f6d9a0', '#d8b890', 'WARUNG\nTUKAR', '#4a2a12', '#fff0c8', '#c86a2a', 326); // warung tukar tabung
+  ruang(A, 300, '#263238', '#b0bec5', 'MEJA\nCATAT', '#10181c', '#b2ebf2', '#4a7a9e', 327); // meja catat belanja
+  ruang(A, 360, '#2e3450', '#d8c8b0', 'DAPUR\nMASAK', '#1d1430', '#ffd23a', '#7a4a9e', 328); // dapur masak sore
+  prop(A, 'api', 'prop0', 'API KOMPOR', '#ff7a2a');
+  prop(A, 'koin', 'prop1', 'RP20 RIBU', '#ffd23a');
+  prop(A, 'kalender', 'prop2', '10 HARI', '#4a7a9e');
+  prop(A, 'gelembung', 'prop3', 'HABIS LAGI?', '#ffffff');
+  prop(A, 'kotak', 'prop4', 'TABUNG 12 KG', '#37b67a');
+  prop(A, 'perisai', 'prop5', 'SESUAI ATURAN', '#37b67a');
   return A.selesai();
 }
