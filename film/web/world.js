@@ -1,5 +1,5 @@
 
-// world.js episode "Layar Login Bank Palsu di Atas Aplikasi Asli? Ini Overlay" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Pajak Motor Telat Setahun, Dendanya Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#3a2a4a', '#9aa8b8', 'RUANG\nBANK', '#1d1430', '#e8c8ff', '#5a6a9e', 203); // ruang bank mini
-  ruang(A, 60, '#d8e8f2', '#c8b898', 'MEJA\nHP', '#123a5c', '#ffffff', '#4a7a9e', 204); // meja HP melayang
-  ruang(A, 120, '#4a1e1e', '#d8c8b0', 'KANTOR\nAPLIKASI', '#2a0e0e', '#ffb8a8', '#e2473f', 205); // kantor aplikasi palsu
-  ruang(A, 180, '#f6ecd8', '#c8a878', 'RUANG\nIZIN', '#3a2a12', '#ffd23a', '#8a7a4a', 206); // ruang izin aplikasi
-  ruang(A, 240, '#1e3a3a', '#a8c8b8', 'MEJA\nSENTER', '#0e2424', '#a8f0e0', '#37b67a', 207); // meja senter aplikasi
-  ruang(A, 300, '#e8e0c8', '#d8b890', 'BANK\nCABANG', '#3a2a1a', '#ffe8b8', '#b87850', 208); // bank cabang pagi
-  ruang(A, 360, '#2a2a4a', '#b8b8d0', 'TERAS\nCEK', '#14142a', '#c8d8ff', '#5c5c9e', 209); // teras cek izin
-  prop(A, 'hp', 'prop0', 'LOGIN BANK?', '#e2473f');
-  prop(A, 'mata', 'prop1', 'TAMPILAN BEDA', '#ffd23a');
-  prop(A, 'kotak', 'prop2', 'JENDELA MELAYANG', '#7a5a9e');
-  prop(A, 'brankas', 'prop3', 'REKENING', '#4a7a9e');
-  prop(A, 'perisai', 'prop4', 'CABUT IZIN', '#37b67a');
-  prop(A, 'kunci', 'prop5', 'PIN KAMU', '#ffd23a');
+  ruang(A, 0, '#123a2a', '#a8c898', 'PAJAK\nMOTOR', '#1d1430', '#ffd23a', '#5c9e5c', 84); // pajak motor
+  ruang(A, 60, '#f6ecd8', '#d8b890', 'SAMSAT', '#1d1430', '#ffd23a', '#b87850', 85); // samsat
+  ruang(A, 120, '#dcefe2', '#d8c8b0', 'JALAN\nRAYA', '#1d1430', '#ffd23a', '#7a4a9e', 86); // jalan raya
+  ruang(A, 180, '#3a2e1e', '#b8c8d0', 'TAGIHAN', '#1d1430', '#ffd23a', '#4a7a9e', 87); // tagihan
+  ruang(A, 240, '#1e4a34', '#c8a878', 'PENGINGAT\nHP', '#1d1430', '#ffd23a', '#a87850', 88); // pengingat hp
+  ruang(A, 300, '#e8ecf2', '#9aa8b8', 'SISIHKAN', '#1d1430', '#ffd23a', '#5a6a9e', 89); // sisihkan
+  ruang(A, 360, '#f6d9a0', '#c8b898', 'AMAN', '#1d1430', '#ffd23a', '#8a7a4a', 90); // aman
+  prop(A, 'koin', 'prop0', 'PAJAK MOTOR', '#ffd23a');
+  prop(A, 'amplop', 'prop1', 'DENDA', '#37b67a');
+  prop(A, 'kalender', 'prop2', 'TILANG', '#ffd23a');
+  prop(A, 'kotak', 'prop3', 'PENGINGAT', '#e2473f');
+  prop(A, 'gelembung', 'prop4', '25 RIBU', '#ffffff');
+  prop(A, 'brankas', 'prop5', 'LUNAS', '#c8a04a');
   return A.selesai();
 }
