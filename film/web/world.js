@@ -1,5 +1,5 @@
 
-// world.js episode "Motor Bekas Rp12 Juta, Biaya Balik Namanya Bisa Sejuta" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Titip Jualan di Kantin Dipotong 20%, Harga Jual Harus Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f6ecd8', '#c8a878', 'LAPAK\nMOTOR', '#3a2a12', '#ffd23a', '#8a7a4a', 350); // lapak motor bekas
-  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'MEJA\nCEK', '#0e2424', '#a8f0e0', '#37b67a', 351); // meja cek STNK
-  ruang(A, 120, '#e8e0c8', '#d8b890', 'SAMSAT\nPAGI', '#3a2a1a', '#ffe8b8', '#b87850', 352); // samsat pagi hari
-  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'PARKIRAN\nMOTOR', '#14142a', '#c8d8ff', '#5c5c9e', 353); // parkiran motor bekas
-  ruang(A, 240, '#f6d9a0', '#d8b890', 'MEJA\nNEGOSIASI', '#4a2a12', '#fff0c8', '#c86a2a', 354); // meja negosiasi harga
-  ruang(A, 300, '#263238', '#b0bec5', 'RAK\nBERKAS', '#10181c', '#b2ebf2', '#4a7a9e', 355); // rak berkas kendaraan
-  ruang(A, 360, '#2e3450', '#d8c8b0', 'JALAN\nPULANG', '#1d1430', '#ffd23a', '#7a4a9e', 356); // jalan pulang naik motor
-  prop(A, 'kotak', 'prop0', 'MOTOR BEKAS', '#4a7a9e');
-  prop(A, 'koin', 'prop1', 'RP12 JUTA', '#ffd23a');
-  prop(A, 'amplop', 'prop2', 'STNK', '#ffffff');
-  prop(A, 'kalender', 'prop3', 'PAJAK TELAT', '#e2473f');
-  prop(A, 'gelembung', 'prop4', 'KTP PEMILIK?', '#ffffff');
-  prop(A, 'perisai', 'prop5', 'SURAT BERES', '#37b67a');
+  ruang(A, 0, '#2a2a4a', '#b8b8d0', 'KANTIN\nSEKOLAH', '#14142a', '#c8d8ff', '#5c5c9e', 329); // kantin sekolah pagi
+  ruang(A, 60, '#f6d9a0', '#d8b890', 'ETALASE\nTITIPAN', '#4a2a12', '#fff0c8', '#c86a2a', 330); // etalase titipan
+  ruang(A, 120, '#263238', '#b0bec5', 'MEJA\nHITUNG', '#10181c', '#b2ebf2', '#4a7a9e', 331); // meja hitung potongan
+  ruang(A, 180, '#2e3450', '#d8c8b0', 'RAK\nBUNGKUS', '#1d1430', '#ffd23a', '#7a4a9e', 332); // rak bungkus makanan
+  ruang(A, 240, '#123a2a', '#b8c8d0', 'KASIR\nKANTIN', '#10241c', '#a8e8c8', '#2e7a5c', 333); // kasir kantin ramai
+  ruang(A, 300, '#f2d8b8', '#c8a878', 'KOTAK\nSISA', '#3a2412', '#ffd23a', '#a87850', 334); // kotak sisa jualan
+  ruang(A, 360, '#3a2a4a', '#9aa8b8', 'DAPUR\nPRODUKSI', '#1d1430', '#e8c8ff', '#5a6a9e', 335); // dapur produksi titipan
+  prop(A, 'kotak', 'prop0', 'TITIPAN', '#c86a2a');
+  prop(A, 'koin', 'prop1', 'POTONG 20%', '#ffd23a');
+  prop(A, 'amplop', 'prop2', 'TERIMA 8RB', '#37b67a');
+  prop(A, 'gelembung', 'prop3', 'SISA GIMANA?', '#ffffff');
+  prop(A, 'kalender', 'prop4', 'HARI INI', '#4a7a9e');
+  prop(A, 'perisai', 'prop5', 'HARGA PAS', '#37b67a');
   return A.selesai();
 }
