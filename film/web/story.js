@@ -1,15 +1,15 @@
 
-// Film Tech 2.5D Bee: "Ban Motor Botak Ditunda 3 Bulan, Hematnya Cuma Segini" — tokoh utama KAMU, set/props khusus episode ini.
+// Film Tech 2.5D Bee: "Motor Bekas Rp12 Juta, Biaya Balik Namanya Bisa Sejuta" — tokoh utama KAMU, set/props khusus episode ini.
 import { clamp, lerp, ramp, sin, abs, q, E, pop, kick, dip, cam, K, m, Bk, JL, balon, TX, potret, film } from './director.js';
 import { SIANG, SORE, DALAM } from './lighting.js';
 import { mixL } from './director.js';
 
-export const TOTAL = 719;
-const ST = [["1A", 0], ["1B", 94], ["2A", 267], ["2B", 336], ["3A", 425], ["4A", 617], ["4B", 698]];
+export const TOTAL = 717;
+const ST = [["1A", 0], ["1B", 79], ["2A", 248], ["2B", 323], ["3A", 400], ["4A", 593], ["4B", 696]];
 const TR = { '1B':['Z'], '2A':['W',1,0], '2B':['Z'], '3A':['W',-1,0], '4A':['W',0,-1], '4B':['W',-1,0.2] };
 
 const KAMU = { cloth:'#2fb5a8', pant:'#6a5fb0', skin:'#d8a078', hat:'none', h1:'rambut', hb:'rambutB', rb:'D', bx:'mGaris', mid:'kolor', shoe:'#2b2140', hr:'hp', R:'hold', L:'down' };
-const TEMAN = { cloth:'#7a4a9e', pant:'#3a2e5c', hat:'hair', cap:'#1d1a20', hair:'#1d1a20', skin:'#e2a878', seed:48 };
+const TEMAN = { cloth:'#2e7a5c', pant:'#1e3a2e', hat:'cap', cap:'#ffffff', hair:'#ffffff', skin:'#e2a878', seed:53 };
 
 const X = [0, 60, 120, 180, 240, 300, 360];
 function shotAtSet(i, s, a, b, o) {
@@ -25,20 +25,20 @@ function shotAtSet(i, s, a, b, o) {
           ...(o.teman ? [m({ ...TEMAN, expr: 'oh', L: 'open', R: 'open', look: -0.6, facing: -0.5 }, [x + 1.55, 0, -1.1])] : []),
           ...TX(o.tx, [x + 0.1, 2.42, -0.9], o.txs || 0.54, o.txc || '#ffd23a', s - (a + 0.18), Math.max(0.8, b - a - 0.3))] };
 }
-const B = [0.0, 3.16, 8.9, 11.21, 14.17, 20.58, 23.27, 23.97];
+const B = [0.0, 2.65, 8.28, 10.79, 13.35, 19.79, 23.23, 23.93];
 const N = {
-  '1A': (f, l, s) => { const r = shotAtSet(0, s, B[0], B[1], { expr: 'oh', tx: 'BAN SUDAH BOTAK!', txs: 0.62, txc: '#ff6a4a',
+  '1A': (f, l, s) => { const r = shotAtSet(0, s, B[0], B[1], { expr: 'oh', tx: 'MOTOR 12 JUTA!', txs: 0.62, txc: '#ff6a4a',
       props: (x) => ({ prop0: { p: [x + 1.15, 0, -1.0], r: [0, -0.3, 0] }, prop1: { p: [x - 1.12, 0, -0.7] } }) });
-    r.act.push(...TX('MASIH DITUNDA?', [0.1, 2.42, -0.9], 0.5, '#ffd23a', s - 0.95, Math.max(0.8, B[1] - 1.1))); return r; },
-  '1B': (f, l, s) => shotAtSet(1, s, B[1], B[2], { expr: 'bingung', L: 'point', tx: 'ALUR SUDAH HABIS!', txc: '#7ee2ff',
+    r.act.push(...TX('BALIK NAMA SEJUTA?', [0.1, 2.42, -0.9], 0.5, '#ffd23a', s - 0.95, Math.max(0.8, B[1] - 1.1))); return r; },
+  '1B': (f, l, s) => shotAtSet(1, s, B[1], B[2], { expr: 'bingung', L: 'point', tx: 'BELUM SELESAI!', txc: '#7ee2ff',
       props: (x) => ({ prop1: { p: [x + 1.12, 0, -1.0], r: [0, -0.25, 0] } }) }),
-  '2A': (f, l, s) => shotAtSet(2, s, B[2], B[3], { expr: 'oh', sweat: 1, tx: '19 RUPIAH PER KM!', txc: '#ff6a4a',
+  '2A': (f, l, s) => shotAtSet(2, s, B[2], B[3], { expr: 'oh', sweat: 1, tx: 'PAJAK TERTUNGGAK!', txc: '#ff6a4a',
       props: (x) => ({ prop2: { p: [x + 1.12, 0, -1.0], r: [0, -0.25, 0] }, prop0: { p: [x - 1.12, 0, -0.8] } }) }),
-  '2B': (f, l, s) => shotAtSet(3, s, B[3], B[4], { expr: 'kepo', teman: 1, tx: 'JALAN BASAH LICIN!', txc: '#ffd23a',
+  '2B': (f, l, s) => shotAtSet(3, s, B[3], B[4], { expr: 'kepo', teman: 1, tx: 'CEK NOMOR RANGKA!', txc: '#ffd23a',
       props: (x) => ({ prop3: { p: [x - 1.15, 0, -0.9] } }) }),
-  '3A': (f, l, s) => shotAtSet(4, s, B[4], B[5], { expr: 'jumawa', L: 'point', tx: 'CEK BATAS AUS!', txc: '#7ee2a8',
+  '3A': (f, l, s) => shotAtSet(4, s, B[4], B[5], { expr: 'jumawa', L: 'point', tx: 'SIAPA TANGGUNG BIAYA?', txc: '#7ee2a8',
       props: (x) => ({ prop3: { p: [x + 1.12, 0, -1.0], r: [0, -0.25, 0] }, prop1: { p: [x - 1.12, 0, -0.8] } }) }),
-  '4A': (f, l, s) => shotAtSet(5, s, B[5], B[6], { expr: 'santai', tx: 'JANGAN TUNGGU KAWAT!', txc: '#ffffff',
+  '4A': (f, l, s) => shotAtSet(5, s, B[5], B[6], { expr: 'santai', tx: 'SURAT BERES!', txc: '#ffffff',
       props: (x) => ({ prop4: { p: [x + 1.12, 0, -1.0], r: [0, -0.25, 0] }, prop2: { p: [x - 1.15, 0, -0.9] } }) }),
   '4B': (f, l, s) => { const x = 360, u = E(s, B[6], B[7]);
     return { cam: K(s, [[B[6], cam([x + 0.4, 1.5, 2.2], [x + 0.1, 1.25, -2], 42, 1)],

@@ -1,5 +1,5 @@
 
-// world.js episode "Ban Motor Botak Ditunda 3 Bulan, Hematnya Cuma Segini" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Motor Bekas Rp12 Juta, Biaya Balik Namanya Bisa Sejuta" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#3a2a4a', '#9aa8b8', 'BENGKEL\nBAN', '#1d1430', '#e8c8ff', '#5a6a9e', 315); // bengkel ban motor
-  ruang(A, 60, '#d8e8f2', '#c8b898', 'JALAN\nBASAH', '#123a5c', '#ffffff', '#4a7a9e', 316); // jalan basah malam
-  ruang(A, 120, '#4a1e1e', '#d8c8b0', 'RAK\nBAN', '#2a0e0e', '#ffb8a8', '#e2473f', 317); // rak ban baru
-  ruang(A, 180, '#f6ecd8', '#c8a878', 'MEJA\nUKUR', '#3a2a12', '#ffd23a', '#8a7a4a', 318); // meja ukur alur
-  ruang(A, 240, '#1e3a3a', '#a8c8b8', 'PARKIRAN\nMOTOR', '#0e2424', '#a8f0e0', '#37b67a', 319); // parkiran motor hujan
-  ruang(A, 300, '#e8e0c8', '#d8b890', 'KOMPRESOR\nANGIN', '#3a2a1a', '#ffe8b8', '#b87850', 320); // kompresor angin ban
-  ruang(A, 360, '#2a2a4a', '#b8b8d0', 'JALAN\nPULANG', '#14142a', '#c8d8ff', '#5c5c9e', 321); // jalan pulang sore
-  prop(A, 'jam', 'prop0', '3 BULAN LAGI', '#e2473f');
-  prop(A, 'koin', 'prop1', 'RP280 RIBU', '#ffd23a');
-  prop(A, 'mata', 'prop2', 'ALUR HABIS', '#e2473f');
-  prop(A, 'kunci', 'prop3', 'BAN BARU', '#37b67a');
-  prop(A, 'gelembung', 'prop4', 'MASIH BISA?', '#ffffff');
-  prop(A, 'perisai', 'prop5', 'AMAN DI JALAN', '#4a7a9e');
+  ruang(A, 0, '#f6ecd8', '#c8a878', 'LAPAK\nMOTOR', '#3a2a12', '#ffd23a', '#8a7a4a', 350); // lapak motor bekas
+  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'MEJA\nCEK', '#0e2424', '#a8f0e0', '#37b67a', 351); // meja cek STNK
+  ruang(A, 120, '#e8e0c8', '#d8b890', 'SAMSAT\nPAGI', '#3a2a1a', '#ffe8b8', '#b87850', 352); // samsat pagi hari
+  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'PARKIRAN\nMOTOR', '#14142a', '#c8d8ff', '#5c5c9e', 353); // parkiran motor bekas
+  ruang(A, 240, '#f6d9a0', '#d8b890', 'MEJA\nNEGOSIASI', '#4a2a12', '#fff0c8', '#c86a2a', 354); // meja negosiasi harga
+  ruang(A, 300, '#263238', '#b0bec5', 'RAK\nBERKAS', '#10181c', '#b2ebf2', '#4a7a9e', 355); // rak berkas kendaraan
+  ruang(A, 360, '#2e3450', '#d8c8b0', 'JALAN\nPULANG', '#1d1430', '#ffd23a', '#7a4a9e', 356); // jalan pulang naik motor
+  prop(A, 'kotak', 'prop0', 'MOTOR BEKAS', '#4a7a9e');
+  prop(A, 'koin', 'prop1', 'RP12 JUTA', '#ffd23a');
+  prop(A, 'amplop', 'prop2', 'STNK', '#ffffff');
+  prop(A, 'kalender', 'prop3', 'PAJAK TELAT', '#e2473f');
+  prop(A, 'gelembung', 'prop4', 'KTP PEMILIK?', '#ffffff');
+  prop(A, 'perisai', 'prop5', 'SURAT BERES', '#37b67a');
   return A.selesai();
 }
