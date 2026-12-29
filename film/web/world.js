@@ -1,5 +1,5 @@
 
-// world.js episode "Galon Rp20 Ribu vs Filter Air, Setahun Hemat Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Keran Bocor Segelas per Menit, Sebulan Air Terbuang Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#123a2a', '#c8a878', 'GALON\nAIR', '#1d1430', '#ffd23a', '#a87850', 112); // galon air
-  ruang(A, 60, '#f6ecd8', '#9aa8b8', 'DAPUR\nKOS', '#1d1430', '#ffd23a', '#5a6a9e', 113); // dapur kos
-  ruang(A, 120, '#1e4a34', '#c8b898', 'FILTER\nAIR', '#1d1430', '#ffd23a', '#8a7a4a', 114); // filter air
-  ruang(A, 180, '#dcefe2', '#a8c898', 'CARTRIDGE', '#1d1430', '#ffd23a', '#5c9e5c', 115); // cartridge
-  ruang(A, 240, '#f2d8b8', '#d8b890', 'TES\nAIR', '#1d1430', '#ffd23a', '#b87850', 116); // tes air
-  ruang(A, 300, '#3a2a4a', '#d8c8b0', 'HITUNG\nSETAHUN', '#1d1430', '#ffd23a', '#7a4a9e', 117); // hitung setahun
-  ruang(A, 360, '#f6ecd8', '#b8c8d0', 'HEMAT', '#1d1430', '#ffd23a', '#4a7a9e', 118); // hemat
-  prop(A, 'koin', 'prop0', 'GALON 20RB', '#ffd23a');
-  prop(A, 'hp', 'prop1', 'SEJUTA', '#37b67a');
-  prop(A, 'kotak', 'prop2', 'FILTER', '#c86a2a');
-  prop(A, 'amplop', 'prop3', 'CARTRIDGE', '#e2473f');
-  prop(A, 'gelembung', 'prop4', 'TES AIR', '#ffffff');
-  prop(A, 'brankas', 'prop5', 'HEMAT', '#c8a04a');
+  ruang(A, 0, '#f6ecd8', '#c8a878', 'KAMAR\nMANDI', '#3a2a12', '#ffd23a', '#8a7a4a', 294); // kamar mandi bocor
+  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'EMBER\nUKUR', '#0e2424', '#a8f0e0', '#37b67a', 295); // ember ukur air
+  ruang(A, 120, '#e8e0c8', '#d8b890', 'METERAN\nAIR', '#3a2a1a', '#ffe8b8', '#b87850', 296); // meteran air rumah
+  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'TOKO\nSEAL', '#14142a', '#c8d8ff', '#5c5c9e', 297); // toko seal keran
+  ruang(A, 240, '#f6d9a0', '#d8b890', 'DAPUR\nKERAN', '#4a2a12', '#fff0c8', '#c86a2a', 298); // dapur keran menetes
+  ruang(A, 300, '#263238', '#b0bec5', 'PIPA\nBAWAH', '#10181c', '#b2ebf2', '#4a7a9e', 299); // pipa bawah lantai
+  ruang(A, 360, '#2e3450', '#d8c8b0', 'TERAS\nPERBAIKAN', '#1d1430', '#ffd23a', '#7a4a9e', 300); // teras perbaikan rumah
+  prop(A, 'tong', 'prop0', 'AIR BOCOR', '#37b6e0');
+  prop(A, 'jam', 'prop1', '1 MENIT', '#e2473f');
+  prop(A, 'koin', 'prop2', 'TAGIHAN NAIK', '#ffd23a');
+  prop(A, 'kunci', 'prop3', 'SEAL BARU', '#37b67a');
+  prop(A, 'gelembung', 'prop4', 'METERAN JALAN!', '#ffffff');
+  prop(A, 'perisai', 'prop5', 'BERES', '#4a7a9e');
   return A.selesai();
 }
