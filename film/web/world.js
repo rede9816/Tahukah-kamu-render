@@ -1,5 +1,5 @@
 
-// world.js episode "Undangan Kalender Asing Berisi Hadiah? Jangan Diklik" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Link Pendek Itu Menuju ke Mana? Cek Dulu Sebelum Klik" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2a2a4a', '#b8b8d0', 'RUANG\nKALENDER', '#14142a', '#c8d8ff', '#5c5c9e', 245); // ruang kalender raksasa
-  ruang(A, 60, '#f6d9a0', '#d8b890', 'MEJA\nUNDANGAN', '#4a2a12', '#fff0c8', '#c86a2a', 246); // meja undangan asing
-  ruang(A, 120, '#263238', '#b0bec5', 'KANTOR\nSPAM', '#10181c', '#b2ebf2', '#4a7a9e', 247); // kantor spam pagi
-  ruang(A, 180, '#2e3450', '#d8c8b0', 'RUANG\nLINK', '#1d1430', '#ffd23a', '#7a4a9e', 248); // ruang link hadiah
-  ruang(A, 240, '#123a2a', '#b8c8d0', 'MEJA\nPENGATURAN', '#10241c', '#a8e8c8', '#2e7a5c', 249); // meja pengaturan kalender
-  ruang(A, 300, '#f2d8b8', '#c8a878', 'POS\nSATPAM', '#3a2412', '#ffd23a', '#a87850', 250); // pos satpam digital
-  ruang(A, 360, '#3a2a4a', '#9aa8b8', 'TERAS\nJADWAL', '#1d1430', '#e8c8ff', '#5a6a9e', 251); // teras jadwal bersih
-  prop(A, 'kalender', 'prop0', 'UNDANGAN ASING', '#e2473f');
-  prop(A, 'amplop', 'prop1', 'MENANG HADIAH?', '#ffd23a');
-  prop(A, 'mata', 'prop2', 'JANGAN KLIK', '#e2473f');
-  prop(A, 'tong', 'prop3', 'HAPUS SPAM', '#37b67a');
-  prop(A, 'gelembung', 'prop4', 'ORANG ASING!', '#ffffff');
-  prop(A, 'perisai', 'prop5', 'KALENDER BERSIH', '#4a7a9e');
+  ruang(A, 0, '#2e3450', '#d8c8b0', 'RUANG\nPAKET', '#1d1430', '#ffd23a', '#7a4a9e', 252); // ruang paket tertahan
+  ruang(A, 60, '#123a2a', '#b8c8d0', 'MEJA\nLINK', '#10241c', '#a8e8c8', '#2e7a5c', 253); // meja link raksasa
+  ruang(A, 120, '#f2d8b8', '#c8a878', 'KANTOR\nKURIR', '#3a2412', '#ffd23a', '#a87850', 254); // kantor kurir palsu
+  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'RUANG\nPRATINJAU', '#1d1430', '#e8c8ff', '#5a6a9e', 255); // ruang pratinjau alamat
+  ruang(A, 240, '#d8e8f2', '#c8b898', 'MEJA\nCEK', '#123a5c', '#ffffff', '#4a7a9e', 256); // meja cek pengirim
+  ruang(A, 300, '#4a1e1e', '#d8c8b0', 'GUDANG\nPAKET', '#2a0e0e', '#ffb8a8', '#e2473f', 257); // gudang paket resmi
+  ruang(A, 360, '#f6ecd8', '#c8a878', 'TERAS\nBUANG', '#3a2a12', '#ffd23a', '#8a7a4a', 258); // teras buang spam
+  prop(A, 'amplop', 'prop0', 'LINK PENDEK', '#ffd23a');
+  prop(A, 'mata', 'prop1', 'TUJUAN?', '#e2473f');
+  prop(A, 'kotak', 'prop2', 'PAKET', '#c86a2a');
+  prop(A, 'gelembung', 'prop3', 'JANGAN KLIK DULU!', '#ffffff');
+  prop(A, 'perisai', 'prop4', 'CEK PRATINJAU', '#37b67a');
+  prop(A, 'tong', 'prop5', 'BUANG', '#9aa8b8');
   return A.selesai();
 }
