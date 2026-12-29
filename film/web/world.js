@@ -1,5 +1,5 @@
 
-// world.js episode "Lele Bioflok 100 Kg, Biaya Pakannya Saja Rp1,32 Juta" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Katering Kantor Dibayar 30 Hari, Modal Kerjanya Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#f6ecd8', '#c8a878', 'KOLAM\nBIOFLOK', '#3a2a12', '#ffd23a', '#8a7a4a', 406); // kolam bioflok pagi
-  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'GUDANG\nPAKAN', '#0e2424', '#a8f0e0', '#37b67a', 407); // gudang pakan lele
-  ruang(A, 120, '#e8e0c8', '#d8b890', 'TIMBANGAN\nIKAN', '#3a2a1a', '#ffe8b8', '#b87850', 408); // timbangan ikan segar
-  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'PASAR\nIKAN', '#14142a', '#c8d8ff', '#5c5c9e', 409); // pasar ikan subuh
-  ruang(A, 240, '#f6d9a0', '#d8b890', 'MEJA\nCATAT', '#4a2a12', '#fff0c8', '#c86a2a', 410); // meja catat pakan
-  ruang(A, 300, '#263238', '#b0bec5', 'AERATOR\nKOLAM', '#10181c', '#b2ebf2', '#4a7a9e', 411); // aerator kolam malam
-  ruang(A, 360, '#2e3450', '#d8c8b0', 'PANEN\nLELE', '#1d1430', '#ffd23a', '#7a4a9e', 412); // panen lele sore
-  prop(A, 'tong', 'prop0', 'KOLAM LELE', '#37b6e0');
-  prop(A, 'kotak', 'prop1', 'PAKAN 110KG', '#c86a2a');
-  prop(A, 'koin', 'prop2', 'RP1,32 JUTA', '#ffd23a');
-  prop(A, 'jam', 'prop3', 'CATAT HARIAN', '#4a7a9e');
-  prop(A, 'gelembung', 'prop4', 'IKANNYA GEMUK', '#ffffff');
-  prop(A, 'perisai', 'prop5', 'PANEN', '#37b67a');
+  ruang(A, 0, '#2a2a4a', '#b8b8d0', 'DAPUR\nKATERING', '#14142a', '#c8d8ff', '#5c5c9e', 357); // dapur katering kantor
+  ruang(A, 60, '#f6d9a0', '#d8b890', 'MEJA\nINVOICE', '#4a2a12', '#fff0c8', '#c86a2a', 358); // meja invoice masuk
+  ruang(A, 120, '#263238', '#b0bec5', 'PASAR\nBAHAN', '#10181c', '#b2ebf2', '#4a7a9e', 359); // pasar bahan pagi
+  ruang(A, 180, '#2e3450', '#d8c8b0', 'RAK\nBOX', '#1d1430', '#ffd23a', '#7a4a9e', 360); // rak box katering
+  ruang(A, 240, '#123a2a', '#b8c8d0', 'RUANG\nRAPAT', '#10241c', '#a8e8c8', '#2e7a5c', 361); // ruang rapat kantor
+  ruang(A, 300, '#f2d8b8', '#c8a878', 'KALENDER\nPEMBAYARAN', '#3a2412', '#ffd23a', '#a87850', 362); // kalender pembayaran
+  ruang(A, 360, '#3a2a4a', '#9aa8b8', 'KASIR\nDAPUR', '#1d1430', '#e8c8ff', '#5a6a9e', 363); // kasir dapur produksi
+  prop(A, 'kotak', 'prop0', '50 BOX', '#c86a2a');
+  prop(A, 'amplop', 'prop1', 'INVOICE', '#ffffff');
+  prop(A, 'kalender', 'prop2', '30 HARI', '#e2473f');
+  prop(A, 'koin', 'prop3', 'RP24 JUTA', '#ffd23a');
+  prop(A, 'gelembung', 'prop4', 'DP MINGGUAN?', '#ffffff');
+  prop(A, 'brankas', 'prop5', 'KAS AMAN', '#4a7a9e');
   return A.selesai();
 }
