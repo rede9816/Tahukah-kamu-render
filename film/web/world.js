@@ -1,5 +1,5 @@
 
-// world.js episode "Thrift Kiloan 10 Kg Rp500 Ribu, Barang Reject Menggerus Untung" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Lele Bioflok 100 Kg, Biaya Pakannya Saja Rp1,32 Juta" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2e3450', '#d8c8b0', 'GUDANG\nTHRIFT', '#1d1430', '#ffd23a', '#7a4a9e', 392); // gudang thrift kiloan
-  ruang(A, 60, '#123a2a', '#b8c8d0', 'RAK\nPAKAIAN', '#10241c', '#a8e8c8', '#2e7a5c', 393); // rak pakaian bekas
-  ruang(A, 120, '#f2d8b8', '#c8a878', 'MEJA\nSORTIR', '#3a2412', '#ffd23a', '#a87850', 394); // meja sortir baju
-  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'MESIN\nCUCI', '#1d1430', '#e8c8ff', '#5a6a9e', 395); // mesin cuci laundry
-  ruang(A, 240, '#d8e8f2', '#c8b898', 'STUDIO\nFOTO', '#123a5c', '#ffffff', '#4a7a9e', 396); // studio foto produk
-  ruang(A, 300, '#4a1e1e', '#d8c8b0', 'ETALASE\nTHRIFT', '#2a0e0e', '#ffb8a8', '#e2473f', 397); // etalase thrift shop
-  ruang(A, 360, '#f6ecd8', '#c8a878', 'KARUNG\nPAKAIAN', '#3a2a12', '#ffd23a', '#8a7a4a', 398); // karung pakaian masuk
-  prop(A, 'kotak', 'prop0', '10 KG THRIFT', '#c86a2a');
-  prop(A, 'koin', 'prop1', 'RP500 RIBU', '#ffd23a');
-  prop(A, 'tong', 'prop2', 'BARANG REJECT', '#e2473f');
-  prop(A, 'gelembung', 'prop3', 'ADA NODA!', '#ffffff');
-  prop(A, 'jam', 'prop4', 'SORTIR LAMA', '#4a7a9e');
-  prop(A, 'perisai', 'prop5', 'PILIH SENDIRI', '#37b67a');
+  ruang(A, 0, '#f6ecd8', '#c8a878', 'KOLAM\nBIOFLOK', '#3a2a12', '#ffd23a', '#8a7a4a', 406); // kolam bioflok pagi
+  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'GUDANG\nPAKAN', '#0e2424', '#a8f0e0', '#37b67a', 407); // gudang pakan lele
+  ruang(A, 120, '#e8e0c8', '#d8b890', 'TIMBANGAN\nIKAN', '#3a2a1a', '#ffe8b8', '#b87850', 408); // timbangan ikan segar
+  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'PASAR\nIKAN', '#14142a', '#c8d8ff', '#5c5c9e', 409); // pasar ikan subuh
+  ruang(A, 240, '#f6d9a0', '#d8b890', 'MEJA\nCATAT', '#4a2a12', '#fff0c8', '#c86a2a', 410); // meja catat pakan
+  ruang(A, 300, '#263238', '#b0bec5', 'AERATOR\nKOLAM', '#10181c', '#b2ebf2', '#4a7a9e', 411); // aerator kolam malam
+  ruang(A, 360, '#2e3450', '#d8c8b0', 'PANEN\nLELE', '#1d1430', '#ffd23a', '#7a4a9e', 412); // panen lele sore
+  prop(A, 'tong', 'prop0', 'KOLAM LELE', '#37b6e0');
+  prop(A, 'kotak', 'prop1', 'PAKAN 110KG', '#c86a2a');
+  prop(A, 'koin', 'prop2', 'RP1,32 JUTA', '#ffd23a');
+  prop(A, 'jam', 'prop3', 'CATAT HARIAN', '#4a7a9e');
+  prop(A, 'gelembung', 'prop4', 'IKANNYA GEMUK', '#ffffff');
+  prop(A, 'perisai', 'prop5', 'PANEN', '#37b67a');
   return A.selesai();
 }
