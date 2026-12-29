@@ -1,5 +1,5 @@
 
-// world.js episode "Printer WiFi Terbuka Bisa Dicetak Orang Asing, Kunci Ini" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Galon Rp20 Ribu vs Filter Air, Setahun Hemat Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2a2a4a', '#b8b8d0', 'RUANG\nPRINTER', '#14142a', '#c8d8ff', '#5c5c9e', 273); // ruang printer kantor
-  ruang(A, 60, '#f6d9a0', '#d8b890', 'MEJA\nKERTAS', '#4a2a12', '#fff0c8', '#c86a2a', 274); // meja kertas aneh
-  ruang(A, 120, '#263238', '#b0bec5', 'KANTOR\nPAGI', '#10181c', '#b2ebf2', '#4a7a9e', 275); // kantor pagi hari
-  ruang(A, 180, '#2e3450', '#d8c8b0', 'RUANG\nJARINGAN', '#1d1430', '#ffd23a', '#7a4a9e', 276); // ruang jaringan printer
-  ruang(A, 240, '#123a2a', '#b8c8d0', 'MEJA\nANTREAN', '#10241c', '#a8e8c8', '#2e7a5c', 277); // meja antrean dokumen
-  ruang(A, 300, '#f2d8b8', '#c8a878', 'RUANG\nTAMU', '#3a2412', '#ffd23a', '#a87850', 278); // ruang tamu kantor
-  ruang(A, 360, '#3a2a4a', '#9aa8b8', 'TERAS\nCEK', '#1d1430', '#e8c8ff', '#5a6a9e', 279); // teras cek printer
-  prop(A, 'kotak', 'prop0', 'PRINTER', '#9aa8b8');
-  prop(A, 'amplop', 'prop1', 'KERTAS ANEH', '#ffffff');
-  prop(A, 'menara', 'prop2', 'WIFI DIRECT', '#e2473f');
-  prop(A, 'gelembung', 'prop3', 'SIAPA CETAK?', '#ffffff');
-  prop(A, 'kunci', 'prop4', 'PASSWORD', '#37b67a');
-  prop(A, 'perisai', 'prop5', 'JARINGAN AMAN', '#4a7a9e');
+  ruang(A, 0, '#123a2a', '#c8a878', 'GALON\nAIR', '#1d1430', '#ffd23a', '#a87850', 112); // galon air
+  ruang(A, 60, '#f6ecd8', '#9aa8b8', 'DAPUR\nKOS', '#1d1430', '#ffd23a', '#5a6a9e', 113); // dapur kos
+  ruang(A, 120, '#1e4a34', '#c8b898', 'FILTER\nAIR', '#1d1430', '#ffd23a', '#8a7a4a', 114); // filter air
+  ruang(A, 180, '#dcefe2', '#a8c898', 'CARTRIDGE', '#1d1430', '#ffd23a', '#5c9e5c', 115); // cartridge
+  ruang(A, 240, '#f2d8b8', '#d8b890', 'TES\nAIR', '#1d1430', '#ffd23a', '#b87850', 116); // tes air
+  ruang(A, 300, '#3a2a4a', '#d8c8b0', 'HITUNG\nSETAHUN', '#1d1430', '#ffd23a', '#7a4a9e', 117); // hitung setahun
+  ruang(A, 360, '#f6ecd8', '#b8c8d0', 'HEMAT', '#1d1430', '#ffd23a', '#4a7a9e', 118); // hemat
+  prop(A, 'koin', 'prop0', 'GALON 20RB', '#ffd23a');
+  prop(A, 'hp', 'prop1', 'SEJUTA', '#37b67a');
+  prop(A, 'kotak', 'prop2', 'FILTER', '#c86a2a');
+  prop(A, 'amplop', 'prop3', 'CARTRIDGE', '#e2473f');
+  prop(A, 'gelembung', 'prop4', 'TES AIR', '#ffffff');
+  prop(A, 'brankas', 'prop5', 'HEMAT', '#c8a04a');
   return A.selesai();
 }
