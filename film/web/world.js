@@ -1,5 +1,5 @@
 
-// world.js episode "Preorder 50 Nasi Box Tanpa DP, Batal H-1 Rugi Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "HP Lemot Saat Buka Kamera? Bukan RAM, Ini Sebabnya" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2a2a4a', '#b8b8d0', 'DAPUR\nNASI', '#14142a', '#c8d8ff', '#5c5c9e', 301); // dapur nasi box
-  ruang(A, 60, '#f6d9a0', '#d8b890', 'MEJA\nORDER', '#4a2a12', '#fff0c8', '#c86a2a', 302); // meja order masuk
-  ruang(A, 120, '#263238', '#b0bec5', 'PASAR\nBAHAN', '#10181c', '#b2ebf2', '#4a7a9e', 303); // pasar bahan segar
-  ruang(A, 180, '#2e3450', '#d8c8b0', 'KASIR\nDP', '#1d1430', '#ffd23a', '#7a4a9e', 304); // kasir DP masuk
-  ruang(A, 240, '#123a2a', '#b8c8d0', 'CHAT\nPELANGGAN', '#10241c', '#a8e8c8', '#2e7a5c', 305); // chat pelanggan batal
-  ruang(A, 300, '#f2d8b8', '#c8a878', 'RAK\nBOX', '#3a2412', '#ffd23a', '#a87850', 306); // rak box kosong
-  ruang(A, 360, '#3a2a4a', '#9aa8b8', 'DAPUR\nPRODUKSI', '#1d1430', '#e8c8ff', '#5a6a9e', 307); // dapur produksi pagi
-  prop(A, 'kotak', 'prop0', '50 BOX', '#c86a2a');
-  prop(A, 'amplop', 'prop1', 'TANPA DP', '#e2473f');
-  prop(A, 'koin', 'prop2', 'RP1,25 JUTA', '#ffd23a');
-  prop(A, 'kalender', 'prop3', 'BATAL H-1', '#e2473f');
-  prop(A, 'gelembung', 'prop4', 'DP DULU YA', '#ffffff');
-  prop(A, 'perisai', 'prop5', 'ATURAN JELAS', '#37b67a');
+  ruang(A, 0, '#f8e0e8', '#c8b898', 'STUDIO\nFOTO', '#1d1430', '#ffd23a', '#8a7a4a', 77); // studio foto keluarga
+  ruang(A, 60, '#3a3a42', '#a8c898', 'KAMERA', '#1d1430', '#ffd23a', '#5c9e5c', 78); // ruang kamera raksasa
+  ruang(A, 120, '#4a3a5c', '#d8b890', 'PENYIMPANAN\nPENUH', '#1d1430', '#ffd23a', '#b87850', 79); // gudang penyimpanan penuh
+  ruang(A, 180, '#dcf0e8', '#d8c8b0', 'KARTU\nMEMORI', '#1d1430', '#ffd23a', '#7a4a9e', 80); // toko kartu memori
+  ruang(A, 240, '#f8ecd8', '#b8c8d0', 'ULANG\nTAHUN', '#1d1430', '#ffd23a', '#4a7a9e', 81); // ruang ulang tahun anak
+  ruang(A, 300, '#dcecd0', '#c8a878', 'TAMAN\nPAGI', '#1d1430', '#ffd23a', '#a87850', 82); // taman kota pagi
+  ruang(A, 360, '#f6d9a0', '#9aa8b8', 'TERAS\nSORE', '#1d1430', '#ffd23a', '#5a6a9e', 83); // teras sore cerah
+  prop(A, 'hp', 'prop0', 'KAMERA LAMBAT', '#e2473f');
+  prop(A, 'kotak', 'prop1', 'SISA 1 GB', '#7a5a9e');
+  prop(A, 'jam', 'prop2', 'MOMEN LEWAT', '#e2473f');
+  prop(A, 'gelembung', 'prop3', 'BLUR LAGI...', '#ffffff');
+  prop(A, 'perisai', 'prop4', 'SISAKAN RUANG', '#37b67a');
+  prop(A, 'mata', 'prop5', 'FOKUS LAMA', '#ffd23a');
   return A.selesai();
 }
