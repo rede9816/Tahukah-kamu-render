@@ -1,5 +1,5 @@
 
-// world.js episode "Ban Motor Botak Ditunda 3 Bulan, Hematnya Cuma Segini" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Desain Rp500 Ribu Revisi 10 Kali, Bayaran per Jamnya Anjlok" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#3a2a4a', '#9aa8b8', 'BENGKEL\nBAN', '#1d1430', '#e8c8ff', '#5a6a9e', 315); // bengkel ban motor
-  ruang(A, 60, '#d8e8f2', '#c8b898', 'JALAN\nBASAH', '#123a5c', '#ffffff', '#4a7a9e', 316); // jalan basah malam
-  ruang(A, 120, '#4a1e1e', '#d8c8b0', 'RAK\nBAN', '#2a0e0e', '#ffb8a8', '#e2473f', 317); // rak ban baru
-  ruang(A, 180, '#f6ecd8', '#c8a878', 'MEJA\nUKUR', '#3a2a12', '#ffd23a', '#8a7a4a', 318); // meja ukur alur
-  ruang(A, 240, '#1e3a3a', '#a8c8b8', 'PARKIRAN\nMOTOR', '#0e2424', '#a8f0e0', '#37b67a', 319); // parkiran motor hujan
-  ruang(A, 300, '#e8e0c8', '#d8b890', 'KOMPRESOR\nANGIN', '#3a2a1a', '#ffe8b8', '#b87850', 320); // kompresor angin ban
-  ruang(A, 360, '#2a2a4a', '#b8b8d0', 'JALAN\nPULANG', '#14142a', '#c8d8ff', '#5c5c9e', 321); // jalan pulang sore
-  prop(A, 'jam', 'prop0', '3 BULAN LAGI', '#e2473f');
-  prop(A, 'koin', 'prop1', 'RP280 RIBU', '#ffd23a');
-  prop(A, 'mata', 'prop2', 'ALUR HABIS', '#e2473f');
-  prop(A, 'kunci', 'prop3', 'BAN BARU', '#37b67a');
-  prop(A, 'gelembung', 'prop4', 'MASIH BISA?', '#ffffff');
-  prop(A, 'perisai', 'prop5', 'AMAN DI JALAN', '#4a7a9e');
+  ruang(A, 0, '#2e3450', '#d8c8b0', 'STUDIO\nDESAIN', '#1d1430', '#ffd23a', '#7a4a9e', 336); // studio desain malam
+  ruang(A, 60, '#123a2a', '#b8c8d0', 'LAYAR\nREVISI', '#10241c', '#a8e8c8', '#2e7a5c', 337); // layar revisi klien
+  ruang(A, 120, '#f2d8b8', '#c8a878', 'MEJA\nSKETSA', '#3a2412', '#ffd23a', '#a87850', 338); // meja sketsa logo
+  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'CHAT\nREVISI', '#1d1430', '#e8c8ff', '#5a6a9e', 339); // chat revisi masuk
+  ruang(A, 240, '#d8e8f2', '#c8b898', 'KALENDER\nDEADLINE', '#123a5c', '#ffffff', '#4a7a9e', 340); // kalender deadline desain
+  ruang(A, 300, '#4a1e1e', '#d8c8b0', 'KURSI\nKERJA', '#2a0e0e', '#ffb8a8', '#e2473f', 341); // kursi kerja lembur
+  ruang(A, 360, '#f6ecd8', '#c8a878', 'ETALASE\nPORTOFOLIO', '#3a2a12', '#ffd23a', '#8a7a4a', 342); // etalase portofolio
+  prop(A, 'hp', 'prop0', 'REVISI LAGI', '#e2473f');
+  prop(A, 'jam', 'prop1', '14 JAM', '#ffd23a');
+  prop(A, 'koin', 'prop2', 'RP500 RIBU', '#ffd23a');
+  prop(A, 'gelembung', 'prop3', 'GANTI WARNA YA', '#ffffff');
+  prop(A, 'amplop', 'prop4', 'KONTRAK', '#4a7a9e');
+  prop(A, 'perisai', 'prop5', 'BATAS JELAS', '#37b67a');
   return A.selesai();
 }
