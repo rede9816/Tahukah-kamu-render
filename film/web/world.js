@@ -1,5 +1,5 @@
 
-// world.js episode "Popok Bal Lebih Murah per Pcs, Tapi Bisa Rugi karena Ukuran" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Obat Generik Rp15 Ribu vs Paten Rp90 Ribu, Kandungannya Sama?" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#3a2a4a', '#9aa8b8', 'KAMAR\nBAYI', '#1d1430', '#e8c8ff', '#5a6a9e', 343); // kamar bayi pagi
-  ruang(A, 60, '#d8e8f2', '#c8b898', 'RAK\nPOPOK', '#123a5c', '#ffffff', '#4a7a9e', 344); // rak popok bal
-  ruang(A, 120, '#4a1e1e', '#d8c8b0', 'MEJA\nGANTI', '#2a0e0e', '#ffb8a8', '#e2473f', 345); // meja ganti popok
-  ruang(A, 180, '#f6ecd8', '#c8a878', 'TOKO\nPERLENGKAPAN', '#3a2a12', '#ffd23a', '#8a7a4a', 346); // toko perlengkapan bayi
-  ruang(A, 240, '#1e3a3a', '#a8c8b8', 'LEMARI\nSTOK', '#0e2424', '#a8f0e0', '#37b67a', 347); // lemari stok popok
-  ruang(A, 300, '#e8e0c8', '#d8b890', 'TIMBANGAN\nBAYI', '#3a2a1a', '#ffe8b8', '#b87850', 348); // timbangan bayi
-  ruang(A, 360, '#2a2a4a', '#b8b8d0', 'RUANG\nKELUARGA', '#14142a', '#c8d8ff', '#5c5c9e', 349); // ruang keluarga sore
-  prop(A, 'kotak', 'prop0', '1 BAL POPOK', '#37b6e0');
-  prop(A, 'koin', 'prop1', 'RP90 RIBU', '#ffd23a');
-  prop(A, 'gelembung', 'prop2', 'SUDAH SEMPIT', '#ffffff');
-  prop(A, 'kalender', 'prop3', '3 MINGGU', '#e2473f');
-  prop(A, 'amplop', 'prop4', 'SISA 20', '#7a5a9e');
-  prop(A, 'perisai', 'prop5', 'UKURAN PAS', '#37b67a');
+  ruang(A, 0, '#f6ecd8', '#c8a878', 'APOTEK\nPAGI', '#3a2a12', '#ffd23a', '#8a7a4a', 378); // apotek pagi hari
+  ruang(A, 60, '#1e3a3a', '#a8c8b8', 'RAK\nOBAT', '#0e2424', '#a8f0e0', '#37b67a', 379); // rak obat generik
+  ruang(A, 120, '#e8e0c8', '#d8b890', 'MEJA\nKONSULTASI', '#3a2a1a', '#ffe8b8', '#b87850', 380); // meja konsultasi apoteker
+  ruang(A, 180, '#2a2a4a', '#b8b8d0', 'KOTAK\nOBAT', '#14142a', '#c8d8ff', '#5c5c9e', 381); // kotak obat paten
+  ruang(A, 240, '#f6d9a0', '#d8b890', 'KASIR\nAPOTEK', '#4a2a12', '#fff0c8', '#c86a2a', 382); // kasir apotek
+  ruang(A, 300, '#263238', '#b0bec5', 'RUANG\nTUNGGU', '#10181c', '#b2ebf2', '#4a7a9e', 383); // ruang tunggu pasien
+  ruang(A, 360, '#2e3450', '#d8c8b0', 'MEJA\nOBAT', '#1d1430', '#ffd23a', '#7a4a9e', 384); // meja obat di rumah
+  prop(A, 'kotak', 'prop0', 'OBAT GENERIK', '#37b67a');
+  prop(A, 'koin', 'prop1', 'RP15 RIBU', '#ffd23a');
+  prop(A, 'amplop', 'prop2', 'RESEP', '#ffffff');
+  prop(A, 'gelembung', 'prop3', 'KANDUNGAN SAMA?', '#ffffff');
+  prop(A, 'mata', 'prop4', 'CEK DOSIS', '#e2473f');
+  prop(A, 'perisai', 'prop5', 'TANYA AHLI', '#4a7a9e');
   return A.selesai();
 }
