@@ -1,5 +1,5 @@
 
-// world.js episode "Deterjen Bubuk vs Cair, Biaya per Cuciannya Beda Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Popok Bal Lebih Murah per Pcs, Tapi Bisa Rugi karena Ukuran" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2e3450', '#d8c8b0', 'RUANG\nCUCI', '#1d1430', '#ffd23a', '#7a4a9e', 364); // ruang cuci rumah
-  ruang(A, 60, '#123a2a', '#b8c8d0', 'RAK\nDETERJEN', '#10241c', '#a8e8c8', '#2e7a5c', 365); // rak deterjen bubuk
-  ruang(A, 120, '#f2d8b8', '#c8a878', 'MESIN\nCUCI', '#3a2412', '#ffd23a', '#a87850', 366); // mesin cuci berputar
-  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'MEJA\nTAKARAN', '#1d1430', '#e8c8ff', '#5a6a9e', 367); // meja takaran sabun
-  ruang(A, 240, '#d8e8f2', '#c8b898', 'JEMURAN\nPAKAIAN', '#123a5c', '#ffffff', '#4a7a9e', 368); // jemuran pakaian bersih
-  ruang(A, 300, '#4a1e1e', '#d8c8b0', 'TOKO\nKEBUTUHAN', '#2a0e0e', '#ffb8a8', '#e2473f', 369); // toko kebutuhan rumah
-  ruang(A, 360, '#f6ecd8', '#c8a878', 'DAPUR\nCUCI', '#3a2a12', '#ffd23a', '#8a7a4a', 370); // dapur cuci sore
-  prop(A, 'tong', 'prop0', 'DETERJEN', '#37b6e0');
-  prop(A, 'koin', 'prop1', 'RP45 RIBU', '#ffd23a');
-  prop(A, 'kotak', 'prop2', '40 CUCIAN', '#7a5a9e');
-  prop(A, 'gelembung', 'prop3', 'KURANG BUSA?', '#ffffff');
-  prop(A, 'jam', 'prop4', 'TAKARAN PAS', '#37b67a');
-  prop(A, 'perisai', 'prop5', 'BERSIH', '#4a7a9e');
+  ruang(A, 0, '#3a2a4a', '#9aa8b8', 'KAMAR\nBAYI', '#1d1430', '#e8c8ff', '#5a6a9e', 343); // kamar bayi pagi
+  ruang(A, 60, '#d8e8f2', '#c8b898', 'RAK\nPOPOK', '#123a5c', '#ffffff', '#4a7a9e', 344); // rak popok bal
+  ruang(A, 120, '#4a1e1e', '#d8c8b0', 'MEJA\nGANTI', '#2a0e0e', '#ffb8a8', '#e2473f', 345); // meja ganti popok
+  ruang(A, 180, '#f6ecd8', '#c8a878', 'TOKO\nPERLENGKAPAN', '#3a2a12', '#ffd23a', '#8a7a4a', 346); // toko perlengkapan bayi
+  ruang(A, 240, '#1e3a3a', '#a8c8b8', 'LEMARI\nSTOK', '#0e2424', '#a8f0e0', '#37b67a', 347); // lemari stok popok
+  ruang(A, 300, '#e8e0c8', '#d8b890', 'TIMBANGAN\nBAYI', '#3a2a1a', '#ffe8b8', '#b87850', 348); // timbangan bayi
+  ruang(A, 360, '#2a2a4a', '#b8b8d0', 'RUANG\nKELUARGA', '#14142a', '#c8d8ff', '#5c5c9e', 349); // ruang keluarga sore
+  prop(A, 'kotak', 'prop0', '1 BAL POPOK', '#37b6e0');
+  prop(A, 'koin', 'prop1', 'RP90 RIBU', '#ffd23a');
+  prop(A, 'gelembung', 'prop2', 'SUDAH SEMPIT', '#ffffff');
+  prop(A, 'kalender', 'prop3', '3 MINGGU', '#e2473f');
+  prop(A, 'amplop', 'prop4', 'SISA 20', '#7a5a9e');
+  prop(A, 'perisai', 'prop5', 'UKURAN PAS', '#37b67a');
   return A.selesai();
 }
