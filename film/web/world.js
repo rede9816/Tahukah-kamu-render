@@ -1,5 +1,5 @@
 
-// world.js episode "Sound Hajatan Rp15 Juta, Berapa Acara sampai Balik Modal?" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Rantai Motor Kering Terus, Gear Set Rp350 Ribu Cepat Habis" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#3a2a4a', '#9aa8b8', 'GUDANG\nSOUND', '#1d1430', '#e8c8ff', '#5a6a9e', 371); // gudang sound hajatan
-  ruang(A, 60, '#d8e8f2', '#c8b898', 'PANGGUNG\nACARA', '#123a5c', '#ffffff', '#4a7a9e', 372); // panggung acara kampung
-  ruang(A, 120, '#4a1e1e', '#d8c8b0', 'MEJA\nMIXER', '#2a0e0e', '#ffb8a8', '#e2473f', 373); // meja mixer suara
-  ruang(A, 180, '#f6ecd8', '#c8a878', 'TRUK\nANGKUT', '#3a2a12', '#ffd23a', '#8a7a4a', 374); // truk angkut speaker
-  ruang(A, 240, '#1e3a3a', '#a8c8b8', 'KALENDER\nMUSIM', '#0e2424', '#a8f0e0', '#37b67a', 375); // kalender musim hajatan
-  ruang(A, 300, '#e8e0c8', '#d8b890', 'BENGKEL\nKABEL', '#3a2a1a', '#ffe8b8', '#b87850', 376); // bengkel kabel sound
-  ruang(A, 360, '#2a2a4a', '#b8b8d0', 'HALAMAN\nACARA', '#14142a', '#c8d8ff', '#5c5c9e', 377); // halaman acara malam
-  prop(A, 'kotak', 'prop0', 'SPEAKER', '#2c2c34');
-  prop(A, 'koin', 'prop1', 'RP15 JUTA', '#ffd23a');
-  prop(A, 'kalender', 'prop2', '20 ACARA', '#4a7a9e');
-  prop(A, 'kabel', 'prop3', 'KABEL RUSAK', '#e2473f');
-  prop(A, 'gelembung', 'prop4', 'SEPI BULAN INI', '#ffffff');
-  prop(A, 'perisai', 'prop5', 'TES PASAR', '#37b67a');
+  ruang(A, 0, '#2a2a4a', '#b8b8d0', 'BENGKEL\nRANTAI', '#14142a', '#c8d8ff', '#5c5c9e', 385); // bengkel rantai motor
+  ruang(A, 60, '#f6d9a0', '#d8b890', 'JALAN\nHUJAN', '#4a2a12', '#fff0c8', '#c86a2a', 386); // jalan hujan sore
+  ruang(A, 120, '#263238', '#b0bec5', 'RAK\nPELUMAS', '#10181c', '#b2ebf2', '#4a7a9e', 387); // rak pelumas rantai
+  ruang(A, 180, '#2e3450', '#d8c8b0', 'MEJA\nGEAR', '#1d1430', '#ffd23a', '#7a4a9e', 388); // meja gear set
+  ruang(A, 240, '#123a2a', '#b8c8d0', 'PARKIRAN\nMOTOR', '#10241c', '#a8e8c8', '#2e7a5c', 389); // parkiran motor malam
+  ruang(A, 300, '#f2d8b8', '#c8a878', 'KOMPRESOR\nBENGKEL', '#3a2412', '#ffd23a', '#a87850', 390); // kompresor bengkel
+  ruang(A, 360, '#3a2a4a', '#9aa8b8', 'JALAN\nPULANG', '#1d1430', '#e8c8ff', '#5a6a9e', 391); // jalan pulang kering
+  prop(A, 'kabel', 'prop0', 'RANTAI', '#9aa8b8');
+  prop(A, 'koin', 'prop1', 'RP350 RIBU', '#ffd23a');
+  prop(A, 'tong', 'prop2', 'PELUMAS', '#37b67a');
+  prop(A, 'jam', 'prop3', '500 KM', '#4a7a9e');
+  prop(A, 'gelembung', 'prop4', 'SUARANYA KASAR', '#ffffff');
+  prop(A, 'perisai', 'prop5', 'GEAR AWET', '#37b67a');
   return A.selesai();
 }
