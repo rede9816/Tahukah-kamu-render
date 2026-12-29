@@ -1,5 +1,5 @@
 
-// world.js episode "WhatsApp Disadap? Cek 1 Menu Perangkat Tertaut Ini" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Backup WhatsApp Makan Google Drive? Atur 2 Hal Ini" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#1e3a2e', '#c8a878', 'CHAT\nMASUK', '#1d1430', '#ffd23a', '#a87850', 14); // ruang chat hijau
-  ruang(A, 60, '#f2e0cc', '#9aa8b8', 'KAFE\nSORE', '#1d1430', '#ffd23a', '#5a6a9e', 15); // kafe pinggir jalan
-  ruang(A, 120, '#2a2e4a', '#c8b898', 'LAPTOP\nSIAPA?', '#1d1430', '#ffd23a', '#8a7a4a', 16); // ruang laptop asing
-  ruang(A, 180, '#f2e0d0', '#a8c898', 'MEJA\nMAKAN', '#1d1430', '#ffd23a', '#5c9e5c', 17); // meja makan keluarga
-  ruang(A, 240, '#dce8dc', '#d8b890', 'SCAN\nQR', '#1d1430', '#ffd23a', '#b87850', 18); // ruang QR raksasa
-  ruang(A, 300, '#4a3a2e', '#d8c8b0', 'KOS\nMALAM', '#1d1430', '#ffd23a', '#7a4a9e', 19); // kamar kos malam
-  ruang(A, 360, '#f6ecd8', '#b8c8d0', 'TERAS\nPAGI', '#1d1430', '#ffd23a', '#4a7a9e', 20); // teras rumah pagi
-  prop(A, 'hp', 'prop0', 'WA KAMU', '#37b67a');
-  prop(A, 'mata', 'prop1', 'KEBACA DIA', '#e2473f');
-  prop(A, 'kotak', 'prop2', 'PERANGKAT ASING', '#7a5a9e');
-  prop(A, 'kunci', 'prop3', '2 LANGKAH', '#ffd23a');
-  prop(A, 'gelembung', 'prop4', 'JAM 2 PAGI?', '#ffffff');
-  prop(A, 'perisai', 'prop5', 'KELUARKAN', '#37b67a');
+  ruang(A, 0, '#3a2a4a', '#9aa8b8', 'RUANG\nDRIVE', '#1d1430', '#e8c8ff', '#5a6a9e', 231); // ruang drive penuh
+  ruang(A, 60, '#d8e8f2', '#c8b898', 'MEJA\nCHAT', '#123a5c', '#ffffff', '#4a7a9e', 232); // meja chat keluarga
+  ruang(A, 120, '#4a1e1e', '#d8c8b0', 'KANTOR\nBACKUP', '#2a0e0e', '#ffb8a8', '#e2473f', 233); // kantor backup malam
+  ruang(A, 180, '#f6ecd8', '#c8a878', 'RUANG\nVIDEO', '#3a2a12', '#ffd23a', '#8a7a4a', 234); // ruang video grup
+  ruang(A, 240, '#1e3a3a', '#a8c8b8', 'MEJA\nJADWAL', '#0e2424', '#a8f0e0', '#37b67a', 235); // meja jadwal mingguan
+  ruang(A, 300, '#e8e0c8', '#d8b890', 'LACI\nSIMPAN', '#3a2a1a', '#ffe8b8', '#b87850', 236); // laci simpan video
+  ruang(A, 360, '#2a2a4a', '#b8b8d0', 'TERAS\nLEGA', '#14142a', '#c8d8ff', '#5c5c9e', 237); // teras lega pagi
+  prop(A, 'hp', 'prop0', 'BACKUP WA', '#37b67a');
+  prop(A, 'kotak', 'prop1', 'DRIVE PENUH', '#e2473f');
+  prop(A, 'gelembung', 'prop2', 'VIDEO GRUP LAGI', '#ffffff');
+  prop(A, 'kalender', 'prop3', 'MINGGUAN', '#4a7a9e');
+  prop(A, 'tong', 'prop4', 'SAMPAH GRUP', '#9aa8b8');
+  prop(A, 'perisai', 'prop5', 'HEMAT GIGA', '#37b67a');
   return A.selesai();
 }
