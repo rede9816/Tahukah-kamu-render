@@ -1,5 +1,5 @@
 
-// world.js episode "Baterai Isi Ulang Rp200 Ribu, Balik Modal Setelah Berapa Set?" — set & props khusus episode ini (aturan Bee: beda tiap script).
+// world.js episode "Telat Pinjol 7 Hari: Denda + Bunga Jadi Berapa?" — set & props khusus episode ini (aturan Bee: beda tiap script).
 import { alat, muatTekstur } from './world-tools.js';
 export { muatTekstur };
 function ruang(A, X, cat, lantaiC, sign, bg, fg, furn, seed) {
@@ -151,18 +151,18 @@ function prop(A, kind, name, label, color) {
 }
 export function bangun(scene) {
   const A = alat(scene);
-  ruang(A, 0, '#2a2a4a', '#b8b8d0', 'MEJA\nCHARGER', '#14142a', '#c8d8ff', '#5c5c9e', 413); // meja charger baterai
-  ruang(A, 60, '#f6d9a0', '#d8b890', 'RUANG\nMAIN', '#4a2a12', '#fff0c8', '#c86a2a', 414); // ruang main game
-  ruang(A, 120, '#263238', '#b0bec5', 'LACI\nREMOTE', '#10181c', '#b2ebf2', '#4a7a9e', 415); // laci remote tv
-  ruang(A, 180, '#2e3450', '#d8c8b0', 'RAK\nBATERAI', '#1d1430', '#ffd23a', '#7a4a9e', 416); // rak baterai toko
-  ruang(A, 240, '#123a2a', '#b8c8d0', 'SENTER\nMALAM', '#10241c', '#a8e8c8', '#2e7a5c', 417); // senter malam hari
-  ruang(A, 300, '#f2d8b8', '#c8a878', 'MEJA\nHITUNG', '#3a2412', '#ffd23a', '#a87850', 418); // meja hitung impas
-  ruang(A, 360, '#3a2a4a', '#9aa8b8', 'KAMAR\nGELAP', '#1d1430', '#e8c8ff', '#5a6a9e', 419); // kamar gelap mati lampu
-  prop(A, 'baterai', 'prop0', 'ISI ULANG', '#37b67a');
-  prop(A, 'koin', 'prop1', 'RP200 RIBU', '#ffd23a');
-  prop(A, 'jam', 'prop2', '9 SET', '#4a7a9e');
-  prop(A, 'gelembung', 'prop3', 'REMOTE AJA', '#ffffff');
-  prop(A, 'api', 'prop4', 'SENTER', '#ff7a2a');
-  prop(A, 'perisai', 'prop5', 'IMPAS', '#37b67a');
+  ruang(A, 0, '#4a1e1e', '#d8c8b0', 'TELAT\n7 HARI', '#1d1430', '#ffd23a', '#7a4a9e', 98); // ruang kalender telat
+  ruang(A, 60, '#123a2a', '#b8c8d0', 'PINJAMAN', '#1d1430', '#ffd23a', '#4a7a9e', 99); // loket pinjol malam
+  ruang(A, 120, '#f6ecd8', '#c8a878', 'HITUNG\nDENDA', '#1d1430', '#ffd23a', '#a87850', 100); // meja hitung denda
+  ruang(A, 180, '#3a2a4a', '#9aa8b8', 'TAGIHAN\nMASUK', '#1d1430', '#ffd23a', '#5a6a9e', 101); // ruang HP notifikasi tagihan
+  ruang(A, 240, '#f2d8b8', '#c8b898', 'WARUNG\nKOPI', '#1d1430', '#ffd23a', '#8a7a4a', 102); // warung kopi pagi
+  ruang(A, 300, '#3a3630', '#a8c898', 'GALI\nLUBANG', '#1d1430', '#ffd23a', '#5c9e5c', 103); // ruang lubang raksasa
+  ruang(A, 360, '#f6d9a0', '#d8b890', 'TERAS\nSORE', '#1d1430', '#ffd23a', '#b87850', 104); // teras rumah sore
+  prop(A, 'koin', 'prop0', 'MaLiclips', '#ffd23a');
+  prop(A, 'kalender', 'prop1', '7 HARI TELAT', '#e2473f');
+  prop(A, 'amplop', 'prop2', 'DENDA', '#e2473f');
+  prop(A, 'gelembung', 'prop3', 'JANGAN PANIK!', '#ffffff');
+  prop(A, 'kotak', 'prop4', 'APLIKASI KE-3', '#7a5a9e');
+  prop(A, 'perisai', 'prop5', 'KERINGANAN TERTULIS', '#37b67a');
   return A.selesai();
 }
